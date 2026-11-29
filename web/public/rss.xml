@@ -6,9 +6,54 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:00:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:02:15 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>生成式人工智能使用模式及其与父母屏幕时间的关联：一项横断面研究</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47668</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47668</guid>
+      <description>📝 生成式人工智能使用模式及其与父母屏幕时间的关联：一项横断面研究
+EN: Patterns of generative artificial intelligence use and associations with parental screen time: A cross-sectional study
+
+💡 该研究探讨父母使用生成式人工智能的模式与其自身屏幕时间之间的关联。采用横断面研究方法，调查了生成式AI的使用习惯如何影响父母的屏幕使用行为。研究发现，父母对生成式AI的特定使用模式与其总体屏幕时间存在显著相关性，提示AI工具的引入可能改变家庭数字媒体生态与个人行为。
+
+📚 TI · 2026 · 引用 0
+👤 Yousuke Imanishi, Maria Iorini, Sinchul Jwa, Masahiko Sakamoto, Ichiro Wada
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>成瘾/依赖</category><category>社交媒体</category><category>计算机中介传播</category><category>GenAI</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>脚本化亲密：中国角色扮演平台星夜中的人机亲密关系建构</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47667</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47667</guid>
+      <description>📝 脚本化亲密：中国角色扮演平台星夜中的人机亲密关系建构
+EN: Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe
+
+💡 研究以中国AI角色扮演平台“星野”为案例，探讨生成式AI如何催生新型数字亲密关系。通过分析技术安排、人机协作与社群互动，提出“脚本化亲密”概念，指由平台引导的关系配置、协作式角色扮演和情感的社群性再生产共同建构的关系形式。研究发现，数字亲密超越了二元互动，成为一种可被制度性组织的关系实践。
+
+📚 SMS · 2026 · 引用 0
+👤 Yifei Zhao, Bingrong Yu, Dan Liu
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>人机亲密关系</category><category>虚拟伴侣</category><category>拟社会关系</category><category>在线社群</category><category>GenAI</category><category>聊天机器人</category><category>AI 伴侣</category><category>社交机器人</category>
+    </item>    <item>
+      <title>生成式AI是助手还是伴侣？健康信息寻求与AI生成建议采纳意愿的双路径模型</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47657</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47657</guid>
+      <description>📝 生成式AI是助手还是伴侣？健康信息寻求与AI生成建议采纳意愿的双路径模型
+EN: Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions
+
+💡 研究探讨用户将生成式AI视为健康信息寻求的助手还是伴侣，如何影响其对AI生成建议的采纳意愿。提出一个双路径模型，区分工具性（助手）与社会情感性（伴侣）两种使用路径，并检验它们如何通过不同的心理机制（如信任、社会临场感）影响采纳意图。核心发现揭示了用户对AI的角色认知是影响健康建议采纳的关键前因变量。
+
+📚 CHB · 2026 · 引用 0
+👤 Joon Soo Lim, Nalae Hong
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>社会支持</category><category>人机信任</category><category>AI伴侣/陪伴</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>AI 伴侣</category>
+    </item>    <item>
       <title>正确性代价可信度？AI 驱动事实核查中的情感循环</title>
       <link>https://sr-ai-papers.vercel.app/papers/47541</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47541</guid>
@@ -433,51 +478,6 @@ EN: Co-Creating Value with Generative AI in Later Life: A Qualitative Diary Stud
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <category>老年人/无障碍</category><category>人机交互(HCI)</category><category>社会互动</category><category>AI治理</category><category>GenAI</category><category>聊天机器人</category><category>对话式 AI</category><category>虚拟助手</category>
-    </item>    <item>
-      <title>评判 AI，疏离自我：AI 影响的温暖度、能力度与第三人称感知</title>
-      <link>https://sr-ai-papers.vercel.app/papers/46864</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/46864</guid>
-      <description>📝 评判 AI，疏离自我：AI 影响的温暖度、能力度与第三人称感知
-EN: Judging AI, Distancing the Self: Warmth, Competence, and Third-Person Perception of AI Influence
-
-💡 研究探讨人们对AI影响的感知，特别是温暖度、能力维度的评价如何与第三人称效应（即认为AI对他人影响大于对自己）相关联。核心发现揭示了公众在评判AI时，通过心理疏离来维持自我认知，这种距离感调节了其对AI社会影响的评估。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Jeongwon Yang, Yu Tian, Baohua Zhou
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>拟人化</category><category>社会心理学</category><category>AI伦理</category><category>AI 治理</category><category>AI 伦理</category><category>可解释 AI</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>并非所有学生均等响应 GAI 指导：场依存-独立性如何调节人机协作写作中的批判性思维行为</title>
-      <link>https://sr-ai-papers.vercel.app/papers/46862</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/46862</guid>
-      <description>📝 并非所有学生均等响应 GAI 指导：场依存-独立性如何调节人机协作写作中的批判性思维行为
-EN: Not All Students Respond Equally to GAI Guidance: How Field Dependence–Independence Moderates Critical Thinking Behaviors in Human–AI Collaborative Writing
-
-💡 研究考察在人类-AI协作写作中，学生的场依存-场独立认知风格如何调节其批判性思维行为。核心发现表明，并非所有学生均等地响应生成式AI的指导，认知风格是影响协作效果与批判性思维展现的关键调节变量。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Yi Zhang, Chen Xue, Yatong ZU, Hao Xu
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>教育技术</category><category>批判性思维</category><category>计算机中介传播</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>人机协作</category>
-    </item>    <item>
-      <title>迈向 CASA 的神经认知解释：来自人类与 ChatGPT 赋能社交机器人对话的 EEG 证据</title>
-      <link>https://sr-ai-papers.vercel.app/papers/46861</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/46861</guid>
-      <description>📝 迈向 CASA 的神经认知解释：来自人类与 ChatGPT 赋能社交机器人对话的 EEG 证据
-EN: Toward a Neurocognitive Account of CASA: EEG Evidence from Human and ChatGPT-Enabled Social Robot Conversation
-
-💡 研究通过脑电图（EEG）比较人类与启用ChatGPT的社交机器人对话时的神经认知反应，旨在为“计算机作为社会行动者”（CASA）范式提供神经层面的证据。核心在于探索人机对话与人人对话在神经处理机制上的异同。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Sungbin Youk, Yeowon Jie, Olivier Jiyoun Jung, Sun Kyong Lee
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>拟社会关系</category><category>社会临场</category><category>人机交互(HCI)</category><category>聊天机器人</category><category>LLM</category><category>ChatGPT</category><category>社交机器人</category><category>对话式 AI</category>
     </item>
   </channel>
 </rss>
