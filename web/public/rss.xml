@@ -6,9 +6,43 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:02:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:18:39 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>CoPlay：作为游戏伙伴学习何时发言与表达内容</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47714</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47714</guid>
+      <description>📝 CoPlay：作为游戏伙伴学习何时发言与表达内容
+EN: CoPlay: Learning When to Speak and What to Say as Game Companions
+
+💡 研究游戏伴侣AI如何决定何时说话及说什么。将陪伴任务分解为被动应答与主动干预两种模式，并构建了包含大量游戏视频与事件标注的CoPlayBench基准。通过监督微调与强化学习训练的CoPlayer模型，在提供正确建议与适时干预方面显著优于前沿模型，其主动发言也更符合人类标注的合适时机。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Chenkai Pan, Xinglong Xu, Yuxia Zhu, Wenhui Ren, Jintao Chen
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2611.37162v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>社交机器人</category><category>人机协作</category><category>游戏</category><category>对话式 AI</category><category>智能体/Agent</category><category>多模态</category><category>LLM</category>
+    </item>    <item>
+      <title>Know Your Role, Take Your Turn：社会情境下的多方对话智能体</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47712</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47712</guid>
+      <description>📝 Know Your Role, Take Your Turn：社会情境下的多方对话智能体
+EN: Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents
+
+💡 研究AI智能体如何参与动态多方对话，需理解社会角色、识别话语对象、决定发言时机并恰当回应。通过包含对象识别、话轮判断和回复生成的三阶段诊断框架，评估了不同社会关系信息（无、位置、关系）对LLM能力的影响。结果显示，关系感知提示能持续提升中文对话中的对象识别能力，尤其在基于角色的指代上，并有助于改善话轮判断与回复生成。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Jing Jin, An-Zi Yen, Hen-Hsen Huang, Hsin-Hsi Chen
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.37659v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>对话式AI</category><category>社交机器人</category><category>社会互动</category><category>计算机中介传播</category><category>LLM</category><category>聊天机器人</category><category>智能体/Agent</category><category>人机交互</category>
+    </item>    <item>
       <title>生成式人工智能使用模式及其与父母屏幕时间的关联：一项横断面研究</title>
       <link>https://sr-ai-papers.vercel.app/papers/47668</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47668</guid>
@@ -448,36 +482,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2611.25734v1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <category>AI伴侣/陪伴</category><category>情感依赖</category><category>成瘾/依赖</category><category>伦理</category><category>LLM</category><category>AI 伴侣</category><category>聊天机器人</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>用户请求模糊时：基于 LLM 的智能家居助手中响应可解释性对用户体验的影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/46867</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/46867</guid>
-      <description>📝 用户请求模糊时：基于 LLM 的智能家居助手中响应可解释性对用户体验的影响
-EN: When User Requests are Ambiguous: The Role of Response Explainability in Shaping User Experience with LLM-Based Smart Home Assistants
-
-💡 研究探讨当用户向基于LLM的智能家居助手提出模糊请求时，助手回应的可解释性如何影响用户体验。标题暗示研究可能通过实验方法，比较不同解释程度的回应（如简单执行、请求澄清、提供解释等）对用户满意度、信任度、感知控制等体验维度的影响。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Xiaofan Cui, Yu Xia, Yuxuan Xu, Yumeng Yang, Ting Han
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>人机交互(HCI)</category><category>可解释 AI</category><category>虚拟助手</category><category>LLM</category><category>虚拟助手</category><category>对话式 AI</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>与生成式 AI 共创晚年价值：老年人日常应用的定性日记研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/46865</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/46865</guid>
-      <description>📝 与生成式 AI 共创晚年价值：老年人日常应用的定性日记研究
-EN: Co-Creating Value with Generative AI in Later Life: A Qualitative Diary Study of Older Adults’ Everyday Appropriation
-
-💡 研究探讨老年人如何在日常生活中采纳生成式AI，并与之共同创造价值。通过质性日记研究法，考察老年用户与AI的日常互动与适应过程。核心发现揭示了老年群体将AI融入生活、实现价值共创的具体模式与影响因素。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Ke Chen, Zhiyan Zhang, Yiying Li, Fang Wang, VIVIAN W. Q. LOU
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>老年人/无障碍</category><category>人机交互(HCI)</category><category>社会互动</category><category>AI治理</category><category>GenAI</category><category>聊天机器人</category><category>对话式 AI</category><category>虚拟助手</category>
     </item>
   </channel>
 </rss>
