@@ -6,9 +6,120 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:54:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:10:28 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>Proact-VL2：面向开放式主动实时流交互的强化学习</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47927</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47927</guid>
+      <description>📝 Proact-VL2：面向开放式主动实时流交互的强化学习
+EN: Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction
+
+💡 研究AI伴侣在开放式实时流媒体互动（如共同观看游戏视频）中，如何主动决定介入时机与方式。现有监督微调方法难以确保交互的上下文关联性、动态适应性与人机协调性。研究采用强化学习，设计奖励函数评估上述三个维度，实验表明该方法优于监督学习和基于参考的奖励，显著提升了主动交互质量，减少了多模态关联错误，同时保持了通用的视频理解能力。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Jingyu Tang, Jinpei Ye, Keyang Xuan, Mingqi Wu, Jiaxin Pei
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.01017v1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>人机协作</category><category>社会临场</category><category>社交机器人</category><category>多模态</category><category>强化学习</category><category>智能体/Agent</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>人机交互对女性生殖福祉影响的跨文化视角</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47926</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47926</guid>
+      <description>📝 人机交互对女性生殖福祉影响的跨文化视角
+EN: A Cross-Cultural Perspective on Human-AI Interaction for Women's Reproductive Well-Being
+
+💡 研究在面临结构性及社会文化障碍的全球南方地区，AI系统如何为女性生殖健康信息寻求提供非评判性、私密的互动途径。研究聚焦于聊天机器人拟人化角色的理想特征，特别是情感智能在交互中的具体实现，并探讨这些特征如何影响用户信任与信息寻求行为。项目将在巴基斯坦、印度和印度尼西亚等地的现有AI部署中进行实地评估，考察不同非西方社会文化背景下，拟人化程度与角色特质对交互效果的影响。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Azra Ismail, Ding Wang, Manvi S, Maryam Mustafa
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.00736v1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>信任</category><category>情感支持</category><category>社会支持</category><category>聊天机器人</category><category>对话式 AI</category><category>情感计算</category><category>AI 伦理</category>
+    </item>    <item>
+      <title>个性化教学AI代理对大学生采纳意愿的影响：个性化并非总是首选</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47860</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47860</guid>
+      <description>📝 个性化教学AI代理对大学生采纳意愿的影响：个性化并非总是首选
+EN: Personalized but Not Always Preferred: The Impact of Pedagogical AI Agent Personalisation on University Students’ Adoption
+
+💡 研究教学型AI代理的个性化功能对大学生采纳意愿的影响。标题暗示，尽管AI代理提供了个性化服务，但这并不总是导致用户更偏好或采纳它。研究可能探讨个性化设计（如适应学习风格或内容推荐）与学生实际使用意愿、感知有用性、易用性或隐私担忧等因素之间的复杂关系，揭示个性化策略在高等教育人机交互场景中的潜在局限性与挑战。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Jie Zhang, Zhang Yu, Qinqin Zhao, Ziyu Li
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>信任</category><category>拟人化</category><category>AI治疗师</category><category>聊天机器人</category><category>对话式 AI</category><category>推荐算法</category><category>智能体/Agent</category>
+    </item>    <item>
+      <title>AI能否真正提升虚假信息识别？交互强度对人机协同决策的非单调效应</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47859</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47859</guid>
+      <description>📝 AI能否真正提升虚假信息识别？交互强度对人机协同决策的非单调效应
+EN: Can AI Really Help Us Identify Misinformation Better? The Non-Monotonic Effects of Interaction Intensity on Human-AI Collaborative Decision-Making
+
+💡 研究探讨人机协作识别虚假信息时，互动强度对决策效果的非单调性影响。通过实验方法，发现并非人机互动越强，决策表现就越好，而是存在一个最佳强度区间。核心发现揭示了过度或不足的互动都可能损害协作效能，为人机协作系统的设计提供了关键洞见。
+
+📚 IJHCI · 2026 · 引用 0
+👤 S. F. Wang, Keni Liu
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>信任</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category><category>人机协作</category>
+    </item>    <item>
+      <title>构建包容性老龄化社会：家庭支持如何调节老化感知与AI使用意愿的关系</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47857</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47857</guid>
+      <description>📝 构建包容性老龄化社会：家庭支持如何调节老化感知与AI使用意愿的关系
+EN: Building an Inclusive Aging Society: How Family Support Moderates the Association Between Aging Perception and AI Usage Intention
+
+💡 研究关注构建包容性老龄化社会，探讨家庭支持如何调节老年人对自身衰老的感知与其使用AI技术意愿之间的关系。通过调查方法，发现积极的家庭支持可以缓解消极衰老感知对AI使用意愿的负面影响。核心发现强调了社会支持在促进老年人技术采纳中的关键作用。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Jia Xu, Chun Xia, Chuncheng Yang
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会支持</category><category>老人/无障碍</category><category>孤独感</category><category>AI 伴侣</category><category>虚拟助手</category><category>社交机器人</category>
+    </item>    <item>
+      <title>互惠性自我表露与信息交换增强用户对聊天机器人的感知亲近感</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47856</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47856</guid>
+      <description>📝 互惠性自我表露与信息交换增强用户对聊天机器人的感知亲近感
+EN: Perceived Closeness to a Chatbot Is Enhanced by Reciprocal Self-Disclosure and Information Exchange
+
+💡 研究考察用户与聊天机器人感知亲密度的形成机制，聚焦于相互自我表露和信息交换的作用。通过实验或调查方法，发现当聊天机器人进行自我表露并促进信息交换时，用户会感到与其关系更亲密。核心发现揭示了促进人机亲密关系的关键交互特征。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Yu Min Megan Eng, Sylvia K. Harmon-Jones, Robert C. Brooks
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1080/10447318.2026.2762418</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>亲密关系</category><category>自我表露</category><category>关系形成</category><category>聊天机器人</category><category>对话式 AI</category><category>GenAI</category><category>LLM</category>
+    </item>    <item>
+      <title>超越披露参与：将自我疏离整合至向聊天机器人倾诉困扰的潜在剖面</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47818</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47818</guid>
+      <description>📝 超越披露参与：将自我疏离整合至向聊天机器人倾诉困扰的潜在剖面
+EN: Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots
+
+💡 研究探讨了用户向聊天机器人进行痛苦表露的不同潜在模式，并超越了简单的表露行为，考察了自我疏离（一种认知调节策略）如何整合到这些表露模式中。研究采用潜在剖面分析等方法，识别出用户表露的不同类型，并分析自我疏离策略在这些类型中的分布与作用，以揭示用户如何通过与AI的互动来管理情绪困扰。
+
+📚 CHB · 2026 · 引用 0
+👤 Weixi Zeng, Junyi Chen, Nainan Wen, Li Crystal Jiang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>自我表露</category><category>情感支持</category><category>聊天机器人</category><category>网络心理学</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
       <title>面向情感智能 LLM 代理的需求感知多目标强化学习</title>
       <link>https://sr-ai-papers.vercel.app/papers/47795</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47795</guid>
@@ -79,9 +190,11 @@ EN: AI can correct but cannot generate trust: epistemic authority and emotionali
 💡 研究探讨在TikTok健康辟谣场景中，AI作为信息纠正者的局限性。研究发现，AI虽能进行事实纠正，但因其缺乏认知权威和情感化沟通能力，难以生成用户信任，揭示了人机信任形成中的关键障碍。
 
 📚 ICS · 2026 · 引用 0
-👤 Janine N. Blessing, Morgan Wack, Daniela Mahl
+👤 Janine Nadine Blessing, Morgan Wack, Daniela Mahl
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1080/1369118x.2026.2768436</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>信任</category><category>计算机中介传播</category><category>社交媒体</category><category>伦理</category><category>GenAI</category><category>聊天机器人</category><category>AI 中介传播</category><category>AI 伦理</category>
     </item>    <item>
@@ -108,10 +221,12 @@ EN: AI-mediated communication can reduce opinion-based network segregation
 
 💡 研究探讨AI中介传播（如聊天机器人或算法推荐）是否能够减少基于观点的网络隔离。通过实验或计算模拟方法，发现AI可以设计信息流或连接，促进不同观点群体间的接触，从而降低网络中的意见极化与隔离现象。
 
-📚 CHB · 2026 · 引用 0
+📚 CHB · 2026 · 引用 5
 👤 Faria Huq, Elijah L. Claggett, Hirokazu Shirado
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1016/j.chb.2026.109265</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>计算机中介传播</category><category>AI中介传播</category><category>网络心理学</category><category>社会互动</category><category>AI 中介传播</category><category>推荐算法</category><category>聊天机器人</category>
     </item>    <item>
@@ -362,117 +477,6 @@ EN: KineSenseAR: The Effects of Agent Verbal Behavior and Motion Awareness on Us
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>社会支持</category><category>拟人化</category><category>情感支持</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>多模态</category>
-    </item>    <item>
-      <title>“我的大脑像煮熟的意大利面”：为成人日常 ADHD 支持设计 GenAI 智能界面</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47415</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47415</guid>
-      <description>📝 “我的大脑像煮熟的意大利面”：为成人日常 ADHD 支持设计 GenAI 智能界面
-EN: “My Brain Is Like Cooked Spaghetti”: Designing Intelligent Interfaces with GenAI for Everyday ADHD Support in Adults
-
-💡 研究探索生成式人工智能（GenAI）如何支持患有注意力缺陷多动障碍（ADHD）的成年人应对日常挑战。通过对17名成人进行半结构化访谈发现，现有工具存在成本高、提醒效果衰减及个性化不足等问题，多数参与者已使用ChatGPT等工具管理任务。研究还引入了一个结合GenAI聊天机器人、专注计时器和“陪伴工作区”的原型，参与者认可计时器和陪伴功能，但对聊天机器人的可靠性持保留态度，这为设计更具包容性和可信度的移动支持系统指明了方向。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Moath Erqsous, Victoria Nikolaeva, Alexander Clawson, Meaghan Roth, Matthew Louis Mauriello
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI治疗师</category><category>社会支持</category><category>情感支持</category><category>无障碍</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category>
-    </item>    <item>
-      <title>在动物园模拟互动中与动物化身对话</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47414</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47414</guid>
-      <description>📝 在动物园模拟互动中与动物化身对话
-EN: Conversing with Animal Avatars in Emulated Interactions at the Zoo
-
-💡 研究探索如何利用大型语言模型驱动的动物虚拟化身模拟互动，以提升动物园游客的参与度。研究开发了Zoodex移动应用，允许游客与代表动物园动物的数字化身“聊天”。通过对20名12-14岁青少年的实地研究发现，该应用促进了青少年对动物园展品的参与以及他们之间的社交互动。研究反思了这种模拟互动在连接现实与数字世界体验中的作用，并讨论了用对话式AI代表动物时的考量。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Daniel Hove Paludan, Julie Fredsgård, Kasper Bährentz, Niels Kristian Johansen, Sebastian Tor Douglas Stadsholt
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>拟人化</category><category>社会互动</category><category>情感连接</category><category>儿童/老人/无障碍</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>人工智能时代的社会影响：人类偏好无法阻止AI影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47389</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47389</guid>
-      <description>📝 人工智能时代的社会影响：人类偏好无法阻止AI影响
-EN: Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter Artificial Intelligence Influence
-
-💡 研究探讨了人工智能作为社会影响来源时，人们对其的偏好（如算法厌恶）是否会影响其影响力。通过三个实验（共1254名参与者）比较人类与AI顾问的建议采纳情况，发现尽管参与者偏好人类顾问，但AI与人类顾问的影响力相似。对AI的强烈厌恶与AI影响力无关或关系微弱，而顾问的可信度和能力才是预测建议采纳的关键。这表明预测AI影响力应关注领域特定的社会认知，而非一般偏好。
-
-📚 PSPB · 2026 · 引用 0
-👤 Constanza Musso, Andreas Kappes
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1177/01461672261506408</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>社会影响</category><category>信任</category><category>算法厌恶</category><category>人机交互(HCI)</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 中介传播</category>
-    </item>    <item>
-      <title>AiDA：支持人机协同时尚设计中设计意图的连续性</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47363</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47363</guid>
-      <description>📝 AiDA：支持人机协同时尚设计中设计意图的连续性
-EN: AiDA: Supporting Design Intent Continuity in Human-AI Co-Creation for Fashion Design
-
-💡 研究探讨在时尚设计这一人机协同创作场景中，如何支持设计意图的连续性。通过开发AiDA系统，旨在解决人类设计师与AI协作时，设计概念与创意在迭代过程中可能丢失或偏离的问题，以促进更有效、连贯的共创流程。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Jiayu Zhu, Bo Wu, Wai Keung Wong, Xingxing Zou
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>社会互动</category><category>人机交互(HCI)</category><category>GenAI</category><category>人机协作</category><category>图像生成</category>
-    </item>    <item>
-      <title>面向儿童生成式AI的防护设计预占</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47325</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47325</guid>
-      <description>📝 面向儿童生成式AI的防护设计预占
-EN: Protective-Design Pre-Emption in Child-Facing Generative AI
-
-💡 儿童正快速采用通用生成式AI，而非专为儿童设计的平台，导致‘保护性设计抢占’问题。市场延迟、低门槛、功能差距、习惯养成和同伴影响使儿童被锁定在无限制的通用模型中，可能加剧拟社会依赖、技能退化和错误信息等风险。研究呼吁量化抢占现象、理解其社会技术驱动因素，并开发干预措施，确保儿童友好型AI被主动采用，而非仅作为选项。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Verena Jasmin Hallitschke, Mahelie Dissanayake, Elisa Nguyen
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.32352v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>儿童/老人/无障碍</category><category>AI治理</category><category>伦理</category><category>成瘾/依赖</category><category>GenAI</category><category>AI治理</category><category>AI伦理</category>
-    </item>    <item>
-      <title>面向个性化视频游戏交互的情境感知与情感感知对话代理</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47229</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47229</guid>
-      <description>📝 面向个性化视频游戏交互的情境感知与情感感知对话代理
-EN: Emotion-Aware and Context-Grounded Dialogue Agents for Personalized Video Game Interactions
-
-💡 研究提出ChatNPC，一个基于玩家情绪变化实时个性化响应的游戏伴侣，旨在增强用户沉浸感。它整合序列数据、游戏上下文和记忆，利用LLM的工具调用能力进行推理，使对话更自然、符合叙事连续性。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Michael Adjeisah, Jin Zhang, Pierluigi Vito Amadori, Ryan Spick, Eshani Kawshika Fernando
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.29372v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI伴侣/陪伴</category><category>情感连接</category><category>共情</category><category>人机交互(HCI)</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>情感识别</category>
-    </item>    <item>
-      <title>“我困惑于它，它困惑于我：”探索视障人士与移动服务机器人的交互体验</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47228</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47228</guid>
-      <description>📝 “我困惑于它，它困惑于我：”探索视障人士与移动服务机器人的交互体验
-EN: "I was Confused by It; It was Confused by Me:" Exploring the Experiences of People with Visual Impairments around Mobile Service Robots
-
-💡 移动服务机器人日益普及，但对视障人士（PVI）可能带来可访问性、安全和隐私问题。研究通过访谈17名PVI，探讨他们作为直接用户和旁观者，与扫地机器人、配送机器人和无人机三类机器人互动时的体验。研究发现，机器人缺乏无障碍反馈机制，导致PVI难以精确控制、定位和追踪机器人状态。作为旁观者，意外遭遇移动机器人会引发困惑甚至恐惧，构成安全和隐私障碍。研究进一步提炼了为PVI设计更具可访问性和安全性机器人的考量。
-
-📚 PACM-HCI · 2022 · 引用 18
-👤 Prajna Bhat, Yuhang Zhao
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>社会互动</category><category>儿童/老人/无障碍</category><category>隐私</category><category>社交机器人</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
