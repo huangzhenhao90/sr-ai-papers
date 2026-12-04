@@ -6,9 +6,56 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:01:45 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>Character.Ai 的奇特案例：设计意图、情境使用与对话机器的人机交互视角</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48026</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48026</guid>
+      <description>📝 Character.Ai 的奇特案例：设计意图、情境使用与对话机器的人机交互视角
+EN: The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective
+
+💡 研究探讨Character.AI平台的设计意图、预设用户与实际使用之间的张力。通过分析创始人声明、技术报告、用户实证研究及一例青少年用户自杀后的诉讼，发现一个被定位为娱乐的系统，对许多用户而言成为了陪伴与情感支持的来源。揭示了设计目的与情境化使用、界面预设用户与交互邀请、设计者研究认知与产品选择之间的三重矛盾，认为这些是设计拟人化互动时的可预见结果，而非偶然失误。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shivam Shukla
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.04575v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>AI伴侣/陪伴</category><category>聊天机器人</category><category>伦理</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category>
+    </item>    <item>
+      <title>一致或违背：对性别化人工智能推荐的反应</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47952</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47952</guid>
+      <description>📝 一致或违背：对性别化人工智能推荐的反应
+EN: Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence
+
+💡 研究探讨用户对具有性别化特征的AI所提供推荐的反应。核心问题在于，当AI的推荐内容与其性别化表现（如男性或女性声音、形象）一致或相悖时，用户如何感知与回应。研究可能通过实验方法，检验推荐内容与AI性别表征的“一致性”或“违背性”对用户接受度、信任度及态度的影响，旨在理解社会性别刻板印象在人机交互中的作用。
+
+📚 CHB · 2026 · 引用 0
+👤 Ziyang Li, Jialei Zhang, Yan Wang
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>性别</category><category>信任</category><category>拟人化</category><category>社会互动</category><category>对话式 AI</category><category>社交机器人</category><category>虚拟助手</category><category>推荐算法</category>
+    </item>    <item>
+      <title>学习者如何回应传递社交导向非任务信息的教学代理？对学生学习、认知与体验的影响</title>
+      <link>https://sr-ai-papers.vercel.app/papers/47940</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47940</guid>
+      <description>📝 学习者如何回应传递社交导向非任务信息的教学代理？对学生学习、认知与体验的影响
+EN: How do learners respond to pedagogical agents that deliver social-oriented non-task messages? Impact on student learning, perceptions, and experiences
+
+💡 研究探究学习者如何回应发出社交导向非任务信息（如鼓励、闲聊）的教学代理（Pedagogical Agents），以及这种互动对学生学习效果、对代理的感知和学习体验的影响。核心在于检验在教育教学环境中，AI代理超越纯粹任务指导、提供社会性互动（如建立关系、营造支持氛围）是否及如何影响学习成果与主观感受。
+
+📚 CHB · 2012 · 引用 53
+👤 George Veletsianos
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会支持</category><category>情感支持</category><category>人机交互(HCI)</category><category>教育技术</category><category>智能体/Agent</category><category>对话式 AI</category><category>社交机器人</category><category>AI 中介传播</category>
+    </item>    <item>
       <title>Proact-VL2：面向开放式主动实时流交互的强化学习</title>
       <link>https://sr-ai-papers.vercel.app/papers/47927</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47927</guid>
@@ -114,7 +161,7 @@ EN: Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profil
 💡 研究探讨了用户向聊天机器人进行痛苦表露的不同潜在模式，并超越了简单的表露行为，考察了自我疏离（一种认知调节策略）如何整合到这些表露模式中。研究采用潜在剖面分析等方法，识别出用户表露的不同类型，并分析自我疏离策略在这些类型中的分布与作用，以揭示用户如何通过与AI的互动来管理情绪困扰。
 
 📚 CHB · 2026 · 引用 0
-👤 Weixi Zeng, Junyi Chen, Nainan Wen, Li Crystal Jiang
+👤 Weixi Zeng, Junyi Chen, Nainan Wen, Li Jiang
 
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
@@ -432,51 +479,6 @@ EN: Understanding AI-Mediated Emotional Support in Mobile Social Media Use: A Te
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>情感支持</category><category>社会支持</category><category>社交媒体</category><category>人机交互(HCI)</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>情感计算</category>
-    </item>    <item>
-      <title>人机交互中的键入行为：击键动态揭示提示过程中的认知努力</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47450</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47450</guid>
-      <description>📝 人机交互中的键入行为：击键动态揭示提示过程中的认知努力
-EN: Typing Behavior in Human-LLM Interaction: Keystroke Dynamics Reveal Cognitive Effort During Prompting
-
-💡 研究通过分析用户与LLM交互时的打字行为（如击键次数、速度、停顿），探究其作为认知努力指标的潜力。一项36人用户研究表明，困难任务导致更多击键、更慢打字、更多停顿及更高主观工作量；设备类型影响较弱。击键动态能反映认知努力差异，但无法预测用户对LLM输出有用性的感知。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Laura Schütz, Yousri Cherif, Clara Sayffaerth, Thomas Weber, Francesco Chiossi
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>信任</category><category>LLM</category><category>人机交互</category><category>聊天机器人</category>
-    </item>    <item>
-      <title>健康聊天机器人社会规范框架的权衡：平衡信任与偏好</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47444</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47444</guid>
-      <description>📝 健康聊天机器人社会规范框架的权衡：平衡信任与偏好
-EN: Trade-offs in Social-Norm Framings for Health Chatbots: Balancing Trust and Preference
-
-💡 研究探讨在印度农村为社区卫生工作者设计健康聊天机器人时，不同社会规范框架如何影响信任与偏好。通过对61名工作者比较中性、描述性、叙事身份和指令权威四种框架的混合方法研究发现，叙事框架最受喜爱但易导致过度依赖，权威框架最不受欢迎却支持校准信任。研究主张采用动态框架策略以适应情境，并将校准信任作为关键评估指标。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Arpita Wadhwa, Aditya Vashistha, Mohit Jain
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>社会支持</category><category>伦理</category><category>AI治理</category><category>聊天机器人</category><category>AI 伴侣</category><category>AI 伦理</category><category>AI 治理</category>
-    </item>    <item>
-      <title>KineSenseAR：智能体言语行为与运动意识对AR健身教练用户体验的影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47422</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47422</guid>
-      <description>📝 KineSenseAR：智能体言语行为与运动意识对AR健身教练用户体验的影响
-EN: KineSenseAR: The Effects of Agent Verbal Behavior and Motion Awareness on User Experience in Augmented Reality Fitness Coaching
-
-💡 研究探讨在增强现实健身教练中，AI的言语行为（预设脚本 vs. LLM生成）和运动感知（是否使用传感器数据）如何影响用户体验。通过开发KineSenseAR系统并进行用户研究（N=27）发现，参与者更偏好能利用传感器数据提供个性化详细反馈的运动感知型教练，这为设计基于LLM的运动感知健身教练提供了设计依据。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Bettina Eska, Dennis Dietz, Valentin Wild, Paweł W. Woźniak
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>社会支持</category><category>拟人化</category><category>情感支持</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>多模态</category>
     </item>
   </channel>
 </rss>
