@@ -6,9 +6,69 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:24:27 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>博物馆参观者如何与AI聊天机器人导览互动？三星堆博物馆用户行为与使用模式实地研究</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48067</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48067</guid>
+      <description>📝 博物馆参观者如何与AI聊天机器人导览互动？三星堆博物馆用户行为与使用模式实地研究
+EN: How Do Museum Visitors Interact with AI Chatbot Guides? A Field Study of User Behavior and Usage Patterns at the Sanxingdui Museum
+
+💡 研究探讨博物馆参观者如何与AI聊天机器人导览互动。通过在三星堆博物馆的实地研究，观察用户行为与使用模式，以了解AI导览在真实文化场景下的实际应用效果、用户接受度及互动特征。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Weiyi Sun, Song Zhang, Xingting Wu, Jian Yu, Lin Li
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会互动</category><category>人机交互(HCI)</category><category>聊天机器人</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category><category>社交机器人</category>
+    </item>    <item>
+      <title>通过元认知启发的周期性自我监督提升支持性人机对话中的关系性用户体验</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48066</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48066</guid>
+      <description>📝 通过元认知启发的周期性自我监督提升支持性人机对话中的关系性用户体验
+EN: Improving Relational User Experience in Supportive Human–AI Conversations Through Metacognitively Inspired Periodic Self-Supervision
+
+💡 研究旨在通过引入受元认知启发的周期性自我监督机制，改善支持性人机对话中的关系型用户体验。该方法旨在提升AI在对话中的自我调节能力，以增强对话的连贯性、共情深度和用户感知到的社会支持，从而优化长期互动关系。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Jingkai Lin, Xiaofen Xing, Lin Wang, Jianxiong Guo, Jun Zhang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>情感支持</category><category>共情</category><category>关系维系</category><category>对话式 AI</category><category>聊天机器人</category><category>AI 伴侣</category><category>情感计算</category>
+    </item>    <item>
+      <title>法律决策中的AI建议影响自由裁量判断与共情投入</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48040</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48040</guid>
+      <description>📝 法律决策中的AI建议影响自由裁量判断与共情投入
+EN: AI advice in legal decision-making shapes discretionary judgments and empathic engagement
+
+💡 研究考察AI建议如何影响法律决策过程，特别是对自由裁量判断和共情投入的塑造作用。探讨决策者在获得AI辅助时，其判断的客观性、对案件当事人的情感理解以及最终决策结果可能发生的变化。
+
+📚 CHB · 2026 · 引用 0
+👤 Eva-Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>共情</category><category>伦理</category><category>人机协作</category><category>AI 中介传播</category><category>可解释 AI</category><category>AI 治理</category><category>LLM</category>
+    </item>    <item>
+      <title>当人类服从AI：服从人工智能量表开发及服从AI的双路径动机框架</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48039</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48039</guid>
+      <description>📝 当人类服从AI：服从人工智能量表开发及服从AI的双路径动机框架
+EN: When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI
+
+💡 研究人类服从AI决策的现象，开发了“服从人工智能量表”以测量此倾向，并提出了一个双路径动机框架来解释服从行为背后的心理机制。该框架可能区分了基于工具性计算（如效率、准确性）和基于社会情感（如信任、权威感知）的两种服从路径，旨在深化对AI时代人机权力动态的理解。
+
+📚 CHB · 2026 · 引用 0
+👤 Gabriel R. Lau, Eddie M.W. Tong, Yeun Joon Kim, Andree Hartanto
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>人机交互(HCI)</category><category>伦理</category><category>AI治理</category><category>AI 治理</category><category>AI 伦理</category><category>人机交互</category>
+    </item>    <item>
       <title>Character.Ai 的奇特案例：设计意图、情境使用与对话机器的人机交互视角</title>
       <link>https://sr-ai-papers.vercel.app/papers/48026</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48026</guid>
@@ -286,9 +346,11 @@ EN: Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance
 💡 研究探索在团队中引入AI成员（如协作智能体）如何影响团队绩效。超越传统人类多样性视角，通过实验或田野研究，考察AI的角色、能力与互动方式对团队决策、创造力及整体表现的影响，揭示人机协作团队的新动态。
 
 📚 CHB · 2026 · 引用 0
-👤 Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert-Blank
+👤 Zihan Xiao, Eleni Georganta, Anna‐Sophie Ulfert
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1016/j.chb.2026.109280</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>团队绩效</category><category>社会互动</category><category>人机交互(HCI)</category><category>智能体/Agent</category><category>人机协作</category><category>社交机器人</category><category>对话式 AI</category>
     </item>    <item>
@@ -417,68 +479,6 @@ AI 分: 4.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2611.34709v1</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>社会支持</category><category>信任</category><category>伦理</category><category>计算机中介传播</category><category>GenAI</category><category>LLM</category><category>智能体/Agent</category><category>推荐算法</category>
-    </item>    <item>
-      <title>叩响心灵之门：语音LLM伴侣在老年人日常生活中的混合方法实地研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47484</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47484</guid>
-      <description>📝 叩响心灵之门：语音LLM伴侣在老年人日常生活中的混合方法实地研究
-EN: Knocking on Minds Door; A Mixed-Methods Field Study of a Voice LLM Companion in Older Adults Daily Lives
-
-💡 研究基于大语言模型的语音伴侣在老年人日常生活中的应用效果与持续使用动因。通过为期两周的混合方法实地研究（33名韩国社区老年人），发现主动发起通话、具备个性化规则与记忆的语音伴侣能显著降低参与者的孤独感与抑郁水平。情感连接源于被称呼姓名、被记住和情感互惠。持续使用与个性化规则、交互可及性及用户对频率/话题的控制相关。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Inhee Cho, Jinyoung Jeong, Byung Ju Kim, Jiwon Baek, Jungmin Lee
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.33727v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI伴侣/陪伴</category><category>孤独感</category><category>社会支持</category><category>情感连接</category><category>自我表露</category><category>老人/无障碍</category><category>LLM</category><category>聊天机器人</category>
-    </item>    <item>
-      <title>LifeLoom：利用LLM支持老年人情感适应性数字生活叙事</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47469</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47469</guid>
-      <description>📝 LifeLoom：利用LLM支持老年人情感适应性数字生活叙事
-EN: LifeLoom: Supporting Emotionally Adaptive Digital Life Storytelling for Older Adults with LLMs
-
-💡 研究针对老年人数字生活故事讲述中机会有限、工具僵化的问题，开发了LifeLoom——一个由大语言模型驱动的移动端情感自适应系统。它结合结构化主题框架与自适应提示策略，根据用户情感投入动态调整自我表露深度，通过多轮对话引导反思并生成第一人称叙事摘要。一项为期12天的实地研究表明，情感响应的LLM对话能有效支持老年人的数字故事讲述、记忆重建与自我表达，为面向老龄人口的移动AI叙事工具提供了设计启示。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Jiaoyun Yang, Yuan Cai, Wanru Shi, Jia Zhou, Honglin Chen
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>老年人/无障碍</category><category>自我表露</category><category>情感支持</category><category>叙事/故事讲述</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>AI 伴侣/陪伴</category>
-    </item>    <item>
-      <title>部署AI移动工具以支持混合视力家庭通过创意视觉解读建立连接</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47462</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47462</guid>
-      <description>📝 部署AI移动工具以支持混合视力家庭通过创意视觉解读建立连接
-EN: Deploying an AI-Powered Mobile Tool to Support Connection Through Creative Visual Interpretation in Mixed Visual-Ability Families
-
-💡 研究部署了一款名为ArtInsight的AI移动工具，旨在支持混合视力家庭（盲人或低视力成年人与视力正常的儿童）通过创意视觉解读建立连接。该系统为BLV成人提供儿童艺术作品、图画书等的AI生成描述。一项为期三周、涉及七个家庭的实地部署显示，工具通过揭示新细节引发了有意义的对话，减轻了儿童描述自己作品的压力，并促进了更多关于艺术品的讨论。研究反思了AI视觉解读系统对全体家庭成员的影响，不仅为BLV成人提供了访问途径，也支持了儿童的情感及其对AI的理解。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Arnavi Chheda-Kothary, Ritesh Kanchi, Chris Sanders, Kevin Xiao, Jon E. Froehlich
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>儿童/老人/无障碍</category><category>家庭关系</category><category>社会支持</category><category>人机交互(HCI)</category><category>多模态</category><category>图像生成</category><category>GenAI</category><category>社交机器人</category>
-    </item>    <item>
-      <title>理解移动社交媒体使用中AI介导的情感支持：一项技术探针研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47453</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47453</guid>
-      <description>📝 理解移动社交媒体使用中AI介导的情感支持：一项技术探针研究
-EN: Understanding AI-Mediated Emotional Support in Mobile Social Media Use: A Technology Probe Study
-
-💡 研究探索在移动社交媒体使用中，AI如何为算法触发的情感焦虑提供即时支持。通过向241名用户部署一个名为TriggerDetector的LLM技术探针，发现AI生成的解释能作为意义建构资源，帮助用户感到被理解，但也引入了权威感，可能影响用户对建议的解读与行动，尤其对低自我效能感用户可能造成负面归因。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Yiwen Shang, Yangtao Ge, Lucy J Robinson, Encong Wang, Caroline Claisse
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>情感支持</category><category>社会支持</category><category>社交媒体</category><category>人机交互(HCI)</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>情感计算</category>
     </item>
   </channel>
 </rss>
