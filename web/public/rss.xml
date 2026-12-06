@@ -6,7 +6,7 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:15:13 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
       <title>博物馆参观者如何与AI聊天机器人导览互动？三星堆博物馆用户行为与使用模式实地研究</title>
@@ -48,7 +48,7 @@ EN: AI advice in legal decision-making shapes discretionary judgments and empath
 💡 研究考察AI建议如何影响法律决策过程，特别是对自由裁量判断和共情投入的塑造作用。探讨决策者在获得AI辅助时，其判断的客观性、对案件当事人的情感理解以及最终决策结果可能发生的变化。
 
 📚 CHB · 2026 · 引用 0
-👤 Eva-Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong
+👤 Eva‐Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong
 
 AI 分: 4.0 / 领域分: 3.0</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
@@ -62,10 +62,12 @@ EN: When Humans Obey AI: Development of the Obedience to Artificial Intelligence
 
 💡 研究人类服从AI决策的现象，开发了“服从人工智能量表”以测量此倾向，并提出了一个双路径动机框架来解释服从行为背后的心理机制。该框架可能区分了基于工具性计算（如效率、准确性）和基于社会情感（如信任、权威感知）的两种服从路径，旨在深化对AI时代人机权力动态的理解。
 
-📚 CHB · 2026 · 引用 0
-👤 Gabriel R. Lau, Eddie M.W. Tong, Yeun Joon Kim, Andree Hartanto
+📚 CHB · 2026 · 引用 2
+👤 Gabriel Rongyang Lau, Eddie M. W. Tong, Yeun Joon Kim, Andree Hartanto
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.31234/osf.io/a63eq_v1</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <category>信任</category><category>人机交互(HCI)</category><category>伦理</category><category>AI治理</category><category>AI 治理</category><category>AI 伦理</category><category>人机交互</category>
     </item>    <item>
