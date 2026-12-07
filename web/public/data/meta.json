@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T10:15:13.566343Z",
+  "generated_at": "2026-12-07T11:15:25.816617Z",
   "totals": {
-    "papers_indexed": 48146,
-    "papers_scored": 31943,
-    "papers_ai_relevant": 2358
+    "papers_indexed": 48176,
+    "papers_scored": 31985,
+    "papers_ai_relevant": 2360
   },
   "journals": [
     {
@@ -18,7 +18,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcmc",
-      "papers_indexed": 777,
+      "papers_indexed": 778,
       "papers_ai_relevant": 25
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 1967,
+      "papers_indexed": 1968,
       "papers_ai_relevant": 34
     },
     {
@@ -180,8 +180,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/hihc20",
-      "papers_indexed": 4524,
-      "papers_ai_relevant": 622
+      "papers_indexed": 4532,
+      "papers_ai_relevant": 623
     },
     {
       "abbr": "JSPR",
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spr",
-      "papers_indexed": 1939,
+      "papers_indexed": 1942,
       "papers_ai_relevant": 11
     },
     {
@@ -209,7 +209,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/14756811",
-      "papers_indexed": 805,
+      "papers_indexed": 809,
       "papers_ai_relevant": 2
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 7745,
+      "papers_indexed": 7750,
       "papers_ai_relevant": 12
     },
     {
@@ -237,7 +237,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/psp",
-      "papers_indexed": 3819,
+      "papers_indexed": 3821,
       "papers_ai_relevant": 6
     },
     {
@@ -251,7 +251,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spp",
-      "papers_indexed": 1225,
+      "papers_indexed": 1227,
       "papers_ai_relevant": 3
     },
     {
@@ -265,7 +265,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology",
-      "papers_indexed": 3085,
+      "papers_indexed": 3087,
       "papers_ai_relevant": 9
     },
     {
@@ -279,7 +279,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/tochi",
-      "papers_indexed": 885,
+      "papers_indexed": 886,
       "papers_ai_relevant": 32
     },
     {
@@ -397,8 +397,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://arxiv.org/",
-      "papers_indexed": 1420,
-      "papers_ai_relevant": 781
+      "papers_indexed": 1421,
+      "papers_ai_relevant": 782
     }
   ],
   "facets": {
@@ -419,12 +419,12 @@
       "2023": 240,
       "2024": 317,
       "2025": 565,
-      "2026": 892,
+      "2026": 894,
       "2027": 2
     },
     "journals": {
-      "IJHCI": 622,
-      "arXiv:cs.HC": 398,
+      "IJHCI": 623,
+      "arXiv:cs.HC": 399,
       "PACM-HCI": 305,
       "CHB": 281,
       "arXiv:cs.CL": 153,
@@ -457,19 +457,19 @@
       "arXiv:cs.MM": 1
     },
     "topic_tags": {
-      "人机交互(HCI)": 1355,
+      "人机交互(HCI)": 1356,
       "拟人化": 647,
-      "信任": 556,
+      "信任": 557,
       "人机信任": 444,
       "计算机中介传播": 362,
-      "伦理": 358,
+      "伦理": 359,
       "情感支持": 322,
-      "社会互动": 318,
+      "社会互动": 319,
       "AI治理": 303,
-      "人机协作": 287,
+      "人机协作": 288,
       "社交机器人": 268,
       "社会临场": 265,
-      "社会支持": 262,
+      "社会支持": 263,
       "聊天机器人": 240,
       "AI伴侣/陪伴": 237,
       "情感连接": 218,
@@ -509,18 +509,18 @@
       "老人/无障碍": 13
     },
     "ai_type_tags": {
-      "对话式 AI": 797,
+      "对话式 AI": 798,
       "LLM": 772,
       "聊天机器人": 668,
-      "GenAI": 614,
+      "GenAI": 615,
       "社交机器人": 494,
-      "智能体/Agent": 438,
-      "人机交互": 405,
-      "人机协作": 264,
+      "智能体/Agent": 439,
+      "人机交互": 406,
+      "人机协作": 265,
       "多模态": 221,
       "对话式AI": 216,
-      "AI 伦理": 193,
-      "AI 伴侣": 178,
+      "AI 伦理": 194,
+      "AI 伴侣": 179,
       "AI 中介传播": 149,
       "推荐算法": 148,
       "AI 治理": 147,
