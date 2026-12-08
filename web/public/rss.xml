@@ -6,9 +6,145 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:15:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:01:54 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>最小化AI中介沟通中的极化与分歧</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48271</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48271</guid>
+      <description>📝 最小化AI中介沟通中的极化与分歧
+EN: Minimizing Polarization and Disagreement in AI-Mediated Communication
+
+💡 研究关注社交媒体中AI辅助撰写和修改消息可能放大用户观点极化与分歧的问题。通过引入一个AI中介的Friedkin-Johnsen意见动力学模型，其中AI在保持立场的同时放大观点强度，研究旨在探索算法干预以最小化极化与分歧。核心是提出“AI中介停用问题”：在有限用户中停用AI中介，以最小化均衡时的极化-分歧指数。该问题被证明是强不可近似的，因此研究设计了实用的启发式算法（AIS-Greedy），利用近似改进分数高效筛选候选用户，避免大规模网络上的繁重计算。
+
+📚 arXiv:cs.SI · 2026 · 引用 0
+👤 Atsushi Miyauchi
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.08941v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI中介传播</category><category>极化</category><category>社交媒体</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>推荐算法</category><category>AI 治理</category>
+    </item>    <item>
+      <title>MemMESC：面向多模态情感支持对话的情感图式记忆框架</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48269</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48269</guid>
+      <description>📝 MemMESC：面向多模态情感支持对话的情感图式记忆框架
+EN: MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation
+
+💡 研究旨在提升多模态情感支持对话的长期情境感知能力。现有方法依赖短期上下文，忽略了塑造用户情绪问题的长期历史信息（如关键人物、事件及其互动）。为此，提出了MemMESC框架，通过动态情感图式记忆库组织用户档案与历史，并训练管理器来更新记忆。系统通过检索相关记忆，生成更具情境感知和针对性的情感支持回应。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Bojun Jin, Geng Tu, Taiyu Niu, Yang Sun, Qianlong Wang
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.10920v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>情感支持</category><category>社会支持</category><category>共情</category><category>人机交互(HCI)</category><category>LLM</category><category>多模态</category><category>聊天机器人</category><category>AI 治疗师</category>
+    </item>    <item>
+      <title>Co-RAG：面向情感支持的认知扭曲感知检索增强生成</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48268</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48268</guid>
+      <description>📝 Co-RAG：面向情感支持的认知扭曲感知检索增强生成
+EN: Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support
+
+💡 研究关注于提升情感支持对话中检索增强生成的效果。传统方法基于完整案例的语义相似性检索，可能忽略核心的认知扭曲问题。Co-RAG方法将检索单元细化为与认知扭曲相关的证据-策略序列。对于新查询，它识别认知扭曲单元并检索对齐的序列作为生成指导。实验表明，该方法在自动和人工评估中优于基线模型，并在跨数据集上展现出良好的迁移性。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Qi Chen, Dexi Liu
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.11526v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>情感支持</category><category>AI治疗师</category><category>人机交互(HCI)</category><category>信任</category><category>LLM</category><category>检索增强生成(RAG)</category><category>聊天机器人</category><category>AI 治疗师</category>
+    </item>    <item>
+      <title>人类还是AI？协作中的伙伴身份与社会关系差异</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48267</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48267</guid>
+      <description>📝 人类还是AI？协作中的伙伴身份与社会关系差异
+EN: Human or AI? Partner identity and social-relational differences in collaboration
+
+💡 研究探讨了在NASA月球生存任务中，与一个被明确标识为AI或伪装为人类的LLM聊天机器人合作时，伙伴身份（AI vs. 人类）如何影响协作。采用单因素被试间设计（N=241）。结果显示，伙伴身份主要影响社会关系层面的协作行为（AI条件下关系维系行为更少），而非任务功能或主观体验。任务表现、主观协作体验及对伙伴的感知（如信任、亲近感、能力）均无显著差异，贝叶斯分析支持这些零效应。社会关系效应受参与者AI相关倾向、宜人性及注意力分配等因素调节。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Jianan Zhou, Ranya Aloufi, Rongxuan Li, David Boyle, Talya Porat
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.08725v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>信任</category><category>社会互动</category><category>拟人化</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>拟人化溢价：拟人化与信息准确性如何影响对AI生成新闻主播的信任、可信度及视觉注意</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48266</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48266</guid>
+      <description>📝 拟人化溢价：拟人化与信息准确性如何影响对AI生成新闻主播的信任、可信度及视觉注意
+EN: The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor
+
+💡 研究考察AI生成新闻主播的拟人化程度和信息准确性如何影响观众的信任、可信度感知和视觉注意力。92名成人观看不同拟人化水平（低、中、高）主播播报不同准确性（准确、模糊、夸大）新闻的短片。结果发现，信任和可信度随拟人化水平提高而上升，但存在边际递减效应；信息准确性影响较小，夸大陈述可信度最低，但准确陈述并未优于模糊陈述。高拟人化主播即使夸大陈述，其可信度仍可能高于低拟人化主播的准确陈述，表明拟人化存在“人性溢价”，需辅以准确性保障。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Aikaterini Salpa, Konstantina Michail, Eleni Konsolaki, Panagiotis Kourtesis
+
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.10045v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟人化</category><category>信任</category><category>可信度</category><category>社会临场</category><category>GenAI</category><category>多模态</category><category>AI 治理</category><category>AI 伦理</category>
+    </item>    <item>
+      <title>AI使用限制与令牌焦虑：资源可见性对模型选择、提示及AI推荐信任的影响</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48264</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48264</guid>
+      <description>📝 AI使用限制与令牌焦虑：资源可见性对模型选择、提示及AI推荐信任的影响
+EN: AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations
+
+💡 研究探讨AI使用限制（如令牌预算）对用户行为的影响。通过对频繁用户的调查和实验，发现资源可见性（如显示使用量和成本）显著增加了用户的令牌焦虑、模型切换和探索行为，但并未减少资源消耗或改变提示策略。用户虽信任模型推荐，却很少采纳。结果表明，资源可见性不等于资源可管理性，并对受限环境下的界面设计提出了建议。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Felicia Fang-Yi Tan, Sandeep Avula, Oded Nov
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.11559v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>信任</category><category>成瘾/依赖</category><category>AI治理</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category><category>AI 治理</category>
+    </item>    <item>
+      <title>“机器人在倾听我”：探索神经多样性用户在LLM驱动人机协作中的教师角色</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48263</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48263</guid>
+      <description>📝 “机器人在倾听我”：探索神经多样性用户在LLM驱动人机协作中的教师角色
+EN: "The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration
+
+💡 研究探索了神经多样性（ND）与神经典型（NT）用户在与LLM驱动的机器狗协作中的互动模式差异。开发了一款可由用户引导完成协作任务的机器狗，并比较了有智力与发展障碍的ND年轻成人与NT参与者的互动。结果显示，NT用户倾向于将机器人视为追求效率的功能性工具，而ND用户则更重视互动，通过反馈和指导将机器人视为可教导的伙伴。这种互动模式为ND用户带来了自我效能感和情感连接。研究主张机器人设计应超越效率中心，为不同认知特征的用户创造赋能与连接的机会。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Seungwan Jin, Rachel Lowy, Yeonsoo Chang, Dongyeop Kang, Jeyoun Dong
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.09151v1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>社交机器人</category><category>儿童/老人/无障碍</category><category>情感连接</category><category>LLM</category><category>社交机器人</category><category>智能体/Agent</category>
+    </item>    <item>
+      <title>AI时代的不确定性应对：AI焦虑与AI依赖作为无法忍受不确定性与心理健康间的链式中介</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48222</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48222</guid>
+      <description>📝 AI时代的不确定性应对：AI焦虑与AI依赖作为无法忍受不确定性与心理健康间的链式中介
+EN: Navigating Uncertainty in the Age of AI: AI Anxiety and AI Dependence as Serial Mediators Between Intolerance of Uncertainty and Mental Well-Being
+
+💡 研究探讨在AI技术融入日常生活的背景下，个体对不确定性的容忍度如何通过AI焦虑和AI依赖的链式中介作用，影响其心理健康。对448名参与者的结构方程模型分析发现，对不确定性的不耐受会直接或通过引发AI焦虑、进而导致AI依赖，最终对心理健康产生负面影响。这揭示了人机互动中的复杂心理动态，为针对AI相关困扰的预防性干预提供了依据。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Berkan Can Kara
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.17605/osf.io/37wrp</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI焦虑</category><category>AI依赖</category><category>心理健康</category><category>人机交互(HCI)</category><category>AI 伦理</category><category>人机交互</category>
+    </item>    <item>
       <title>MayDay：设计用于中断管理与任务恢复的职场AI助手</title>
       <link>https://sr-ai-papers.vercel.app/papers/48176</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48176</guid>
@@ -353,134 +489,6 @@ EN: When AI Health Advice Triggers Resistance: The Role of Visual Human-Likeness
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>拟人化</category><category>社会临场</category><category>信任</category><category>人机交互(HCI)</category><category>对话式 AI</category><category>虚拟助手</category><category>社交机器人</category><category>情感计算</category>
-    </item>    <item>
-      <title>AI 中介传播可减少基于观点的网络隔离</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47736</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47736</guid>
-      <description>📝 AI 中介传播可减少基于观点的网络隔离
-EN: AI-mediated communication can reduce opinion-based network segregation
-
-💡 研究探讨AI中介传播（如聊天机器人或算法推荐）是否能够减少基于观点的网络隔离。通过实验或计算模拟方法，发现AI可以设计信息流或连接，促进不同观点群体间的接触，从而降低网络中的意见极化与隔离现象。
-
-📚 CHB · 2026 · 引用 5
-👤 Faria Huq, Elijah L. Claggett, Hirokazu Shirado
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1016/j.chb.2026.109265</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>计算机中介传播</category><category>AI中介传播</category><category>网络心理学</category><category>社会互动</category><category>AI 中介传播</category><category>推荐算法</category><category>聊天机器人</category>
-    </item>    <item>
-      <title>超越人类多样性：AI 团队成员对团队绩效的影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47735</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47735</guid>
-      <description>📝 超越人类多样性：AI 团队成员对团队绩效的影响
-EN: Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance
-
-💡 研究探索在团队中引入AI成员（如协作智能体）如何影响团队绩效。超越传统人类多样性视角，通过实验或田野研究，考察AI的角色、能力与互动方式对团队决策、创造力及整体表现的影响，揭示人机协作团队的新动态。
-
-📚 CHB · 2026 · 引用 0
-👤 Zihan Xiao, Eleni Georganta, Anna‐Sophie Ulfert
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1016/j.chb.2026.109280</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>团队绩效</category><category>社会互动</category><category>人机交互(HCI)</category><category>智能体/Agent</category><category>人机协作</category><category>社交机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>数字化社会中的自动化传播：特刊导言</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47721</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47721</guid>
-      <description>📝 数字化社会中的自动化传播：特刊导言
-EN: Automating communication in the digital society: Editorial to the special issue
-
-💡 本文作为特刊导论，探讨自动化在数字化社会中的核心角色，尤其关注人机互动如何重塑主体性、能动性与赋权。文章批判性地审视人类活动向机器操作的转化及其社会后果，涵盖从新闻业到社会运动等多元场景，旨在理解由复杂数字基础设施维系的社会动态变迁。
-
-📚 NMS · 2026 · 引用 0
-👤 Christian Katzenbach, Christian Pentzold
-
-AI 分: 4.0 / 领域分: 3.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>AI治理</category><category>伦理</category><category>计算机中介传播</category><category>GenAI</category><category>AI 中介传播</category><category>AI 治理</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>CoPlay：作为游戏伙伴学习何时发言与表达内容</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47714</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47714</guid>
-      <description>📝 CoPlay：作为游戏伙伴学习何时发言与表达内容
-EN: CoPlay: Learning When to Speak and What to Say as Game Companions
-
-💡 研究游戏伴侣AI如何决定何时说话及说什么。将陪伴任务分解为被动应答与主动干预两种模式，并构建了包含大量游戏视频与事件标注的CoPlayBench基准。通过监督微调与强化学习训练的CoPlayer模型，在提供正确建议与适时干预方面显著优于前沿模型，其主动发言也更符合人类标注的合适时机。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Chenkai Pan, Xinglong Xu, Yuxia Zhu, Wenhui Ren, Jintao Chen
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.37162v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>社交机器人</category><category>人机协作</category><category>游戏</category><category>对话式 AI</category><category>智能体/Agent</category><category>多模态</category><category>LLM</category>
-    </item>    <item>
-      <title>Know Your Role, Take Your Turn：社会情境下的多方对话智能体</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47712</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47712</guid>
-      <description>📝 Know Your Role, Take Your Turn：社会情境下的多方对话智能体
-EN: Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents
-
-💡 研究AI智能体如何参与动态多方对话，需理解社会角色、识别话语对象、决定发言时机并恰当回应。通过包含对象识别、话轮判断和回复生成的三阶段诊断框架，评估了不同社会关系信息（无、位置、关系）对LLM能力的影响。结果显示，关系感知提示能持续提升中文对话中的对象识别能力，尤其在基于角色的指代上，并有助于改善话轮判断与回复生成。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Jing Jin, An-Zi Yen, Hen-Hsen Huang, Hsin-Hsi Chen
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.37659v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>对话式AI</category><category>社交机器人</category><category>社会互动</category><category>计算机中介传播</category><category>LLM</category><category>聊天机器人</category><category>智能体/Agent</category><category>人机交互</category>
-    </item>    <item>
-      <title>生成式人工智能使用模式及其与父母屏幕时间的关联：一项横断面研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47668</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47668</guid>
-      <description>📝 生成式人工智能使用模式及其与父母屏幕时间的关联：一项横断面研究
-EN: Patterns of generative artificial intelligence use and associations with parental screen time: A cross-sectional study
-
-💡 该研究探讨父母使用生成式人工智能的模式与其自身屏幕时间之间的关联。采用横断面研究方法，调查了生成式AI的使用习惯如何影响父母的屏幕使用行为。研究发现，父母对生成式AI的特定使用模式与其总体屏幕时间存在显著相关性，提示AI工具的引入可能改变家庭数字媒体生态与个人行为。
-
-📚 TI · 2026 · 引用 0
-👤 Yousuke Imanishi, Maria Iorini, Sinchul Jwa, Masahiko Sakamoto, Ichiro Wada
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>成瘾/依赖</category><category>社交媒体</category><category>计算机中介传播</category><category>GenAI</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>脚本化亲密：中国角色扮演平台星夜中的人机亲密关系建构</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47667</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47667</guid>
-      <description>📝 脚本化亲密：中国角色扮演平台星夜中的人机亲密关系建构
-EN: Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe
-
-💡 研究以中国AI角色扮演平台“星野”为案例，探讨生成式AI如何催生新型数字亲密关系。通过分析技术安排、人机协作与社群互动，提出“脚本化亲密”概念，指由平台引导的关系配置、协作式角色扮演和情感的社群性再生产共同建构的关系形式。研究发现，数字亲密超越了二元互动，成为一种可被制度性组织的关系实践。
-
-📚 SMS · 2026 · 引用 0
-👤 Yifei Zhao, Bingrong Yu, Dan Liu
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机亲密关系</category><category>虚拟伴侣</category><category>拟社会关系</category><category>在线社群</category><category>GenAI</category><category>聊天机器人</category><category>AI 伴侣</category><category>社交机器人</category>
-    </item>    <item>
-      <title>生成式AI是助手还是伴侣？健康信息寻求与AI生成建议采纳意愿的双路径模型</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47657</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47657</guid>
-      <description>📝 生成式AI是助手还是伴侣？健康信息寻求与AI生成建议采纳意愿的双路径模型
-EN: Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions
-
-💡 研究探讨用户将生成式AI视为健康信息寻求的助手还是伴侣，如何影响其对AI生成建议的采纳意愿。提出一个双路径模型，区分工具性（助手）与社会情感性（伴侣）两种使用路径，并检验它们如何通过不同的心理机制（如信任、社会临场感）影响采纳意图。核心发现揭示了用户对AI的角色认知是影响健康建议采纳的关键前因变量。
-
-📚 CHB · 2026 · 引用 0
-👤 Joon Soo Lim, Nalae Hong
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>社会支持</category><category>人机信任</category><category>AI伴侣/陪伴</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>AI 伴侣</category>
     </item>
   </channel>
 </rss>
