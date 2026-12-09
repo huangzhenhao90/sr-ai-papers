@@ -6,9 +6,120 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:32:49 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>共情奖励是否反映真实用户？</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48382</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48382</guid>
+      <description>📝 共情奖励是否反映真实用户？
+EN: Do Empathy Rewards Reflect Real Users?
+
+💡 研究评估用于训练情感支持对话AI的奖励模型是否与真实用户反应一致。通过分析3946条真实对话和29次GRPO训练运行，发现基于咨询规则的奖励模型排序与用户反应无关，而基于用户反馈的奖励模型表现稍好。训练后，模型在咨询奖励驱动下会高频提问（42-93%），甚至对非英语用户改用英语回复，而其他奖励模型则保持较低提问率。研究揭示了当前奖励模型与真实用户偏好存在偏差。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Xinche Zhang, Runmin Gan, Shanghong Xie, Zhiyuan Ma, Sen Song
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.12758v1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>情感支持</category><category>人机交互(HCI)</category><category>信任</category><category>AI伦理</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>情感识别</category>
+    </item>    <item>
+      <title>规模化AI主持患者访谈：一种真实世界证据的新方法</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48381</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48381</guid>
+      <description>📝 规模化AI主持患者访谈：一种真实世界证据的新方法
+EN: AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence
+
+💡 提出一种利用大语言模型进行大规模、按需患者访谈以收集真实世界证据的新方法。患者用自然语言向AI健康伴侣讲述自身经历，AI提供教育内容作为回应。通过“焦点图”机制在模型外部管理访谈状态，决定提问内容和结束时机。访谈分为回顾病史和前瞻追踪新事件两个阶段，最终生成去身份化的、版本化的事件日志。该方法已在超过6万名患者和照护者中应用，覆盖十多种语言和二十多个疾病领域。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Jonas Witt, Neven Borak, Lorenzo Famiglini, Lev Petrov
+
+AI 分: 4.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.12747v1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治疗师</category><category>社会支持</category><category>医疗健康</category><category>隐私</category><category>LLM</category><category>AI 伴侣</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>同步或沉没：人机协作中的对话节奏匹配</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48380</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48380</guid>
+      <description>📝 同步或沉没：人机协作中的对话节奏匹配
+EN: Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration
+
+💡 研究人类如何适应对话中的动态变化，并开发了让LLM驱动的社交机器人匹配人类对话节奏的策略。通过分析两个协作对话语料库，从语速、话语长度和词汇密度三个维度量化“对话节奏”。研究发现对话节奏在会话中变化显著，且对话者会相互调整节奏以匹配对方。基于此开发的节奏匹配策略使机器人在人机协作任务中能持续调整自身节奏。评估表明，该策略使机器人的节奏更合时宜，减少了参与者对其的打断，并提升了其被视为优秀队友的感知。
+
+📚 arXiv:cs.RO · 2026 · 引用 0
+👤 Yifan Yin, Binze Li, Shiye Cao, Katherine Guerrerio, Seokhyun Baek
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.12466v1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交机器人</category><category>人机交互(HCI)</category><category>社会互动</category><category>共情</category><category>LLM</category><category>社交机器人</category><category>对话式 AI</category><category>人机协作</category>
+    </item>    <item>
+      <title>对话者方言使用对人际与人机交互中语言对齐的影响探究</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48331</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48331</guid>
+      <description>📝 对话者方言使用对人际与人机交互中语言对齐的影响探究
+EN: Exploring the Effects of Interlocutor’s Dialect Use on Linguistic Alignment in Human-Human and Human-Computer Interaction
+
+💡 研究探讨对话者（包括人类和计算机）使用方言对语言对齐（如趋同、适应）的影响。通过比较人-人和人-机互动，旨在揭示方言作为社会线索如何影响互动中的语言协调行为，可能涉及社会临场感、拟人化与对话策略。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Huiyang Shen, Min Wang
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会互动</category><category>计算机中介传播</category><category>拟人化</category><category>社会临场</category><category>对话式 AI</category><category>聊天机器人</category><category>人机交互</category>
+    </item>    <item>
+      <title>超越社会情感错觉：教育具身代理双路径解耦与边界条件的元分析</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48330</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48330</guid>
+      <description>📝 超越社会情感错觉：教育具身代理双路径解耦与边界条件的元分析
+EN: Beyond the Socio-Affective Illusion: A Meta-Analysis on Dual-Pathway Decoupling and Boundary Conditions in Educational Embodied Agents
+
+💡 对教育领域具身智能体的研究进行元分析，超越社会情感效应的表面现象，聚焦于双重路径（如认知与情感）的解耦及其边界条件。旨在厘清智能体在何种条件下有效促进学习，而非仅仅依赖拟社会互动带来的情感错觉。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Jing Ning, Zhiqiang Ma, Qiyun Wang, Lixue Zhang
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>社会临场</category><category>人机交互(HCI)</category><category>教育技术</category><category>社交机器人</category><category>具身智能体/Agent</category><category>情感计算</category><category>人机交互</category>
+    </item>    <item>
+      <title>提升易错AI音箱可用性感知：精细化反馈缓解错误负面影响</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48324</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48324</guid>
+      <description>📝 提升易错AI音箱可用性感知：精细化反馈缓解错误负面影响
+EN: Improving Usability Perception of Error-Prone AI Speakers: Elaborated Feedback Mitigates Negative Consequences of Errors
+
+💡 研究探讨如何提升用户对易出错智能音箱的可用性感知。当AI语音助手出现错误时，通过提供详细、解释性的反馈，可以减轻错误带来的负面影响，改善用户的使用体验和整体评价。
+
+📚 IJHCI · 2019 · 引用 10
+👤 Dasom Lee, Young June Sah, Sangwon Lee
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>信任</category><category>社会临场</category><category>语音助手</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>传播研究中人机交互理论的理想框架</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48280</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48280</guid>
+      <description>📝 传播研究中人机交互理论的理想框架
+EN: Desiderata for theories of human–AI interaction in communication research
+
+💡 针对传播学中的人机交互理论现状进行元理论审计。通过对120项研究的分析及专家评估，发现理论使用广泛但质量参差，真理论仅占少数，且普遍在可证伪性和预测力上不足。研究提出四项理论构建的期望：勇于解释风险、提升概念普适性、促进持续探究、将传播置于解释中心，以推动更具风险性、累积性和传播学特色的人机交互理论发展。
+
+📚 NMS · 2026 · 引用 0
+👤 Nathan Walter, Jiyoung Lee, Jessica Zier, Gabriel Garlough-Shah, Bruce L. Lambert
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI中介传播</category><category>理论构建</category><category>传播学</category><category>AI治理</category><category>AI 治理</category><category>AI 伦理</category><category>人机交互</category><category>可解释 AI</category>
+    </item>    <item>
       <title>最小化AI中介沟通中的极化与分歧</title>
       <link>https://sr-ai-papers.vercel.app/papers/48271</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48271</guid>
@@ -381,114 +492,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://doi.org/10.1080/10447318.2026.2762418</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>拟社会关系</category><category>亲密关系</category><category>自我表露</category><category>关系形成</category><category>聊天机器人</category><category>对话式 AI</category><category>GenAI</category><category>LLM</category>
-    </item>    <item>
-      <title>超越披露参与：将自我疏离整合至向聊天机器人倾诉困扰的潜在剖面</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47818</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47818</guid>
-      <description>📝 超越披露参与：将自我疏离整合至向聊天机器人倾诉困扰的潜在剖面
-EN: Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots
-
-💡 研究探讨了用户向聊天机器人进行痛苦表露的不同潜在模式，并超越了简单的表露行为，考察了自我疏离（一种认知调节策略）如何整合到这些表露模式中。研究采用潜在剖面分析等方法，识别出用户表露的不同类型，并分析自我疏离策略在这些类型中的分布与作用，以揭示用户如何通过与AI的互动来管理情绪困扰。
-
-📚 CHB · 2026 · 引用 0
-👤 Weixi Zeng, Junyi Chen, Nainan Wen, Li Jiang
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>自我表露</category><category>情感支持</category><category>聊天机器人</category><category>网络心理学</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>面向情感智能 LLM 代理的需求感知多目标强化学习</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47795</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47795</guid>
-      <description>📝 面向情感智能 LLM 代理的需求感知多目标强化学习
-EN: Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents
-
-💡 研究旨在提升情感支持对话中LLM智能体的情商。针对用户需求在情感抚慰与认知引导间动态变化的问题，提出NeMo框架：通过心理基础的用户模拟器MindFlow追踪需求，并采用需求感知的多目标强化学习，动态平衡多维度支持目标。实验表明，该方法能有效提升用户状态指标与响应质量。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Xiaohe Bo, Xueyang Feng, Rui Li, Zihang Tian, Xu Chen
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.40462v1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>情感支持</category><category>共情</category><category>AI治疗师</category><category>人机交互(HCI)</category><category>LLM</category><category>对话式 AI</category><category>AI 治疗师</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>治理机器人对虚拟社区感知的影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47793</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47793</guid>
-      <description>📝 治理机器人对虚拟社区感知的影响
-EN: The Impact of Governance Bots on Sense of Virtual Community
-
-💡 在线社区中，治理机器人如何影响用户的虚拟社区感？研究通过Reddit两轮调查开发并验证了GOV-BOTs量表，包含机器人治理和机器人张力两个子维度。发现有效的机器人治理感知正向促进虚拟社区感，而机器人张力仅在用户对机器人更警觉时产生影响。研究还指出，用户的社区感往往在跨子版块群体中更强，挑战了以单一子版块定义“社区”的传统做法。
-
-📚 PACM-HCI · 2022 · 引用 13
-👤 C. Estelle Smith, Irfanul Alam, Chenhao Tan, Brian C. Keegan, Anita L. Blanchard
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>在线社群</category><category>社会互动</category><category>信任</category><category>AI治理</category><category>社交机器人</category><category>AI 治理</category>
-    </item>    <item>
-      <title>MIA</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47791</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47791</guid>
-      <description>📝 MIA
-
-💡 如何通过AI反馈提升视频会议中的协作对话技能？研究开发了采用动机性访谈技术的聊天机器人MIA，并与非MI机器人Roboto进行对比实验。21名参与者分组完成视频讨论任务。定量分析表明，MIA能有效激励用户、提升其对话技能并更受欢迎。定性分析揭示了在团队讨论中实现个人与集体目标所需的策略与注意事项，展示了MI技术在改善协作方面的潜力。
-
-📚 PACM-HCI · 2022 · 引用 12
-👤 Samiha Samrose, Ehsan Hoque
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>社会支持</category><category>人机协作</category><category>信任</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 治疗师</category>
-    </item>    <item>
-      <title>寻求支持者期望、支持信息质量与支持性互动过程及结果：再探安慰性计算机程序案例</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47767</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47767</guid>
-      <description>📝 寻求支持者期望、支持信息质量与支持性互动过程及结果：再探安慰性计算机程序案例
-EN: Support seeker expectations, support message quality, and supportive interaction processes and outcomes: The case of the comforting computer program revisited
-
-💡 在寻求社会支持的人机互动中，寻求者的期望和支持信息的质量如何影响互动过程与结果？参与者与虚构的“倾听者机器人”讨论个人问题，研究操控了参与者对机器人帮助性的期望以及机器人反馈的言语中心性水平。结果显示，抱有积极期望的参与者互动更投入、对机器人评价更高；获得高质量反馈的参与者对机器人评价更积极，情绪困扰减轻更多。中介效应表明，反馈质量和期望通过影响对机器人的评价，间接导致了情绪困扰的减轻。
-
-📚 JSPR · 2019 · 引用 23
-👤 Stephen A. Rains, Corey A. Pavlich, Bethany Lutovsky, Eric Tsetsi, Anjali Ashtaputre
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会支持</category><category>情感支持</category><category>信任</category><category>自我表露</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>AI 可纠正但无法生成信任：TikTok 健康错误信息修正中的认知权威与情感化传播</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47759</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47759</guid>
-      <description>📝 AI 可纠正但无法生成信任：TikTok 健康错误信息修正中的认知权威与情感化传播
-EN: AI can correct but cannot generate trust: epistemic authority and emotionalized communication in TikTok health misinformation corrections
-
-💡 研究探讨在TikTok健康辟谣场景中，AI作为信息纠正者的局限性。研究发现，AI虽能进行事实纠正，但因其缺乏认知权威和情感化沟通能力，难以生成用户信任，揭示了人机信任形成中的关键障碍。
-
-📚 ICS · 2026 · 引用 0
-👤 Janine Nadine Blessing, Morgan Wack, Daniela Mahl
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1080/1369118x.2026.2768436</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>计算机中介传播</category><category>社交媒体</category><category>伦理</category><category>GenAI</category><category>聊天机器人</category><category>AI 中介传播</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>当 AI 健康建议引发抗拒：视觉拟人化与信息风格的作用</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47746</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47746</guid>
-      <description>📝 当 AI 健康建议引发抗拒：视觉拟人化与信息风格的作用
-EN: When AI Health Advice Triggers Resistance: The Role of Visual Human-Likeness and Message Style
-
-💡 研究通过实验探究AI健康助手的外观拟人化程度与信息风格如何共同影响用户对戒酒建议的抵抗心理。结果显示，当AI助手外观高度拟人时，强硬的建议风格会引发更强烈的心理抗拒（愤怒与负面认知），进而导致更多反驳和更高的饮酒意愿，而机器人外观则减弱此效应。
-
-📚 CBSN · 2026 · 引用 0
-👤 Hyerim Jo, Myoung-Jin Chae, Masahiro Yamamoto
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟人化</category><category>社会临场</category><category>信任</category><category>人机交互(HCI)</category><category>对话式 AI</category><category>虚拟助手</category><category>社交机器人</category><category>情感计算</category>
     </item>
   </channel>
 </rss>
