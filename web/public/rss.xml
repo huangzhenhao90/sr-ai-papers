@@ -6,9 +6,73 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:32:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:35:42 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>游客对混合人机导览的接受度</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48458</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48458</guid>
+      <description>📝 游客对混合人机导览的接受度
+EN: Visitor Acceptance of a Hybrid Human-AI Walking Tour
+
+💡 研究探索了在文化遗产导览中结合人类导游与基于大语言模型的历史人物AI角色（混合导览）的游客接受度。通过对马耳他实地导览的试点研究（n=34）发现，尽管几乎所有游客（97%）都对体验感到满意，但多数人（53%）仍偏好纯人类导览，仅18%偏好混合形式。满意度与偏好与游客和AI历史角色之间的拟社会互动相关，而非技术无缝性。这表明即使在AI接受度高的群体中，关系性障碍依然存在。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Mark Bugeja, Matthew Kenely, Matthew Mangion, Dylan Seychell
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.14714v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>社会临场</category><category>聊天机器人</category><category>人机交互(HCI)</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category>
+    </item>    <item>
+      <title>Tung Tung Tung Sahur：印尼移动媒体中的地方亲密性、全球荒诞性与日常AI</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48412</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48412</guid>
+      <description>📝 Tung Tung Tung Sahur：印尼移动媒体中的地方亲密性、全球荒诞性与日常AI
+EN: Tung Tung Tung Sahur: Local Intimacy, Glocal Absurdity, and Everyday AI in Indonesian Mobile Media
+
+💡 研究追踪了印度尼西亚病毒式传播的AI生成迷因“Tung Tung Tung Sahur”（TTTS），一个在斋月前出现的木质生物形象。通过调查、平台观察和实地考察，探讨了这个看似无意义的迷因如何揭示了AI与移动媒体在日常生活中的渗透。TTTS通过TikTok、WhatsApp、学校笑话、家庭对话和非正式玩具经济传播，其荒谬性展示了全球AI系统如何通过本地文化参照（如唤醒斋月晨食的鼓声）和日常社交实践，而非仅通过正式机构，融入日常生活并创造亲密感。
+
+📚 MMC · 2026 · 引用 0
+👤 Bart Barendregt
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1177/20501579261513586</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交媒体</category><category>在线社群</category><category>计算机中介传播</category><category>拟人化</category><category>GenAI</category><category>图像生成</category><category>社交媒体</category>
+    </item>    <item>
+      <title>当机器彼此对话：解构“社交媒体”中的“社交”意涵</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48407</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48407</guid>
+      <description>📝 当机器彼此对话：解构“社交媒体”中的“社交”意涵
+EN: When Machines Speak to Each Other: Unpacking the “Social” in “Social Media”
+
+💡 本文探讨“社交媒体”中“社交”的意涵，提出三种理解路径。研究指出，除了关注数字媒体如何改变、规制和塑造人际沟通与社会治理结构，更需审视智能技术之间的相互通信。这种机器间的对话，基于架构与界面设计，而非人类意图或社会规范，催生了一种全新的、由机器主导的“社会性”。
+
+📚 SMS · 2015 · 引用 16
+👤 Nishant Shah
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交媒体</category><category>计算机中介传播</category><category>社会互动</category><category>AI中介传播</category><category>AI中介传播</category><category>社交机器人</category><category>聊天机器人</category><category>AI治理</category>
+    </item>    <item>
+      <title>将“我”置于代言中：利用智能个人助理理解与概念化自我代言的维度</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48385</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48385</guid>
+      <description>📝 将“我”置于代言中：利用智能个人助理理解与概念化自我代言的维度
+EN: Putting the “Me” in endorsement: Understanding and conceptualizing dimensions of self-endorsement using intelligent personal assistants
+
+💡 实验研究探讨了“自我代言”广告策略在智能个人助理（IPA）中的应用。假设认为，当消费者认为IPA提供的品牌推荐是根据其个人特征和兴趣量身定制（自我代言）时，相比非定制的典型IPA推荐，会对品牌产生更积极的态度和购买意愿。研究证实了自我参照是内在机制，并指出感知互动性和认同感是边界条件。随着消费者将任务和决策外包给AI设备，需要警惕可能威胁其有效使用的新媒介偏见。
+
+📚 NMS · 2020 · 引用 25
+👤 Kristy A Hamilton, Seo Yoon Lee, Un Chae Chung, Weizi Liu, Brittany RL Duff
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>人机信任</category><category>自我表露</category><category>伦理</category><category>虚拟助手</category><category>语音助手</category><category>推荐算法</category><category>AI 伦理</category>
+    </item>    <item>
       <title>共情奖励是否反映真实用户？</title>
       <link>https://sr-ai-papers.vercel.app/papers/48382</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48382</guid>
@@ -114,7 +178,7 @@ EN: Desiderata for theories of human–AI interaction in communication research
 💡 针对传播学中的人机交互理论现状进行元理论审计。通过对120项研究的分析及专家评估，发现理论使用广泛但质量参差，真理论仅占少数，且普遍在可证伪性和预测力上不足。研究提出四项理论构建的期望：勇于解释风险、提升概念普适性、促进持续探究、将传播置于解释中心，以推动更具风险性、累积性和传播学特色的人机交互理论发展。
 
 📚 NMS · 2026 · 引用 0
-👤 Nathan Walter, Jiyoung Lee, Jessica Zier, Gabriel Garlough-Shah, Bruce L. Lambert
+👤 Nathan Walter, Jiyoung Lee, Jessica Zier, Gabriel Garlough-Shah, Bruce L Lambert
 
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
@@ -430,68 +494,6 @@ AI 分: 4.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.00736v1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI伴侣/陪伴</category><category>信任</category><category>情感支持</category><category>社会支持</category><category>聊天机器人</category><category>对话式 AI</category><category>情感计算</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>个性化教学AI代理对大学生采纳意愿的影响：个性化并非总是首选</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47860</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47860</guid>
-      <description>📝 个性化教学AI代理对大学生采纳意愿的影响：个性化并非总是首选
-EN: Personalized but Not Always Preferred: The Impact of Pedagogical AI Agent Personalisation on University Students’ Adoption
-
-💡 研究教学型AI代理的个性化功能对大学生采纳意愿的影响。标题暗示，尽管AI代理提供了个性化服务，但这并不总是导致用户更偏好或采纳它。研究可能探讨个性化设计（如适应学习风格或内容推荐）与学生实际使用意愿、感知有用性、易用性或隐私担忧等因素之间的复杂关系，揭示个性化策略在高等教育人机交互场景中的潜在局限性与挑战。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Jie Zhang, Zhang Yu, Qinqin Zhao, Ziyu Li
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>信任</category><category>拟人化</category><category>AI治疗师</category><category>聊天机器人</category><category>对话式 AI</category><category>推荐算法</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>AI能否真正提升虚假信息识别？交互强度对人机协同决策的非单调效应</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47859</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47859</guid>
-      <description>📝 AI能否真正提升虚假信息识别？交互强度对人机协同决策的非单调效应
-EN: Can AI Really Help Us Identify Misinformation Better? The Non-Monotonic Effects of Interaction Intensity on Human-AI Collaborative Decision-Making
-
-💡 研究探讨人机协作识别虚假信息时，互动强度对决策效果的非单调性影响。通过实验方法，发现并非人机互动越强，决策表现就越好，而是存在一个最佳强度区间。核心发现揭示了过度或不足的互动都可能损害协作效能，为人机协作系统的设计提供了关键洞见。
-
-📚 IJHCI · 2026 · 引用 0
-👤 S. F. Wang, Keni Liu
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category><category>人机协作</category>
-    </item>    <item>
-      <title>构建包容性老龄化社会：家庭支持如何调节老化感知与AI使用意愿的关系</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47857</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47857</guid>
-      <description>📝 构建包容性老龄化社会：家庭支持如何调节老化感知与AI使用意愿的关系
-EN: Building an Inclusive Aging Society: How Family Support Moderates the Association Between Aging Perception and AI Usage Intention
-
-💡 研究关注构建包容性老龄化社会，探讨家庭支持如何调节老年人对自身衰老的感知与其使用AI技术意愿之间的关系。通过调查方法，发现积极的家庭支持可以缓解消极衰老感知对AI使用意愿的负面影响。核心发现强调了社会支持在促进老年人技术采纳中的关键作用。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Jia Xu, Chun Xia, Chuncheng Yang
-
-AI 分: 4.0 / 领域分: 3.0</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会支持</category><category>老人/无障碍</category><category>孤独感</category><category>AI 伴侣</category><category>虚拟助手</category><category>社交机器人</category>
-    </item>    <item>
-      <title>互惠性自我表露与信息交换增强用户对聊天机器人的感知亲近感</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47856</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47856</guid>
-      <description>📝 互惠性自我表露与信息交换增强用户对聊天机器人的感知亲近感
-EN: Perceived Closeness to a Chatbot Is Enhanced by Reciprocal Self-Disclosure and Information Exchange
-
-💡 研究考察用户与聊天机器人感知亲密度的形成机制，聚焦于相互自我表露和信息交换的作用。通过实验或调查方法，发现当聊天机器人进行自我表露并促进信息交换时，用户会感到与其关系更亲密。核心发现揭示了促进人机亲密关系的关键交互特征。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Yu Min Megan Eng, Sylvia K. Harmon-Jones, Robert C. Brooks
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1080/10447318.2026.2762418</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟社会关系</category><category>亲密关系</category><category>自我表露</category><category>关系形成</category><category>聊天机器人</category><category>对话式 AI</category><category>GenAI</category><category>LLM</category>
     </item>
   </channel>
 </rss>
