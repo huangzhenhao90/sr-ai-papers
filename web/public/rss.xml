@@ -6,9 +6,24 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:35:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:02:43 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>动态环境中的人机协同</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48466</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48466</guid>
+      <description>📝 动态环境中的人机协同
+EN: Human–agent teamwork in dynamic environments
+
+💡 研究在动态变化的环境中，人类与智能体（Agent）如何有效协作以完成团队任务。探讨了人机团队在面临不确定性和实时变化时，如何通过任务分配、沟通协调和信任建立来维持团队效能。核心发现可能涉及智能体的自主决策能力、对人类意图的理解以及适应性协作策略对团队绩效和人类信任感的影响。
+
+📚 CHB · 2012 · 引用 43
+👤 A. van Wissen, Y. Gal, B.A. Kamphorst, M.V. Dignum
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>信任</category><category>社会互动</category><category>智能体/Agent</category><category>人机协作</category>
+    </item>    <item>
       <title>游客对混合人机导览的接受度</title>
       <link>https://sr-ai-papers.vercel.app/papers/48458</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48458</guid>
@@ -477,23 +492,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.01017v1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>人机协作</category><category>社会临场</category><category>社交机器人</category><category>多模态</category><category>强化学习</category><category>智能体/Agent</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>人机交互对女性生殖福祉影响的跨文化视角</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47926</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47926</guid>
-      <description>📝 人机交互对女性生殖福祉影响的跨文化视角
-EN: A Cross-Cultural Perspective on Human-AI Interaction for Women's Reproductive Well-Being
-
-💡 研究在面临结构性及社会文化障碍的全球南方地区，AI系统如何为女性生殖健康信息寻求提供非评判性、私密的互动途径。研究聚焦于聊天机器人拟人化角色的理想特征，特别是情感智能在交互中的具体实现，并探讨这些特征如何影响用户信任与信息寻求行为。项目将在巴基斯坦、印度和印度尼西亚等地的现有AI部署中进行实地评估，考察不同非西方社会文化背景下，拟人化程度与角色特质对交互效果的影响。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Azra Ismail, Ding Wang, Manvi S, Maryam Mustafa
-
-AI 分: 4.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.00736v1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI伴侣/陪伴</category><category>信任</category><category>情感支持</category><category>社会支持</category><category>聊天机器人</category><category>对话式 AI</category><category>情感计算</category><category>AI 伦理</category>
     </item>
   </channel>
 </rss>
