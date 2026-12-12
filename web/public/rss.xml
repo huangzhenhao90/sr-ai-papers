@@ -6,9 +6,24 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:02:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:44:33 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>寻找团队成员间的“共同线索”：设想支持技术工作中团队认知的 AI 角色</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48599</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48599</guid>
+      <description>📝 寻找团队成员间的“共同线索”：设想支持技术工作中团队认知的 AI 角色
+EN: Finding “the Common Thread” Between Teammates: Envisioning AI Roles to Support Team Cognition in Technical Work
+
+💡 研究探索在技术工作中，AI队友如何支持团队认知。通过对30名工程与技术领域从业者的半结构化访谈，识别出参与者设想的六种AI队友角色：信息翻译者、知识合成者、团队监控者、洞察整合者、过程分析者和组织战略家。这些角色表明，AI可以弥合专业领域间的沟通鸿沟，综合情境化信息，支持对团队活动的感知，并预见协调需求。研究发现将AI能力组织为持续的团队成员职责，可能重塑人-AI团队中团队认知的形成与维持方式。
+
+📚 TOCHI · 2026 · 引用 0
+👤 Caitlin Lancaster, Rhea Basappa, Christopher Flathmann, Nathan J. McNeese, Melissa McLain
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>团队认知</category><category>社会互动</category><category>人机交互(HCI)</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机协作</category>
+    </item>    <item>
       <title>动态环境中的人机协同</title>
       <link>https://sr-ai-papers.vercel.app/papers/48466</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48466</guid>
@@ -475,23 +490,6 @@ EN: How do learners respond to pedagogical agents that deliver social-oriented n
 AI 分: 4.0 / 领域分: 4.0</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>社会支持</category><category>情感支持</category><category>人机交互(HCI)</category><category>教育技术</category><category>智能体/Agent</category><category>对话式 AI</category><category>社交机器人</category><category>AI 中介传播</category>
-    </item>    <item>
-      <title>Proact-VL2：面向开放式主动实时流交互的强化学习</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47927</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47927</guid>
-      <description>📝 Proact-VL2：面向开放式主动实时流交互的强化学习
-EN: Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction
-
-💡 研究AI伴侣在开放式实时流媒体互动（如共同观看游戏视频）中，如何主动决定介入时机与方式。现有监督微调方法难以确保交互的上下文关联性、动态适应性与人机协调性。研究采用强化学习，设计奖励函数评估上述三个维度，实验表明该方法优于监督学习和基于参考的奖励，显著提升了主动交互质量，减少了多模态关联错误，同时保持了通用的视频理解能力。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Jingyu Tang, Jinpei Ye, Keyang Xuan, Mingqi Wu, Jiaxin Pei
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.01017v1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>社会临场</category><category>社交机器人</category><category>多模态</category><category>强化学习</category><category>智能体/Agent</category><category>对话式 AI</category>
     </item>
   </channel>
 </rss>
