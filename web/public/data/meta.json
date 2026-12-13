@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T16:44:33.759903Z",
+  "generated_at": "2026-12-13T15:45:56.743740Z",
   "totals": {
-    "papers_indexed": 48601,
-    "papers_scored": 32410,
+    "papers_indexed": 48626,
+    "papers_scored": 32435,
     "papers_ai_relevant": 2381
   },
   "journals": [
@@ -48,7 +48,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6862,
+      "papers_indexed": 6866,
       "papers_ai_relevant": 282
     },
     {
@@ -62,7 +62,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/crx",
-      "papers_indexed": 1110,
+      "papers_indexed": 1114,
       "papers_ai_relevant": 11
     },
     {
@@ -76,7 +76,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/hcr",
-      "papers_indexed": 788,
+      "papers_indexed": 789,
       "papers_ai_relevant": 6
     },
     {
@@ -121,7 +121,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/sms",
-      "papers_indexed": 1329,
+      "papers_indexed": 1330,
       "papers_ai_relevant": 30
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 1988,
+      "papers_indexed": 1989,
       "papers_ai_relevant": 34
     },
     {
@@ -209,7 +209,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/14756811",
-      "papers_indexed": 825,
+      "papers_indexed": 826,
       "papers_ai_relevant": 2
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 7806,
+      "papers_indexed": 7815,
       "papers_ai_relevant": 12
     },
     {
@@ -237,7 +237,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/psp",
-      "papers_indexed": 3860,
+      "papers_indexed": 3864,
       "papers_ai_relevant": 6
     },
     {
