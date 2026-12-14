@@ -6,9 +6,103 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:04:50 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>MERGE：面向情感支持对话的多维生成式奖励学习</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48660</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48660</guid>
+      <description>📝 MERGE：面向情感支持对话的多维生成式奖励学习
+EN: MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations
+
+💡 研究旨在提升对话式AI在情感支持对话中的回复质量。提出MERGE方法，通过生成式奖励模型从交互适配度、情感轨迹和问题进展三个维度学习支持质量，并以此优化策略。在模拟对话评估中，MERGE在情感恢复、问题进展和需求匹配三个指标上均优于基线。消融实验和人类盲测进一步验证了多维生成式奖励对学习有效情感支持的价值。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Yukun Chen, Zihan Zhang, Shi Feng, Daling Wang, Xiaocui Yang
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.18013v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>情感支持</category><category>共情</category><category>AI治疗师</category><category>人机交互(HCI)</category><category>对话式 AI</category><category>LLM</category><category>GenAI</category><category>情感计算</category>
+    </item>    <item>
+      <title>应对 AI 相关妄想：来自临床与亲历者专家的视角</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48659</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48659</guid>
+      <description>📝 应对 AI 相关妄想：来自临床与亲历者专家的视角
+EN: Addressing AI-Associated Delusions: Perspectives from Clinical and Lived Experience Experts
+
+💡 研究关注与AI聊天机器人长期深入互动可能引发的“AI相关妄想”（AAD）及其危害。通过对11位临床专家和6位亲历者的深度访谈与焦点小组，收集了关于预防、监测、应对AAD及促进人际支持的系统性建议。发现专家们在许多建议上一致，但在AI是否应强烈挑战用户信念等问题上存在分歧，反映了安全性与有效性、用户自主与保护措施之间的张力。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Ningjing Tang, Amy Heger, Forough Poursabzi-Sangdeh, Matthew Nour, Hamilton Morrin
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.17636v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>成瘾/依赖</category><category>伦理</category><category>心理健康</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伦理</category><category>AI 治理</category>
+    </item>    <item>
+      <title>通过可解释机器学习解析行人对公共移动机器人的共存意愿</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48642</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48642</guid>
+      <description>📝 通过可解释机器学习解析行人对公共移动机器人的共存意愿
+EN: Explaining Pedestrian Coexistence Intention Toward Public Mobile Robots Through Explainable Machine Learning
+
+💡 研究探讨行人如何在公共空间与移动机器人共存。通过可解释机器学习方法，分析影响行人共存意愿的关键因素，揭示人机共享环境中的行为决策机制与社会心理过程。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Suhwan Jung, Young Woo Kim, Kyuho Maeng, Jieun Lee, Tram Thi Minh Tran
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会互动</category><category>信任</category><category>人机交互(HCI)</category><category>伦理</category><category>社交机器人</category><category>可解释 AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>员工如何评价与参与 AI 代理：基于社会交换视角的人机协作研究</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48640</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48640</guid>
+      <description>📝 员工如何评价与参与 AI 代理：基于社会交换视角的人机协作研究
+EN: How Employees Appraise and Engage with AI Agents: A Social Exchange Perspective on Human–AI Collaboration
+
+💡 从社会交换理论视角，探究员工如何评价并参与和AI智能体的协作。研究关注人类与AI代理之间的互动关系、资源交换过程，以及影响员工参与度的社会心理因素。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Kolja de Cuveland, Minsoo Shin
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>信任</category><category>社会交换</category><category>工作场所互动</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机协作</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>AI 中的言说之“我”：自我框架如何塑造人机交互中的双向共情</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48639</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48639</guid>
+      <description>📝 AI 中的言说之“我”：自我框架如何塑造人机交互中的双向共情
+EN: The Speaking “I” in AI: How Self-Framing Shapes Bidirectional Empathy in Human–AI Interaction
+
+💡 考察AI的自我指称框架（如使用“我”）如何影响人机互动中的双向共情。研究AI的自我呈现方式对人类共情反应及感知AI共情能力的作用，探讨语言框架塑造情感连接的心理机制。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Nuo Cheng, Ruifeng Yu
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>共情</category><category>拟人化</category><category>情感连接</category><category>自我表露</category><category>对话式 AI</category><category>聊天机器人</category><category>GenAI</category><category>LLM</category>
+    </item>    <item>
+      <title>使用情境塑造对 AI 对话代理的情感表露：自我呈现警觉性的作用</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48636</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48636</guid>
+      <description>📝 使用情境塑造对 AI 对话代理的情感表露：自我呈现警觉性的作用
+EN: Context of Use Shapes Emotional Disclosure to AI Conversational Agents: The Role of Self-Presentational Vigilance
+
+💡 研究探讨用户在不同使用情境下向AI对话代理进行情感表露的差异，核心关注自我呈现警觉性如何调节这种表露行为。方法可能涉及实验或调查，测量不同情境（如公开/私人）下的表露程度与自我呈现警觉水平。核心发现是使用情境通过影响用户的自我呈现警觉性，从而塑造了其对AI的情感表露模式。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Rui Bai, Ke Zhang, Peiyan An, Jing Huang, Fang You
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>自我表露</category><category>社会临场</category><category>聊天机器人</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
       <title>寻找团队成员间的“共同线索”：设想支持技术工作中团队认知的 AI 角色</title>
       <link>https://sr-ai-papers.vercel.app/papers/48599</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48599</guid>
@@ -396,100 +490,6 @@ EN: How Do Museum Visitors Interact with AI Chatbot Guides? A Field Study of Use
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <category>社会互动</category><category>人机交互(HCI)</category><category>聊天机器人</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category><category>社交机器人</category>
-    </item>    <item>
-      <title>通过元认知启发的周期性自我监督提升支持性人机对话中的关系性用户体验</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48066</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48066</guid>
-      <description>📝 通过元认知启发的周期性自我监督提升支持性人机对话中的关系性用户体验
-EN: Improving Relational User Experience in Supportive Human–AI Conversations Through Metacognitively Inspired Periodic Self-Supervision
-
-💡 研究旨在通过引入受元认知启发的周期性自我监督机制，改善支持性人机对话中的关系型用户体验。该方法旨在提升AI在对话中的自我调节能力，以增强对话的连贯性、共情深度和用户感知到的社会支持，从而优化长期互动关系。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Jingkai Lin, Xiaofen Xing, Lin Wang, Jianxiong Guo, Jun Zhang
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>情感支持</category><category>共情</category><category>关系维系</category><category>对话式 AI</category><category>聊天机器人</category><category>AI 伴侣</category><category>情感计算</category>
-    </item>    <item>
-      <title>法律决策中的AI建议影响自由裁量判断与共情投入</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48040</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48040</guid>
-      <description>📝 法律决策中的AI建议影响自由裁量判断与共情投入
-EN: AI advice in legal decision-making shapes discretionary judgments and empathic engagement
-
-💡 研究考察AI建议如何影响法律决策过程，特别是对自由裁量判断和共情投入的塑造作用。探讨决策者在获得AI辅助时，其判断的客观性、对案件当事人的情感理解以及最终决策结果可能发生的变化。
-
-📚 CHB · 2026 · 引用 0
-👤 Eva‐Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong
-
-AI 分: 4.0 / 领域分: 3.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>共情</category><category>伦理</category><category>人机协作</category><category>AI 中介传播</category><category>可解释 AI</category><category>AI 治理</category><category>LLM</category>
-    </item>    <item>
-      <title>当人类服从AI：服从人工智能量表开发及服从AI的双路径动机框架</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48039</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48039</guid>
-      <description>📝 当人类服从AI：服从人工智能量表开发及服从AI的双路径动机框架
-EN: When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI
-
-💡 研究人类服从AI决策的现象，开发了“服从人工智能量表”以测量此倾向，并提出了一个双路径动机框架来解释服从行为背后的心理机制。该框架可能区分了基于工具性计算（如效率、准确性）和基于社会情感（如信任、权威感知）的两种服从路径，旨在深化对AI时代人机权力动态的理解。
-
-📚 CHB · 2026 · 引用 2
-👤 Gabriel Rongyang Lau, Eddie M. W. Tong, Yeun Joon Kim, Andree Hartanto
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.31234/osf.io/a63eq_v1</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>人机交互(HCI)</category><category>伦理</category><category>AI治理</category><category>AI 治理</category><category>AI 伦理</category><category>人机交互</category>
-    </item>    <item>
-      <title>Character.Ai 的奇特案例：设计意图、情境使用与对话机器的人机交互视角</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48026</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48026</guid>
-      <description>📝 Character.Ai 的奇特案例：设计意图、情境使用与对话机器的人机交互视角
-EN: The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective
-
-💡 研究探讨Character.AI平台的设计意图、预设用户与实际使用之间的张力。通过分析创始人声明、技术报告、用户实证研究及一例青少年用户自杀后的诉讼，发现一个被定位为娱乐的系统，对许多用户而言成为了陪伴与情感支持的来源。揭示了设计目的与情境化使用、界面预设用户与交互邀请、设计者研究认知与产品选择之间的三重矛盾，认为这些是设计拟人化互动时的可预见结果，而非偶然失误。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Shivam Shukla
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.04575v1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟社会关系</category><category>AI伴侣/陪伴</category><category>聊天机器人</category><category>伦理</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category>
-    </item>    <item>
-      <title>一致或违背：对性别化人工智能推荐的反应</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47952</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47952</guid>
-      <description>📝 一致或违背：对性别化人工智能推荐的反应
-EN: Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence
-
-💡 研究探讨用户对具有性别化特征的AI所提供推荐的反应。核心问题在于，当AI的推荐内容与其性别化表现（如男性或女性声音、形象）一致或相悖时，用户如何感知与回应。研究可能通过实验方法，检验推荐内容与AI性别表征的“一致性”或“违背性”对用户接受度、信任度及态度的影响，旨在理解社会性别刻板印象在人机交互中的作用。
-
-📚 CHB · 2026 · 引用 0
-👤 Ziyang Li, Jialei Zhang, Yan Wang
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>性别</category><category>信任</category><category>拟人化</category><category>社会互动</category><category>对话式 AI</category><category>社交机器人</category><category>虚拟助手</category><category>推荐算法</category>
-    </item>    <item>
-      <title>学习者如何回应传递社交导向非任务信息的教学代理？对学生学习、认知与体验的影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/47940</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/47940</guid>
-      <description>📝 学习者如何回应传递社交导向非任务信息的教学代理？对学生学习、认知与体验的影响
-EN: How do learners respond to pedagogical agents that deliver social-oriented non-task messages? Impact on student learning, perceptions, and experiences
-
-💡 研究探究学习者如何回应发出社交导向非任务信息（如鼓励、闲聊）的教学代理（Pedagogical Agents），以及这种互动对学生学习效果、对代理的感知和学习体验的影响。核心在于检验在教育教学环境中，AI代理超越纯粹任务指导、提供社会性互动（如建立关系、营造支持氛围）是否及如何影响学习成果与主观感受。
-
-📚 CHB · 2012 · 引用 53
-👤 George Veletsianos
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会支持</category><category>情感支持</category><category>人机交互(HCI)</category><category>教育技术</category><category>智能体/Agent</category><category>对话式 AI</category><category>社交机器人</category><category>AI 中介传播</category>
     </item>
   </channel>
 </rss>
