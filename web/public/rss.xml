@@ -6,9 +6,75 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:04:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:24:16 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>多模态大语言模型能否共情？面向生理学的隐私保护共情准确性基准</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48762</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48762</guid>
+      <description>📝 多模态大语言模型能否共情？面向生理学的隐私保护共情准确性基准
+EN: Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy
+
+💡 研究探讨多模态大语言模型作为陪伴或心理支持代理时，能否准确理解用户的内在情感状态。针对现有评估依赖面部表情和预设答案的局限，研究提出PhysioToM基准，基于共情准确性范式，整合八个公共数据集和一个新收集的数据集，评估模型的感知、推理和归因能力。研究发现现有模型共情能力多停留在表层语境理解，而引入心理理论引导的思维链推理及提出的PACE强化学习方法能显著提升其在深层共情任务上的表现。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Jinhao Song, Shan Liang, Yiqun Yue, Zhuhuayang Zhang, Zewei Li
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19234v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>共情</category><category>情感支持</category><category>AI伴侣/陪伴</category><category>AI治疗师</category><category>MLLM</category><category>多模态</category><category>LLM</category><category>情感识别</category>
+    </item>    <item>
+      <title>TutorStress：动态风险学生压力测试 LLM 教师的教学能力、情感支持与专业边界</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48760</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48760</guid>
+      <description>📝 TutorStress：动态风险学生压力测试 LLM 教师的教学能力、情感支持与专业边界
+EN: TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professional Boundaries with Dynamic At-Risk Students
+
+💡 提出TutorStress基准，用于压力测试LLM教师在教学能力、情感支持和职业边界方面的表现。该基准通过动态高风险学生交互模拟环境，评估LLM在学业困难与心理健康风险并存时的适应性。对8个LLM模型进行5400次会话评估，发现会话级能力仅能部分预测其在关键事件中的即时反应和持续跟进行为。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Mingzi Zhang, Xiaolong Wang, Chaoli Zhang, Yuqiu Deng, Qingsong Wen
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19753v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治疗师</category><category>情感支持</category><category>伦理</category><category>信任</category><category>LLM</category><category>GenAI</category><category>聊天机器人</category><category>AI 治理</category>
+    </item>    <item>
+      <title>检测连续机器人故障中的错误、阶段与恢复</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48759</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48759</guid>
+      <description>📝 检测连续机器人故障中的错误、阶段与恢复
+EN: When at First You Don't Succeed: Detecting Error, Stage, and Recovery in Successive Robot Failure
+
+💡 研究社交机器人如何通过监测用户行为来检测、识别和恢复交互中的连续错误。基于用户对机器人三次连续失败的反应数据集，训练模型。发现错误检测效果良好，但恢复阶段常被误判为持续错误。强调应将恢复作为独立检测目标，并使用相对于用户自身行为变化的特征来表征连续失败。
+
+📚 arXiv:cs.RO · 2026 · 引用 0
+👤 Maria Teresa Parreira, Shannon Liu, Wendy Ju
+
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.20980v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交机器人</category><category>人机交互(HCI)</category><category>信任</category><category>社会互动</category><category>社交机器人</category><category>情感识别</category><category>人机交互</category>
+    </item>    <item>
+      <title>AI 对话记忆如何通过伴侣回应与隐私关切影响情感自我表露</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48700</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48700</guid>
+      <description>📝 AI 对话记忆如何通过伴侣回应与隐私关切影响情感自我表露
+EN: Remember Me, But Not Too Much: How AI Conversational Memory Shapes Emotional Self-Disclosure Through Partner Responsiveness and Privacy Concerns
+
+💡 探讨AI对话记忆如何通过影响伴侣响应感和隐私担忧，来塑造用户的情感自我表露。研究发现，适度的记忆能增强响应感，促进表露；但过度的记忆会引发隐私担忧，抑制表露。这揭示了AI记忆在人机亲密关系中的双刃剑效应。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Weifeng Zhang, Yi He
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>情感支持</category><category>自我表露</category><category>隐私</category><category>人机亲密关系</category><category>对话式 AI</category><category>聊天机器人</category><category>AI 伴侣</category>
+    </item>    <item>
       <title>MERGE：面向情感支持对话的多维生成式奖励学习</title>
       <link>https://sr-ai-papers.vercel.app/papers/48660</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48660</guid>
@@ -426,70 +492,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.09151v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>社交机器人</category><category>儿童/老人/无障碍</category><category>情感连接</category><category>LLM</category><category>社交机器人</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>AI时代的不确定性应对：AI焦虑与AI依赖作为无法忍受不确定性与心理健康间的链式中介</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48222</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48222</guid>
-      <description>📝 AI时代的不确定性应对：AI焦虑与AI依赖作为无法忍受不确定性与心理健康间的链式中介
-EN: Navigating Uncertainty in the Age of AI: AI Anxiety and AI Dependence as Serial Mediators Between Intolerance of Uncertainty and Mental Well-Being
-
-💡 研究探讨在AI技术融入日常生活的背景下，个体对不确定性的容忍度如何通过AI焦虑和AI依赖的链式中介作用，影响其心理健康。对448名参与者的结构方程模型分析发现，对不确定性的不耐受会直接或通过引发AI焦虑、进而导致AI依赖，最终对心理健康产生负面影响。这揭示了人机互动中的复杂心理动态，为针对AI相关困扰的预防性干预提供了依据。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Berkan Can Kara
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.17605/osf.io/37wrp</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI焦虑</category><category>AI依赖</category><category>心理健康</category><category>人机交互(HCI)</category><category>AI 伦理</category><category>人机交互</category>
-    </item>    <item>
-      <title>MayDay：设计用于中断管理与任务恢复的职场AI助手</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48176</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48176</guid>
-      <description>📝 MayDay：设计用于中断管理与任务恢复的职场AI助手
-EN: MayDay: Designing a Workplace AI Companion for Interruption Management and Task Resumption
-
-💡 研究通过用户中心设计方法，探索了名为MayDay的职场AI伴侣的设计。该AI旨在通过管理干扰、协助任务恢复、提供自我关怀建议来提升生产力与幸福感。研究发现用户对中断控制、休息提醒、数据收集及任务恢复支持有强烈需求。研究基于访谈、场景设计和原型模拟，提供了初步设计洞见，而非已验证的效果评估。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Pavankumar Chandankar, Azarang Etemadi, Gururaj Shetty
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.05502v2</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>社会支持</category><category>工作场所</category><category>用户控制</category><category>AI 伴侣</category><category>对话式 AI</category><category>智能体/Agent</category><category>人机交互</category>
-    </item>    <item>
-      <title>我使用AI却不信任你：协作中生成式AI使用的双重标准</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48149</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48149</guid>
-      <description>📝 我使用AI却不信任你：协作中生成式AI使用的双重标准
-EN: I Use AI, But I Don’t Trust You To: Double Standards in Generative AI Usage in Collaboration
-
-💡 研究探讨了在协作情境中，人们对生成式AI使用与信任的双重标准问题。标题暗示，个体自身可能使用AI，但对他人使用AI却持不信任态度。这揭示了人机协作中潜在的信任不对称与伦理困境，可能影响团队合作与人际关系。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Hui Li, Jie Gu, Jian Mou
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>人机协作</category><category>伦理</category><category>社会互动</category><category>GenAI</category><category>人机协作</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>博物馆参观者如何与AI聊天机器人导览互动？三星堆博物馆用户行为与使用模式实地研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48067</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48067</guid>
-      <description>📝 博物馆参观者如何与AI聊天机器人导览互动？三星堆博物馆用户行为与使用模式实地研究
-EN: How Do Museum Visitors Interact with AI Chatbot Guides? A Field Study of User Behavior and Usage Patterns at the Sanxingdui Museum
-
-💡 研究探讨博物馆参观者如何与AI聊天机器人导览互动。通过在三星堆博物馆的实地研究，观察用户行为与使用模式，以了解AI导览在真实文化场景下的实际应用效果、用户接受度及互动特征。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Weiyi Sun, Song Zhang, Xingting Wu, Jian Yu, Lin Li
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会互动</category><category>人机交互(HCI)</category><category>聊天机器人</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category><category>社交机器人</category>
     </item>
   </channel>
 </rss>
