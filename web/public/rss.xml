@@ -6,9 +6,43 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:24:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:22:25 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>AI伴侣评估规模化应用的障碍</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48834</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48834</guid>
+      <description>📝 AI伴侣评估规模化应用的障碍
+EN: Barriers to Scaling AI Companion Evaluations
+
+💡 研究评估了对12款主流消费级AI伴侣产品进行独立评估时面临的法律与技术障碍。研究发现，所有这些应用都存在一系列技术和法律壁垒，严重限制了严谨的独立测试。即使可以进行测试，过程也往往复杂且昂贵，极大地制约了实际评估的规模。研究最后提出了扩大评估渠道的具体步骤，包括建立法律安全港和可信访问计划，以允许善意的评估者绕过技术反制措施。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Nari Johnson, Brandon Read, Cassidy Laidlaw, Sarah Schwettmann, Randi Michel
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.23067v1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>聊天机器人</category><category>伦理</category><category>AI治理</category><category>AI 伴侣</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 治理</category>
+    </item>    <item>
+      <title>表达能动性：在线环境中人类与AI发言者的标签化</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48833</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48833</guid>
+      <description>📝 表达能动性：在线环境中人类与AI发言者的标签化
+EN: Agency of Expression: Labeling of Human and AI Speakers in Online Environments
+
+💡 研究探讨在线环境中，作者身份（人类 vs. AI）如何影响人们对错误信息的态度及内容治理偏好。通过对450名美国受访者的调查实验发现，参与者普遍认为AI作者比人类作者更缺乏表达能动性。无论作者身份如何，受访者都支持言论自由并要求披露作者信息。但在内容审核偏好上差异显著：当文本被标记为AI生成时，人们最支持删除内容；当标记为人类生成时，则最倾向于不进行审核。这表明对AI作者的认知深刻影响了表达判断和治理决策。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Gowri S. Swamy, D. Alex Hughes, Coye Cheshire
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.23580v1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>AI中介传播</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>AI 中介传播</category>
+    </item>    <item>
       <title>多模态大语言模型能否共情？面向生理学的隐私保护共情准确性基准</title>
       <link>https://sr-ai-papers.vercel.app/papers/48762</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48762</guid>
@@ -69,7 +103,7 @@ EN: Remember Me, But Not Too Much: How AI Conversational Memory Shapes Emotional
 💡 探讨AI对话记忆如何通过影响伴侣响应感和隐私担忧，来塑造用户的情感自我表露。研究发现，适度的记忆能增强响应感，促进表露；但过度的记忆会引发隐私担忧，抑制表露。这揭示了AI记忆在人机亲密关系中的双刃剑效应。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Weifeng Zhang, Yi He
+👤 Wending Zhang, Yi He
 
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
@@ -458,40 +492,6 @@ AI 分: 4.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.10045v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>拟人化</category><category>信任</category><category>可信度</category><category>社会临场</category><category>GenAI</category><category>多模态</category><category>AI 治理</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>AI使用限制与令牌焦虑：资源可见性对模型选择、提示及AI推荐信任的影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48264</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48264</guid>
-      <description>📝 AI使用限制与令牌焦虑：资源可见性对模型选择、提示及AI推荐信任的影响
-EN: AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations
-
-💡 研究探讨AI使用限制（如令牌预算）对用户行为的影响。通过对频繁用户的调查和实验，发现资源可见性（如显示使用量和成本）显著增加了用户的令牌焦虑、模型切换和探索行为，但并未减少资源消耗或改变提示策略。用户虽信任模型推荐，却很少采纳。结果表明，资源可见性不等于资源可管理性，并对受限环境下的界面设计提出了建议。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Felicia Fang-Yi Tan, Sandeep Avula, Oded Nov
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11559v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>信任</category><category>成瘾/依赖</category><category>AI治理</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category><category>AI 治理</category>
-    </item>    <item>
-      <title>“机器人在倾听我”：探索神经多样性用户在LLM驱动人机协作中的教师角色</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48263</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48263</guid>
-      <description>📝 “机器人在倾听我”：探索神经多样性用户在LLM驱动人机协作中的教师角色
-EN: "The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration
-
-💡 研究探索了神经多样性（ND）与神经典型（NT）用户在与LLM驱动的机器狗协作中的互动模式差异。开发了一款可由用户引导完成协作任务的机器狗，并比较了有智力与发展障碍的ND年轻成人与NT参与者的互动。结果显示，NT用户倾向于将机器人视为追求效率的功能性工具，而ND用户则更重视互动，通过反馈和指导将机器人视为可教导的伙伴。这种互动模式为ND用户带来了自我效能感和情感连接。研究主张机器人设计应超越效率中心，为不同认知特征的用户创造赋能与连接的机会。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Seungwan Jin, Rachel Lowy, Yeonsoo Chang, Dongyeop Kang, Jeyoun Dong
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.09151v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>社交机器人</category><category>儿童/老人/无障碍</category><category>情感连接</category><category>LLM</category><category>社交机器人</category><category>智能体/Agent</category>
     </item>
   </channel>
 </rss>
