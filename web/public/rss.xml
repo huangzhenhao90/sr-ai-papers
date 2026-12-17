@@ -6,9 +6,41 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:22:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:15:41 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>以人为本的人机协作方法：用户异质性与伙伴身份的作用</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48926</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48926</guid>
+      <description>📝 以人为本的人机协作方法：用户异质性与伙伴身份的作用
+EN: A person-centred approach to human-agent collaboration: User heterogeneity and the role of partner identity
+
+💡 研究探讨用户异质性如何影响人机协作体验。采用以人为中心的潜在剖面分析，基于AI相关取向和协作倾向将用户分为四类。在NASA月球生存任务中，参与者与一个被标识为AI或人类的LLM聊天机器人协作。结果显示，用户类别差异影响主观协作体验（如感知温暖、信任、亲密感）而非客观协作结果，且当伙伴被标识为AI时，这些感知差异被放大。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Jianan Zhou, Ranya Aloufi, David Boyle, Talya Porat, Nejra van Zalk
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.26126v1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>信任</category><category>拟人化</category><category>社会临场</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>智能体/Agent</category>
+    </item>    <item>
+      <title>人类对大型语言模型共情表现感知的范畴综述</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48893</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48893</guid>
+      <description>📝 人类对大型语言模型共情表现感知的范畴综述
+EN: Human Perceptions of Empathy Displayed by Large Language Models: A Scoping Review
+
+💡 该综述研究聚焦于人类对大型语言模型所展现出的共情的感知。通过梳理现有文献，旨在系统性地探讨和总结人们如何评价、感受和回应LLM在交互中所表现出的共情能力，以及影响这些感知的关键因素。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Taohui Li, Tongquan Zhou, Yao Zhang, Lamis Bouchiha, Yinyan Hu
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>共情</category><category>人机交互(HCI)</category><category>对话式AI</category><category>情感连接</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>情感计算</category>
+    </item>    <item>
       <title>AI伴侣评估规模化应用的障碍</title>
       <link>https://sr-ai-papers.vercel.app/papers/48834</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48834</guid>
@@ -458,40 +490,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.11526v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>情感支持</category><category>AI治疗师</category><category>人机交互(HCI)</category><category>信任</category><category>LLM</category><category>检索增强生成(RAG)</category><category>聊天机器人</category><category>AI 治疗师</category>
-    </item>    <item>
-      <title>人类还是AI？协作中的伙伴身份与社会关系差异</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48267</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48267</guid>
-      <description>📝 人类还是AI？协作中的伙伴身份与社会关系差异
-EN: Human or AI? Partner identity and social-relational differences in collaboration
-
-💡 研究探讨了在NASA月球生存任务中，与一个被明确标识为AI或伪装为人类的LLM聊天机器人合作时，伙伴身份（AI vs. 人类）如何影响协作。采用单因素被试间设计（N=241）。结果显示，伙伴身份主要影响社会关系层面的协作行为（AI条件下关系维系行为更少），而非任务功能或主观体验。任务表现、主观协作体验及对伙伴的感知（如信任、亲近感、能力）均无显著差异，贝叶斯分析支持这些零效应。社会关系效应受参与者AI相关倾向、宜人性及注意力分配等因素调节。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Jianan Zhou, Ranya Aloufi, Rongxuan Li, David Boyle, Talya Porat
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.08725v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>社会互动</category><category>拟人化</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>拟人化溢价：拟人化与信息准确性如何影响对AI生成新闻主播的信任、可信度及视觉注意</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48266</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48266</guid>
-      <description>📝 拟人化溢价：拟人化与信息准确性如何影响对AI生成新闻主播的信任、可信度及视觉注意
-EN: The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor
-
-💡 研究考察AI生成新闻主播的拟人化程度和信息准确性如何影响观众的信任、可信度感知和视觉注意力。92名成人观看不同拟人化水平（低、中、高）主播播报不同准确性（准确、模糊、夸大）新闻的短片。结果发现，信任和可信度随拟人化水平提高而上升，但存在边际递减效应；信息准确性影响较小，夸大陈述可信度最低，但准确陈述并未优于模糊陈述。高拟人化主播即使夸大陈述，其可信度仍可能高于低拟人化主播的准确陈述，表明拟人化存在“人性溢价”，需辅以准确性保障。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Aikaterini Salpa, Konstantina Michail, Eleni Konsolaki, Panagiotis Kourtesis
-
-AI 分: 4.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.10045v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟人化</category><category>信任</category><category>可信度</category><category>社会临场</category><category>GenAI</category><category>多模态</category><category>AI 治理</category><category>AI 伦理</category>
     </item>
   </channel>
 </rss>
