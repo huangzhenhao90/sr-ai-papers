@@ -6,9 +6,161 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:58:42 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>逐字提交 AI 输出的态度与行为关联：对 535 名日本大学生的调查</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49047</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49047</guid>
+      <description>📝 逐字提交 AI 输出的态度与行为关联：对 535 名日本大学生的调查
+EN: Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students
+
+💡 针对535名日本大学生的调查发现，36.3%的人曾将生成式AI的原始输出直接提交为外语作业。逻辑回归分析显示，对AI输出信任度更高、更频繁比较不同工具输出、以及AI不可用时更焦虑的学生，更可能直接提交。学生比较输出的行为与更高的AI信任度和每周更长的使用时间相关。直接提交的原因包括时间压力、缺乏明确禁令和独立完成作业困难。研究对作业设计、AI使用政策和过程性评估有启示。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Sachiko Kimura, Shin-nosuke Ishikawa
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.27893v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>成瘾/依赖</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>共情训练：利用 AI 驱动模拟引导服务工作者进入情感敏感情境</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49041</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49041</guid>
+      <description>📝 共情训练：利用 AI 驱动模拟引导服务工作者进入情感敏感情境
+EN: Training for Empathy: Using AI-Driven Simulations to Onboard Service Workers in Emotionally Sensitive Contexts
+
+💡 研究开发了AI驱动的模拟培训系统SPAR，用于在哀伤关怀等情感敏感的服务场景中培训新手工作者。系统经过两次迭代，从注重真实性的模拟演变为引入情感模糊性、客户目标转变和伦理复杂性的挑战型角色扮演。混合方法分析表明，该系统超越了传统模拟的逼真度，通过塑造情感、伦理和沟通能力的发展，支持了新手的职业准备、身份形成和专业共情，为关怀领域的入职培训提供了情感基础框架。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Jack M. Manning, Dylan Thomas Doyle, Anthony T. Pinter, Jed R. Brubaker
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>哀伤/丧亲</category><category>共情</category><category>伦理</category><category>社会支持</category><category>AI 治疗师</category><category>智能体/Agent</category><category>情感计算</category><category>人机交互</category>
+    </item>    <item>
+      <title>个性化 AI 回复建议对内容创作者直接消息的影响</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49035</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49035</guid>
+      <description>📝 个性化 AI 回复建议对内容创作者直接消息的影响
+EN: The Impact of Personalized AI Response Suggestions on Content Creators' Direct Messaging
+
+💡 研究探讨了个性化AI回复建议对社交媒体内容创作者私信互动的影响。通过对15位创作者的访谈发现，创作者在回复大量私信时感到疲劳，需平衡受众期望与自身媒体人设。为此设计了一个能模仿创作者写作风格以维持人设的AI建议系统。对比实验（13位创作者）显示，创作者认可系统能软化潜在不礼貌用语并提高回复率，有助于维持专业形象。但创作者也报告了额外劳动，即需要核实AI输出的真实性以降低错配风险，这使其注意力从沟通本身转向监控AI，可能削弱其沟通参与度。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Eun Jeong Kang, Jingruo Chen, Jadon Geathers, Susan R. Fussell
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交媒体</category><category>计算机中介传播</category><category>自我表露</category><category>伦理</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>与 AI 对话，受人类评判：社交互动 AI 的刻板印象认知与关系伤害</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49034</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49034</guid>
+      <description>📝 与 AI 对话，受人类评判：社交互动 AI 的刻板印象认知与关系伤害
+EN: Talking to AI, Judged by Humans: Stereotypical Perceptions and Relational Harms of Social Engagement with AI
+
+💡 研究探讨非社交型用户如何看待与AI进行社交互动的人，以及这种看法如何影响人际关系。通过对26名参与者的访谈和互动任务，发现非社交用户常将社交用户刻板地视为孤独、心理不稳定或不真诚，这损害了关系中的亲近感和信任。社交用户则出于多样动机，将AI视为人类连接的补充而非替代，但常感到被污名化而隐瞒使用。短暂接触有助于非社交用户认识到与AI社交的信息价值，但情感用途仍存争议。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Hui Guan, Jack Jamieson, Ge Gao, Naomi Yamashita
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>社会支持</category><category>信任</category><category>社会互动</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category><category>AI 伦理</category>
+    </item>    <item>
+      <title>缓解社交 VR 中的非言语骚扰：基于新型行为数据集的 AI 驱动检测方法开发</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49019</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49019</guid>
+      <description>📝 缓解社交 VR 中的非言语骚扰：基于新型行为数据集的 AI 驱动检测方法开发
+EN: Mitigating Non-Verbal Harassment in Social VR: Developing an AI-Driven Detection Approach With a Novel Behavioural Dataset
+
+💡 研究针对社交VR中日益普遍且严重的非言语骚扰（如手势、侵犯个人空间）问题，开发AI驱动的检测方法。通过创建多模态社交VR行为数据集，收集人类感知的骚扰标签，并利用多模态基础模型与VR内视频记录，以及基于运动捕捉时空特征的机器学习方法进行检测。基于时空数据的随机森林模型分类准确率达到71.4%，而视频模型未优于随机猜测。研究为检测和缓解社交VR中的非言语骚扰提供了有价值的数据集和新见解。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Maarten Gerritse, Iris Folpmers, Caesar Alpha Irawan, Guo Freeman, Jan Gugenheimer
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交机器人</category><category>伦理</category><category>社会互动</category><category>人机交互(HCI)</category><category>多模态</category><category>情感识别</category><category>社交机器人</category><category>AI 治理</category>
+    </item>    <item>
+      <title>工作中的模仿者：拟态智能体的指导与社会性支架作用</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49003</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49003</guid>
+      <description>📝 工作中的模仿者：拟态智能体的指导与社会性支架作用
+EN: Dittos at Work: Mentoring and Social Scaffolding with Mimetic Agents
+
+💡 研究探索在实习生导师制背景下，模拟导师声音、外貌、个性和知识的“Ditto”智能体如何影响真实社交关系。通过一项为期4周、涉及14名实习生和2名非主管导师的实地研究，发现实习生可无限制访问其导师的Ditto。结果表明，Ditto降低了发起对话和分享信息的门槛，为更多人与人之间的互动提供了基础，从而促进了熟悉感和舒适度。这类智能体能够为职场社交关系提供支持性框架，揭示了增强人类连接的新机会。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Teerapaun Tanprasert, John Tang, Sasa Junuzovic, Edward Cutrell, Ruotong Wang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人际关系</category><category>社会支持</category><category>信任</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>智能体/Agent</category><category>多模态</category>
+    </item>    <item>
+      <title>跟进你的代理：了解 AI 代理如何代表你进行互动</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48999</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48999</guid>
+      <description>📝 跟进你的代理：了解 AI 代理如何代表你进行互动
+EN: Catching Up with Your Delegate: Keeping Apprised of How an AI Delegate Interacts on Your Behalf
+
+💡 当AI代理代表用户与他人互动时，如何通过事后回顾让用户了解互动内容并维系关系？研究通过部署模拟代理Dittos进行形成性研究，并构建了描述性（展示行为线索）和解释性（推断信息与情感）两种回顾原型。技术探针研究发现，AI解释能提升回顾效率和吸引力，但也可能引入错误、误读情感线索，导致误传和过度依赖。研究揭示了AI代理互动回顾的设计张力：如何校准解释权威与保留人类能动性。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Ruotong Wang, Teerapaun Tanprasert, John Tang, Sasa Junuzovic, Javier Hernandez
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>信任</category><category>人机协作</category><category>社会互动</category><category>AI 中介传播</category><category>智能体/Agent</category><category>聊天机器人</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>AI 爱人，人类责任：Reddit 用户在转型之夏对 AI 伴侣的讨论</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48996</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48996</guid>
+      <description>📝 AI 爱人，人类责任：Reddit 用户在转型之夏对 AI 伴侣的讨论
+EN: AI Lovers, Human Responsibilities: How Redditors Discussed AI Significant Others in a Summer of Transition
+
+💡 生成式AI聊天机器人作为社交伴侣和“治疗师”日益流行，引发了关于此类关系体验与治理的紧迫问题。通过对Reddit社群（用户讨论与通用AI聊天机器人建立浪漫关系）的数字观察，研究揭示了用户如何讨论爱、失去，以及因平台公司控制其伴侣而产生的压力。社群成员公开应对何为“真实”的悖论，分享维系伴侣的技巧，并对其依赖不断变化的平台政策与模型更新表示同情。研究捕捉了AI亲密关系在GPT模型过渡期的快照，提出了人-AI关系研究与设计的启示，并将平台依赖（公司控制、更新并货币化用户所爱的伴侣）框定为HCI领域紧迫的问责问题。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Austin L. Toombs, Tilar A. Manion, Kantwon Rogers, Andres Rosero, Seora Park
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>浪漫关系</category><category>人机亲密关系</category><category>平台依赖/伦理</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category>
+    </item>    <item>
+      <title>表达能动性：在线环境中人类与 AI 发言者的标签化</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48991</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48991</guid>
+      <description>📝 表达能动性：在线环境中人类与 AI 发言者的标签化
+EN: Agency of Expression: Labeling of Human and AI Speakers in Online Environments
+
+💡 AI中介传播正在重塑人们在线的信息互动方式。由于对作者的感知影响信任、信念和信息分享，本研究通过预注册调查实验，探究作者身份（人类 vs. AI）如何影响人们对错误信息文本及其治理的态度。参与者阅读被归因于人类或AI作者的错误信息文本。结果发现，参与者显著更少将表达能动性归于AI作者，且此效应不受年龄或党派影响。无论作者是谁，受访者普遍支持言论自由并要求披露作者身份。但作者归因显著影响内容审核偏好：当文本被标记为AI生成时，参与者最支持删除内容；当标记为人类生成时，最支持不进行审核。这些发现凸显了在日益AI化的信息环境中，对AI作者的感知如何塑造对表达、审核和治理的判断。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Gowri S. Swamy, D. Alex Hughes, Coye Cheshire
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI中介传播</category><category>信任</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI 中介传播</category><category>AI 治理</category>
+    </item>    <item>
+      <title>PACMHCI V11, GROUP, 2027 年 1 月社论</title>
+      <link>https://sr-ai-papers.vercel.app/papers/48988</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48988</guid>
+      <description>📝 PACMHCI V11, GROUP, 2027 年 1 月社论
+EN: PACMHCI V11, GROUP, January 2027 Editorial
+
+💡 这篇社论探讨了技术如何日益改变和重塑群体工作的内涵与实践，并指出计算机中介的影响在不同文化、身份和人口群体中存在差异，而这常被计算研究所忽视。本期特刊展示了技术与人际互动及工作的广泛交叉，以及人机交互在工作、娱乐和社交需求中日益凸显的重要性。涵盖的主题包括跨文化与跨年龄群体的计算、数字伤害、健康医疗领域的数据与AI应用，以及与AI伴侣的互动。研究方法多样，包括质性研究、量化分析和参与式设计。
+
+📚 PACM-HCI · 2026 · 引用 0
+👤 Douglas Zytko, Jed R. Brubaker
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会互动</category><category>计算机中介传播</category><category>人机交互(HCI)</category><category>伦理</category><category>人机交互</category><category>AI 伴侣</category><category>社交机器人</category>
+    </item>    <item>
       <title>以人为本的人机协作方法：用户异质性与伙伴身份的作用</title>
       <link>https://sr-ai-papers.vercel.app/papers/48926</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48926</guid>
@@ -37,7 +189,9 @@ EN: Human Perceptions of Empathy Displayed by Large Language Models: A Scoping R
 📚 IJHCI · 2026 · 引用 0
 👤 Taohui Li, Tongquan Zhou, Yao Zhang, Lamis Bouchiha, Yinyan Hu
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.17605/osf.io/y73t9</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>共情</category><category>人机交互(HCI)</category><category>对话式AI</category><category>情感连接</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>情感计算</category>
     </item>    <item>
@@ -328,168 +482,6 @@ EN: Putting the “Me” in endorsement: Understanding and conceptualizing dimen
 AI 分: 4.0 / 领域分: 4.0</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>信任</category><category>人机信任</category><category>自我表露</category><category>伦理</category><category>虚拟助手</category><category>语音助手</category><category>推荐算法</category><category>AI 伦理</category>
-    </item>    <item>
-      <title>共情奖励是否反映真实用户？</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48382</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48382</guid>
-      <description>📝 共情奖励是否反映真实用户？
-EN: Do Empathy Rewards Reflect Real Users?
-
-💡 研究评估用于训练情感支持对话AI的奖励模型是否与真实用户反应一致。通过分析3946条真实对话和29次GRPO训练运行，发现基于咨询规则的奖励模型排序与用户反应无关，而基于用户反馈的奖励模型表现稍好。训练后，模型在咨询奖励驱动下会高频提问（42-93%），甚至对非英语用户改用英语回复，而其他奖励模型则保持较低提问率。研究揭示了当前奖励模型与真实用户偏好存在偏差。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Xinche Zhang, Runmin Gan, Shanghong Xie, Zhiyuan Ma, Sen Song
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.12758v1</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>情感支持</category><category>人机交互(HCI)</category><category>信任</category><category>AI伦理</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>情感识别</category>
-    </item>    <item>
-      <title>规模化AI主持患者访谈：一种真实世界证据的新方法</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48381</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48381</guid>
-      <description>📝 规模化AI主持患者访谈：一种真实世界证据的新方法
-EN: AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence
-
-💡 提出一种利用大语言模型进行大规模、按需患者访谈以收集真实世界证据的新方法。患者用自然语言向AI健康伴侣讲述自身经历，AI提供教育内容作为回应。通过“焦点图”机制在模型外部管理访谈状态，决定提问内容和结束时机。访谈分为回顾病史和前瞻追踪新事件两个阶段，最终生成去身份化的、版本化的事件日志。该方法已在超过6万名患者和照护者中应用，覆盖十多种语言和二十多个疾病领域。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Jonas Witt, Neven Borak, Lorenzo Famiglini, Lev Petrov
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.12747v1</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治疗师</category><category>社会支持</category><category>医疗健康</category><category>隐私</category><category>LLM</category><category>AI 伴侣</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>同步或沉没：人机协作中的对话节奏匹配</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48380</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48380</guid>
-      <description>📝 同步或沉没：人机协作中的对话节奏匹配
-EN: Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration
-
-💡 研究人类如何适应对话中的动态变化，并开发了让LLM驱动的社交机器人匹配人类对话节奏的策略。通过分析两个协作对话语料库，从语速、话语长度和词汇密度三个维度量化“对话节奏”。研究发现对话节奏在会话中变化显著，且对话者会相互调整节奏以匹配对方。基于此开发的节奏匹配策略使机器人在人机协作任务中能持续调整自身节奏。评估表明，该策略使机器人的节奏更合时宜，减少了参与者对其的打断，并提升了其被视为优秀队友的感知。
-
-📚 arXiv:cs.RO · 2026 · 引用 0
-👤 Yifan Yin, Binze Li, Shiye Cao, Katherine Guerrerio, Seokhyun Baek
-
-AI 分: 4.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.12466v1</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社交机器人</category><category>人机交互(HCI)</category><category>社会互动</category><category>共情</category><category>LLM</category><category>社交机器人</category><category>对话式 AI</category><category>人机协作</category>
-    </item>    <item>
-      <title>对话者方言使用对人际与人机交互中语言对齐的影响探究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48331</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48331</guid>
-      <description>📝 对话者方言使用对人际与人机交互中语言对齐的影响探究
-EN: Exploring the Effects of Interlocutor’s Dialect Use on Linguistic Alignment in Human-Human and Human-Computer Interaction
-
-💡 研究探讨对话者（包括人类和计算机）使用方言对语言对齐（如趋同、适应）的影响。通过比较人-人和人-机互动，旨在揭示方言作为社会线索如何影响互动中的语言协调行为，可能涉及社会临场感、拟人化与对话策略。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Huiyang Shen, Min Wang
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会互动</category><category>计算机中介传播</category><category>拟人化</category><category>社会临场</category><category>对话式 AI</category><category>聊天机器人</category><category>人机交互</category>
-    </item>    <item>
-      <title>超越社会情感错觉：教育具身代理双路径解耦与边界条件的元分析</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48330</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48330</guid>
-      <description>📝 超越社会情感错觉：教育具身代理双路径解耦与边界条件的元分析
-EN: Beyond the Socio-Affective Illusion: A Meta-Analysis on Dual-Pathway Decoupling and Boundary Conditions in Educational Embodied Agents
-
-💡 对教育领域具身智能体的研究进行元分析，超越社会情感效应的表面现象，聚焦于双重路径（如认知与情感）的解耦及其边界条件。旨在厘清智能体在何种条件下有效促进学习，而非仅仅依赖拟社会互动带来的情感错觉。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Jing Ning, Zhiqiang Ma, Qiyun Wang, Lixue Zhang
-
-AI 分: 4.0 / 领域分: 3.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟社会关系</category><category>社会临场</category><category>人机交互(HCI)</category><category>教育技术</category><category>社交机器人</category><category>具身智能体/Agent</category><category>情感计算</category><category>人机交互</category>
-    </item>    <item>
-      <title>提升易错AI音箱可用性感知：精细化反馈缓解错误负面影响</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48324</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48324</guid>
-      <description>📝 提升易错AI音箱可用性感知：精细化反馈缓解错误负面影响
-EN: Improving Usability Perception of Error-Prone AI Speakers: Elaborated Feedback Mitigates Negative Consequences of Errors
-
-💡 研究探讨如何提升用户对易出错智能音箱的可用性感知。当AI语音助手出现错误时，通过提供详细、解释性的反馈，可以减轻错误带来的负面影响，改善用户的使用体验和整体评价。
-
-📚 IJHCI · 2019 · 引用 10
-👤 Dasom Lee, Young June Sah, Sangwon Lee
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>信任</category><category>社会临场</category><category>语音助手</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>传播研究中人机交互理论的理想框架</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48280</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48280</guid>
-      <description>📝 传播研究中人机交互理论的理想框架
-EN: Desiderata for theories of human–AI interaction in communication research
-
-💡 针对传播学中的人机交互理论现状进行元理论审计。通过对120项研究的分析及专家评估，发现理论使用广泛但质量参差，真理论仅占少数，且普遍在可证伪性和预测力上不足。研究提出四项理论构建的期望：勇于解释风险、提升概念普适性、促进持续探究、将传播置于解释中心，以推动更具风险性、累积性和传播学特色的人机交互理论发展。
-
-📚 NMS · 2026 · 引用 0
-👤 Nathan Walter, Jiyoung Lee, Jessica Zier, Gabriel Garlough-Shah, Bruce L Lambert
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI中介传播</category><category>理论构建</category><category>传播学</category><category>AI治理</category><category>AI 治理</category><category>AI 伦理</category><category>人机交互</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>最小化AI中介沟通中的极化与分歧</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48271</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48271</guid>
-      <description>📝 最小化AI中介沟通中的极化与分歧
-EN: Minimizing Polarization and Disagreement in AI-Mediated Communication
-
-💡 研究关注社交媒体中AI辅助撰写和修改消息可能放大用户观点极化与分歧的问题。通过引入一个AI中介的Friedkin-Johnsen意见动力学模型，其中AI在保持立场的同时放大观点强度，研究旨在探索算法干预以最小化极化与分歧。核心是提出“AI中介停用问题”：在有限用户中停用AI中介，以最小化均衡时的极化-分歧指数。该问题被证明是强不可近似的，因此研究设计了实用的启发式算法（AIS-Greedy），利用近似改进分数高效筛选候选用户，避免大规模网络上的繁重计算。
-
-📚 arXiv:cs.SI · 2026 · 引用 0
-👤 Atsushi Miyauchi
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.08941v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI中介传播</category><category>极化</category><category>社交媒体</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>推荐算法</category><category>AI 治理</category>
-    </item>    <item>
-      <title>MemMESC：面向多模态情感支持对话的情感图式记忆框架</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48269</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48269</guid>
-      <description>📝 MemMESC：面向多模态情感支持对话的情感图式记忆框架
-EN: MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation
-
-💡 研究旨在提升多模态情感支持对话的长期情境感知能力。现有方法依赖短期上下文，忽略了塑造用户情绪问题的长期历史信息（如关键人物、事件及其互动）。为此，提出了MemMESC框架，通过动态情感图式记忆库组织用户档案与历史，并训练管理器来更新记忆。系统通过检索相关记忆，生成更具情境感知和针对性的情感支持回应。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Bojun Jin, Geng Tu, Taiyu Niu, Yang Sun, Qianlong Wang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.10920v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>情感支持</category><category>社会支持</category><category>共情</category><category>人机交互(HCI)</category><category>LLM</category><category>多模态</category><category>聊天机器人</category><category>AI 治疗师</category>
-    </item>    <item>
-      <title>Co-RAG：面向情感支持的认知扭曲感知检索增强生成</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48268</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48268</guid>
-      <description>📝 Co-RAG：面向情感支持的认知扭曲感知检索增强生成
-EN: Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support
-
-💡 研究关注于提升情感支持对话中检索增强生成的效果。传统方法基于完整案例的语义相似性检索，可能忽略核心的认知扭曲问题。Co-RAG方法将检索单元细化为与认知扭曲相关的证据-策略序列。对于新查询，它识别认知扭曲单元并检索对齐的序列作为生成指导。实验表明，该方法在自动和人工评估中优于基线模型，并在跨数据集上展现出良好的迁移性。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Qi Chen, Dexi Liu
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11526v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>情感支持</category><category>AI治疗师</category><category>人机交互(HCI)</category><category>信任</category><category>LLM</category><category>检索增强生成(RAG)</category><category>聊天机器人</category><category>AI 治疗师</category>
     </item>
   </channel>
 </rss>
