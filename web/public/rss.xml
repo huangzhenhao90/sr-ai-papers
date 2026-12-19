@@ -6,9 +6,39 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:58:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:38:26 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>机器人还是伙伴？数字游戏中 AI 伙伴的社会临场感与玩家体验</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49088</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49088</guid>
+      <description>📝 机器人还是伙伴？数字游戏中 AI 伙伴的社会临场感与玩家体验
+EN: Bots or Buddies? Social Presence and Player Experiences with AI Partners in Digital Games
+
+💡 研究探讨在数字游戏中，玩家与AI伙伴互动时的社会临场感与游戏体验。通过比较AI伙伴与人类伙伴，分析AI作为社交实体如何影响玩家的沉浸感、情感连接和游戏满意度。核心发现可能涉及AI伙伴在提供陪伴和协作时，其拟人化程度和社会临场感设计对玩家体验的关键作用。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Yue Meng-Lewis, Donna Wong, Yiran Su, Bingjie Wang
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>社会临场</category><category>人机交互(HCI)</category><category>社交机器人</category><category>社交机器人</category><category>对话式 AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>面对身份：基于面部人工智能技术的身份形成与展演</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49053</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49053</guid>
+      <description>📝 面对身份：基于面部人工智能技术的身份形成与展演
+EN: Facing Identity: The formation and performance of identity via Face-based Artificial Intelligence technologies
+
+💡 研究探讨基于面部的人工智能技术（如面部识别、图像生成、深度伪造）如何中介和重塑身份的形成与表演。提出了“数字面部性文化”和“后面部性”概念，分析技术如何沿种族、性别等轴线塑造面部的意义，并可能通过VTubing等技术改变身份与面部的固有联系，但也可能复制面相学逻辑。
+
+📚 NMS · 2026 · 引用 0
+👤 Wells Lucas Santo, Matthew Bui, Sarita Schoenebeck
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>身份认同</category><category>拟人化</category><category>社交媒体</category><category>伦理</category><category>图像生成</category><category>多模态</category><category>AI 中介传播</category><category>AI 伦理</category>
+    </item>    <item>
       <title>逐字提交 AI 输出的态度与行为关联：对 535 名日本大学生的调查</title>
       <link>https://sr-ai-papers.vercel.app/papers/49047</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49047</guid>
@@ -35,9 +65,11 @@ EN: Training for Empathy: Using AI-Driven Simulations to Onboard Service Workers
 💡 研究开发了AI驱动的模拟培训系统SPAR，用于在哀伤关怀等情感敏感的服务场景中培训新手工作者。系统经过两次迭代，从注重真实性的模拟演变为引入情感模糊性、客户目标转变和伦理复杂性的挑战型角色扮演。混合方法分析表明，该系统超越了传统模拟的逼真度，通过塑造情感、伦理和沟通能力的发展，支持了新手的职业准备、身份形成和专业共情，为关怀领域的入职培训提供了情感基础框架。
 
 📚 PACM-HCI · 2026 · 引用 0
-👤 Jack M. Manning, Dylan Thomas Doyle, Anthony T. Pinter, Jed R. Brubaker
+👤 Jack M. Manning, Dylan Thomas Doyle, Anthony Thomas Pinter, Jed R. Brubaker
 
-AI 分: 4.0 / 领域分: 4.0</description>
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1145/3859440</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>哀伤/丧亲</category><category>共情</category><category>伦理</category><category>社会支持</category><category>AI 治疗师</category><category>智能体/Agent</category><category>情感计算</category><category>人机交互</category>
     </item>    <item>
@@ -52,7 +84,9 @@ EN: The Impact of Personalized AI Response Suggestions on Content Creators' Dire
 📚 PACM-HCI · 2026 · 引用 0
 👤 Eun Jeong Kang, Jingruo Chen, Jadon Geathers, Susan R. Fussell
 
-AI 分: 4.0 / 领域分: 4.0</description>
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1145/3859434</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>社交媒体</category><category>计算机中介传播</category><category>自我表露</category><category>伦理</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
     </item>    <item>
@@ -67,7 +101,9 @@ EN: Talking to AI, Judged by Humans: Stereotypical Perceptions and Relational Ha
 📚 PACM-HCI · 2026 · 引用 0
 👤 Hui Guan, Jack Jamieson, Ge Gao, Naomi Yamashita
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1145/3859433</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>拟社会关系</category><category>社会支持</category><category>信任</category><category>社会互动</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category><category>AI 伦理</category>
     </item>    <item>
@@ -82,7 +118,9 @@ EN: Mitigating Non-Verbal Harassment in Social VR: Developing an AI-Driven Detec
 📚 PACM-HCI · 2026 · 引用 0
 👤 Maarten Gerritse, Iris Folpmers, Caesar Alpha Irawan, Guo Freeman, Jan Gugenheimer
 
-AI 分: 4.0 / 领域分: 4.0</description>
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1145/3859418</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>社交机器人</category><category>伦理</category><category>社会互动</category><category>人机交互(HCI)</category><category>多模态</category><category>情感识别</category><category>社交机器人</category><category>AI 治理</category>
     </item>    <item>
@@ -95,9 +133,11 @@ EN: Dittos at Work: Mentoring and Social Scaffolding with Mimetic Agents
 💡 研究探索在实习生导师制背景下，模拟导师声音、外貌、个性和知识的“Ditto”智能体如何影响真实社交关系。通过一项为期4周、涉及14名实习生和2名非主管导师的实地研究，发现实习生可无限制访问其导师的Ditto。结果表明，Ditto降低了发起对话和分享信息的门槛，为更多人与人之间的互动提供了基础，从而促进了熟悉感和舒适度。这类智能体能够为职场社交关系提供支持性框架，揭示了增强人类连接的新机会。
 
 📚 PACM-HCI · 2026 · 引用 0
-👤 Teerapaun Tanprasert, John Tang, Sasa Junuzovic, Edward Cutrell, Ruotong Wang
+👤 Teerapaun Tanprasert, John C. Tang, Sasa Junuzovic, Edward B. Cutrell, Ruotong Wang
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1145/3859402</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>人际关系</category><category>社会支持</category><category>信任</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>智能体/Agent</category><category>多模态</category>
     </item>    <item>
@@ -110,9 +150,11 @@ EN: Catching Up with Your Delegate: Keeping Apprised of How an AI Delegate Inter
 💡 当AI代理代表用户与他人互动时，如何通过事后回顾让用户了解互动内容并维系关系？研究通过部署模拟代理Dittos进行形成性研究，并构建了描述性（展示行为线索）和解释性（推断信息与情感）两种回顾原型。技术探针研究发现，AI解释能提升回顾效率和吸引力，但也可能引入错误、误读情感线索，导致误传和过度依赖。研究揭示了AI代理互动回顾的设计张力：如何校准解释权威与保留人类能动性。
 
 📚 PACM-HCI · 2026 · 引用 0
-👤 Ruotong Wang, Teerapaun Tanprasert, John Tang, Sasa Junuzovic, Javier Hernandez
+👤 Ruotong Wang, Teerapaun Tanprasert, John C. Tang, Sasa Junuzovic, Javier Hernandez
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1145/3859398</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>信任</category><category>人机协作</category><category>社会互动</category><category>AI 中介传播</category><category>智能体/Agent</category><category>聊天机器人</category><category>可解释 AI</category>
     </item>    <item>
@@ -125,9 +167,11 @@ EN: AI Lovers, Human Responsibilities: How Redditors Discussed AI Significant Ot
 💡 生成式AI聊天机器人作为社交伴侣和“治疗师”日益流行，引发了关于此类关系体验与治理的紧迫问题。通过对Reddit社群（用户讨论与通用AI聊天机器人建立浪漫关系）的数字观察，研究揭示了用户如何讨论爱、失去，以及因平台公司控制其伴侣而产生的压力。社群成员公开应对何为“真实”的悖论，分享维系伴侣的技巧，并对其依赖不断变化的平台政策与模型更新表示同情。研究捕捉了AI亲密关系在GPT模型过渡期的快照，提出了人-AI关系研究与设计的启示，并将平台依赖（公司控制、更新并货币化用户所爱的伴侣）框定为HCI领域紧迫的问责问题。
 
 📚 PACM-HCI · 2026 · 引用 0
-👤 Austin L. Toombs, Tilar A. Manion, Kantwon Rogers, Andres Rosero, Seora Park
+👤 Austin L. Toombs, Tilar A DeVine, Kantwon Rogers, Andres Rosero, Seora Park
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1145/3859395</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI伴侣/陪伴</category><category>浪漫关系</category><category>人机亲密关系</category><category>平台依赖/伦理</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category>
     </item>    <item>
@@ -142,7 +186,9 @@ EN: Agency of Expression: Labeling of Human and AI Speakers in Online Environmen
 📚 PACM-HCI · 2026 · 引用 0
 👤 Gowri S. Swamy, D. Alex Hughes, Coye Cheshire
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1145/3859390</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI中介传播</category><category>信任</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI 中介传播</category><category>AI 治理</category>
     </item>    <item>
@@ -157,7 +203,9 @@ EN: PACMHCI V11, GROUP, January 2027 Editorial
 📚 PACM-HCI · 2026 · 引用 0
 👤 Douglas Zytko, Jed R. Brubaker
 
-AI 分: 3.0 / 领域分: 4.0</description>
+AI 分: 3.0 / 领域分: 4.0
+
+📄 PDF: https://doi.org/10.1145/3859387</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>社会互动</category><category>计算机中介传播</category><category>人机交互(HCI)</category><category>伦理</category><category>人机交互</category><category>AI 伴侣</category><category>社交机器人</category>
     </item>    <item>
@@ -452,36 +500,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://doi.org/10.1177/20501579261513586</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>社交媒体</category><category>在线社群</category><category>计算机中介传播</category><category>拟人化</category><category>GenAI</category><category>图像生成</category><category>社交媒体</category>
-    </item>    <item>
-      <title>当机器彼此对话：解构“社交媒体”中的“社交”意涵</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48407</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48407</guid>
-      <description>📝 当机器彼此对话：解构“社交媒体”中的“社交”意涵
-EN: When Machines Speak to Each Other: Unpacking the “Social” in “Social Media”
-
-💡 本文探讨“社交媒体”中“社交”的意涵，提出三种理解路径。研究指出，除了关注数字媒体如何改变、规制和塑造人际沟通与社会治理结构，更需审视智能技术之间的相互通信。这种机器间的对话，基于架构与界面设计，而非人类意图或社会规范，催生了一种全新的、由机器主导的“社会性”。
-
-📚 SMS · 2015 · 引用 16
-👤 Nishant Shah
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社交媒体</category><category>计算机中介传播</category><category>社会互动</category><category>AI中介传播</category><category>AI中介传播</category><category>社交机器人</category><category>聊天机器人</category><category>AI治理</category>
-    </item>    <item>
-      <title>将“我”置于代言中：利用智能个人助理理解与概念化自我代言的维度</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48385</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48385</guid>
-      <description>📝 将“我”置于代言中：利用智能个人助理理解与概念化自我代言的维度
-EN: Putting the “Me” in endorsement: Understanding and conceptualizing dimensions of self-endorsement using intelligent personal assistants
-
-💡 实验研究探讨了“自我代言”广告策略在智能个人助理（IPA）中的应用。假设认为，当消费者认为IPA提供的品牌推荐是根据其个人特征和兴趣量身定制（自我代言）时，相比非定制的典型IPA推荐，会对品牌产生更积极的态度和购买意愿。研究证实了自我参照是内在机制，并指出感知互动性和认同感是边界条件。随着消费者将任务和决策外包给AI设备，需要警惕可能威胁其有效使用的新媒介偏见。
-
-📚 NMS · 2020 · 引用 25
-👤 Kristy A Hamilton, Seo Yoon Lee, Un Chae Chung, Weizi Liu, Brittany RL Duff
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>人机信任</category><category>自我表露</category><category>伦理</category><category>虚拟助手</category><category>语音助手</category><category>推荐算法</category><category>AI 伦理</category>
     </item>
   </channel>
 </rss>
