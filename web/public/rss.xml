@@ -6,9 +6,39 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:38:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:52:15 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>过于人性化反不适？人工情感共情中的心智恐怖谷效应</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49173</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49173</guid>
+      <description>📝 过于人性化反不适？人工情感共情中的心智恐怖谷效应
+EN: Too Human to Comfort? The Uncanny Valley of Mind in Artificial Emotional Empathy
+
+💡 探讨AI在模拟情感共情时引发的心理不适感。当AI表现出过于拟人化的情感理解能力时，可能因其非人的本质而触发用户的‘恐怖谷’效应，导致信任下降与社交排斥，而非增强连接。这挑战了AI作为情感支持工具的设计前提。
+
+📚 MediaPsych · 2026 · 引用 0
+👤 Tsai-Wei Ling, Taenyun Kim, Wei Peng
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟人化</category><category>共情</category><category>情感支持</category><category>人机信任</category><category>情感识别</category><category>社交机器人</category><category>对话式AI</category><category>AI伦理</category>
+    </item>    <item>
+      <title>MuMMER：机器人技术如何重塑商场社交互动与顾客参与</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49172</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49172</guid>
+      <description>📝 MuMMER：机器人技术如何重塑商场社交互动与顾客参与
+EN: MuMMER: How Robotics Can Reboot Social Interaction and Customer Engagement in Shops and Malls
+
+💡 研究社交机器人MuMMER在商业零售环境（如商店、商场）中的应用。通过部署具备社交互动能力的机器人，旨在重新激活顾客的社会互动与参与度，提升服务体验与商业效益，探索机器人作为中介重塑线下社交场景的潜力。
+
+📚 CBSN · 2021 · 引用 9
+👤 Giuseppe Riva, Maurizio Mauri
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交机器人</category><category>社会互动</category><category>人机交互(HCI)</category><category>商业应用</category><category>社交机器人</category><category>人机交互</category><category>多模态</category><category>人机协作</category>
+    </item>    <item>
       <title>机器人还是伙伴？数字游戏中 AI 伙伴的社会临场感与玩家体验</title>
       <link>https://sr-ai-papers.vercel.app/papers/49088</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49088</guid>
@@ -18,7 +48,7 @@ EN: Bots or Buddies? Social Presence and Player Experiences with AI Partners in 
 💡 研究探讨在数字游戏中，玩家与AI伙伴互动时的社会临场感与游戏体验。通过比较AI伙伴与人类伙伴，分析AI作为社交实体如何影响玩家的沉浸感、情感连接和游戏满意度。核心发现可能涉及AI伙伴在提供陪伴和协作时，其拟人化程度和社会临场感设计对玩家体验的关键作用。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Yue Meng-Lewis, Donna Wong, Yiran Su, Bingjie Wang
+👤 Yue Meng-Lewis, Donna Lee Wong, Yiran Su, Bingjie Wang
 
 AI 分: 4.0 / 领域分: 5.0</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
@@ -32,10 +62,12 @@ EN: Facing Identity: The formation and performance of identity via Face-based Ar
 
 💡 研究探讨基于面部的人工智能技术（如面部识别、图像生成、深度伪造）如何中介和重塑身份的形成与表演。提出了“数字面部性文化”和“后面部性”概念，分析技术如何沿种族、性别等轴线塑造面部的意义，并可能通过VTubing等技术改变身份与面部的固有联系，但也可能复制面相学逻辑。
 
-📚 NMS · 2026 · 引用 0
+📚 NMS · 2026 · 引用 4
 👤 Wells Lucas Santo, Matthew Bui, Sarita Schoenebeck
 
-AI 分: 5.0 / 领域分: 3.0</description>
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2410.12148</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <category>身份认同</category><category>拟人化</category><category>社交媒体</category><category>伦理</category><category>图像生成</category><category>多模态</category><category>AI 中介传播</category><category>AI 伦理</category>
     </item>    <item>
@@ -466,40 +498,6 @@ EN: Human–agent teamwork in dynamic environments
 AI 分: 3.0 / 领域分: 4.0</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>信任</category><category>社会互动</category><category>智能体/Agent</category><category>人机协作</category>
-    </item>    <item>
-      <title>游客对混合人机导览的接受度</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48458</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48458</guid>
-      <description>📝 游客对混合人机导览的接受度
-EN: Visitor Acceptance of a Hybrid Human-AI Walking Tour
-
-💡 研究探索了在文化遗产导览中结合人类导游与基于大语言模型的历史人物AI角色（混合导览）的游客接受度。通过对马耳他实地导览的试点研究（n=34）发现，尽管几乎所有游客（97%）都对体验感到满意，但多数人（53%）仍偏好纯人类导览，仅18%偏好混合形式。满意度与偏好与游客和AI历史角色之间的拟社会互动相关，而非技术无缝性。这表明即使在AI接受度高的群体中，关系性障碍依然存在。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Mark Bugeja, Matthew Kenely, Matthew Mangion, Dylan Seychell
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.14714v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟社会关系</category><category>社会临场</category><category>聊天机器人</category><category>人机交互(HCI)</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category>
-    </item>    <item>
-      <title>Tung Tung Tung Sahur：印尼移动媒体中的地方亲密性、全球荒诞性与日常AI</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48412</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48412</guid>
-      <description>📝 Tung Tung Tung Sahur：印尼移动媒体中的地方亲密性、全球荒诞性与日常AI
-EN: Tung Tung Tung Sahur: Local Intimacy, Glocal Absurdity, and Everyday AI in Indonesian Mobile Media
-
-💡 研究追踪了印度尼西亚病毒式传播的AI生成迷因“Tung Tung Tung Sahur”（TTTS），一个在斋月前出现的木质生物形象。通过调查、平台观察和实地考察，探讨了这个看似无意义的迷因如何揭示了AI与移动媒体在日常生活中的渗透。TTTS通过TikTok、WhatsApp、学校笑话、家庭对话和非正式玩具经济传播，其荒谬性展示了全球AI系统如何通过本地文化参照（如唤醒斋月晨食的鼓声）和日常社交实践，而非仅通过正式机构，融入日常生活并创造亲密感。
-
-📚 MMC · 2026 · 引用 0
-👤 Bart Barendregt
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1177/20501579261513586</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社交媒体</category><category>在线社群</category><category>计算机中介传播</category><category>拟人化</category><category>GenAI</category><category>图像生成</category><category>社交媒体</category>
     </item>
   </channel>
 </rss>
