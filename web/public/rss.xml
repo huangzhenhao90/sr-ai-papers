@@ -6,9 +6,26 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:52:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:39:06 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>设计数字新闻代理：三国实验探究受众对新闻中AI对话者的偏好</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49282</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49282</guid>
+      <description>📝 设计数字新闻代理：三国实验探究受众对新闻中AI对话者的偏好
+EN: Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News
+
+💡 研究探讨新闻机构如何设计面向受众的AI对话体（数字新闻代理）。通过在美国、英国和瑞士的对照实验，对比了两种设计逻辑：交互迁移（强调拟人化与社会临场感）与规范迁移（强调符合新闻业规范）。实验发现，纯文本聊天机器人比视听化虚拟形象更受青睐；受众偏好基于真实记者构建的代理，而非匿名或具有情绪管理、幽默特质的代理。结果表明，受众对新闻AI的期望更符合新闻规范，而非单纯追求拟人化，他们需要的是“人类锚定”而非“人类相似性”。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Tobias Rohrbach, Yulia Kukles, Victoria Vziatysheva, Mykola Makhortykh
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.31028v1</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>计算机中介传播</category><category>信任</category><category>拟人化</category><category>社会临场</category><category>聊天机器人</category><category>对话式 AI</category><category>社交机器人</category><category>AI 中介传播</category>
+    </item>    <item>
       <title>过于人性化反不适？人工情感共情中的心智恐怖谷效应</title>
       <link>https://sr-ai-papers.vercel.app/papers/49173</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49173</guid>
@@ -20,7 +37,9 @@ EN: Too Human to Comfort? The Uncanny Valley of Mind in Artificial Emotional Emp
 📚 MediaPsych · 2026 · 引用 0
 👤 Tsai-Wei Ling, Taenyun Kim, Wei Peng
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1080/15213269.2026.2780249</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <category>拟人化</category><category>共情</category><category>情感支持</category><category>人机信任</category><category>情感识别</category><category>社交机器人</category><category>对话式AI</category><category>AI伦理</category>
     </item>    <item>
@@ -483,21 +502,6 @@ EN: Finding “the Common Thread” Between Teammates: Envisioning AI Roles to S
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>团队认知</category><category>社会互动</category><category>人机交互(HCI)</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机协作</category>
-    </item>    <item>
-      <title>动态环境中的人机协同</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48466</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48466</guid>
-      <description>📝 动态环境中的人机协同
-EN: Human–agent teamwork in dynamic environments
-
-💡 研究在动态变化的环境中，人类与智能体（Agent）如何有效协作以完成团队任务。探讨了人机团队在面临不确定性和实时变化时，如何通过任务分配、沟通协调和信任建立来维持团队效能。核心发现可能涉及智能体的自主决策能力、对人类意图的理解以及适应性协作策略对团队绩效和人类信任感的影响。
-
-📚 CHB · 2012 · 引用 43
-👤 A. van Wissen, Y. Gal, B.A. Kamphorst, M.V. Dignum
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>社会互动</category><category>智能体/Agent</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
