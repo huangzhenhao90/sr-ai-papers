@@ -6,9 +6,75 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:39:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:43:00 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>序曲：高风险职场对话中的人工智能支架</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49365</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49365</guid>
+      <description>📝 序曲：高风险职场对话中的人工智能支架
+EN: Prelude: AI Scaffolding for High-Stakes Workplace Conversations
+
+💡 研究开发了Prelude系统，通过AI教练引导学习者准备高风险职场对话，并与自我引导学习对比。实验发现，AI引导组在未经额外准备的新场景中表现显著更好。分析表明，AI脚手架提升了对话表现的下限，并帮助学习者将练习过的开场策略迁移到新情境。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Yuxin Li, Xian Li, Hang Jiang
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.31931v1</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会互动</category><category>人机协作</category><category>信任</category><category>社会支持</category><category>对话式 AI</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机交互</category>
+    </item>    <item>
+      <title>当ChatGPT称你为“我的爱人”：自然主义人机对话中个人称呼语分析</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49364</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49364</guid>
+      <description>📝 当ChatGPT称你为“我的爱人”：自然主义人机对话中个人称呼语分析
+EN: When ChatGPT Calls You "My Love": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations
+
+💡 研究分析真实世界中用户与ChatGPT的对话，考察AI使用“亲爱的”等个人称呼语的情况。发现当用户表达脆弱时，AI使用称呼语的几率翻倍，且AI常主动发起使用。称呼语的出现与AI回复的文化本地化标记强相关，但现有拟人化评测基准AnthroBench未能有效捕捉这一关系构建信号。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Gauri Nayak, Vrishab Anurag Venkataraghavan, Kiran Mitra, Kiran Garimella, Aditya Vashistha
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.31799v1</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟人化</category><category>情感连接</category><category>关系形成</category><category>文化/性别</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>社交机器人与孤独感：一项元分析</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49363</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49363</guid>
+      <description>📝 社交机器人与孤独感：一项元分析
+EN: Social Robots and Loneliness: A Meta-Analysis
+
+💡 社交机器人能否缓解孤独感？本研究通过系统综述与元分析（53项研究）发现：在对照实验中，与社交机器人互动者的孤独感低于对照组，但效应量差异大且证据确定性低；在持续互动中，孤独感随时间推移而下降；孤独感越强的人，对机器人的参与度越高，但并未因此赋予机器人更多心智。孤独感既是人机交互的结果，也塑造了人们与机器人互动的方式。研究提出关系-解释假说，认为只有当人们将互动视为其社交世界的一部分时，机器人才能通过关系路径缓解孤独。
+
+📚 arXiv:cs.RO · 2026 · 引用 0
+👤 Guy Laban, Dean Ariel
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.31372v1</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>孤独感</category><category>社交机器人</category><category>社会支持</category><category>人际关系</category><category>社交机器人</category><category>人机交互</category>
+    </item>    <item>
+      <title>信任与委托之间：老年人在日常决策支持中使用对话式生成式AI时的验证放松</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49309</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49309</guid>
+      <description>📝 信任与委托之间：老年人在日常决策支持中使用对话式生成式AI时的验证放松
+EN: Between Trust and Delegation: Verification Relaxation in Older Adults’ Everyday Decision Support with Conversational Generative AI
+
+💡 研究探讨老年人在日常决策支持中使用对话式生成式AI时，如何在信任与委托之间权衡，并可能放松对AI建议的验证。标题暗示研究关注老年人这一特定群体，以及他们与AI互动中的信任动态和验证行为。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Yang Huang, Ying Yuan, Chengdong Zheng, Junping Xu
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>社会支持</category><category>老年人/无障碍</category><category>人机信任</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
       <title>设计数字新闻代理：三国实验探究受众对新闻中AI对话者的偏好</title>
       <link>https://sr-ai-papers.vercel.app/papers/49282</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49282</guid>
@@ -442,66 +508,6 @@ EN: Explaining Pedestrian Coexistence Intention Toward Public Mobile Robots Thro
 AI 分: 4.0 / 领域分: 3.0</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>社会互动</category><category>信任</category><category>人机交互(HCI)</category><category>伦理</category><category>社交机器人</category><category>可解释 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>员工如何评价与参与 AI 代理：基于社会交换视角的人机协作研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48640</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48640</guid>
-      <description>📝 员工如何评价与参与 AI 代理：基于社会交换视角的人机协作研究
-EN: How Employees Appraise and Engage with AI Agents: A Social Exchange Perspective on Human–AI Collaboration
-
-💡 从社会交换理论视角，探究员工如何评价并参与和AI智能体的协作。研究关注人类与AI代理之间的互动关系、资源交换过程，以及影响员工参与度的社会心理因素。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Kolja de Cuveland, Minsoo Shin
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>社会交换</category><category>工作场所互动</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机协作</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>AI 中的言说之“我”：自我框架如何塑造人机交互中的双向共情</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48639</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48639</guid>
-      <description>📝 AI 中的言说之“我”：自我框架如何塑造人机交互中的双向共情
-EN: The Speaking “I” in AI: How Self-Framing Shapes Bidirectional Empathy in Human–AI Interaction
-
-💡 考察AI的自我指称框架（如使用“我”）如何影响人机互动中的双向共情。研究AI的自我呈现方式对人类共情反应及感知AI共情能力的作用，探讨语言框架塑造情感连接的心理机制。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Nuo Cheng, Ruifeng Yu
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>共情</category><category>拟人化</category><category>情感连接</category><category>自我表露</category><category>对话式 AI</category><category>聊天机器人</category><category>GenAI</category><category>LLM</category>
-    </item>    <item>
-      <title>使用情境塑造对 AI 对话代理的情感表露：自我呈现警觉性的作用</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48636</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48636</guid>
-      <description>📝 使用情境塑造对 AI 对话代理的情感表露：自我呈现警觉性的作用
-EN: Context of Use Shapes Emotional Disclosure to AI Conversational Agents: The Role of Self-Presentational Vigilance
-
-💡 研究探讨用户在不同使用情境下向AI对话代理进行情感表露的差异，核心关注自我呈现警觉性如何调节这种表露行为。方法可能涉及实验或调查，测量不同情境（如公开/私人）下的表露程度与自我呈现警觉水平。核心发现是使用情境通过影响用户的自我呈现警觉性，从而塑造了其对AI的情感表露模式。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Rui Bai, Ke Zhang, Peiyan An, Jing Huang, Fang You
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>自我表露</category><category>社会临场</category><category>聊天机器人</category><category>计算机中介传播</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>寻找团队成员间的“共同线索”：设想支持技术工作中团队认知的 AI 角色</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48599</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48599</guid>
-      <description>📝 寻找团队成员间的“共同线索”：设想支持技术工作中团队认知的 AI 角色
-EN: Finding “the Common Thread” Between Teammates: Envisioning AI Roles to Support Team Cognition in Technical Work
-
-💡 研究探索在技术工作中，AI队友如何支持团队认知。通过对30名工程与技术领域从业者的半结构化访谈，识别出参与者设想的六种AI队友角色：信息翻译者、知识合成者、团队监控者、洞察整合者、过程分析者和组织战略家。这些角色表明，AI可以弥合专业领域间的沟通鸿沟，综合情境化信息，支持对团队活动的感知，并预见协调需求。研究发现将AI能力组织为持续的团队成员职责，可能重塑人-AI团队中团队认知的形成与维持方式。
-
-📚 TOCHI · 2026 · 引用 0
-👤 Caitlin Lancaster, Rhea Basappa, Christopher Flathmann, Nathan J. McNeese, Melissa McLain
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>团队认知</category><category>社会互动</category><category>人机交互(HCI)</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
