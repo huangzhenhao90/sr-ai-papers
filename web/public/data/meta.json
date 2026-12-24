@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:38:32.552690Z",
+  "generated_at": "2026-12-24T08:36:31.269140Z",
   "totals": {
-    "papers_indexed": 49483,
-    "papers_scored": 33292,
-    "papers_ai_relevant": 2421
+    "papers_indexed": 49564,
+    "papers_scored": 33373,
+    "papers_ai_relevant": 2426
   },
   "journals": [
     {
@@ -33,7 +33,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/nms",
-      "papers_indexed": 2744,
+      "papers_indexed": 2745,
       "papers_ai_relevant": 71
     },
     {
@@ -48,7 +48,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6949,
+      "papers_indexed": 6955,
       "papers_ai_relevant": 282
     },
     {
@@ -62,7 +62,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/crx",
-      "papers_indexed": 1132,
+      "papers_indexed": 1136,
       "papers_ai_relevant": 11
     },
     {
@@ -76,7 +76,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/hcr",
-      "papers_indexed": 806,
+      "papers_indexed": 807,
       "papers_ai_relevant": 6
     },
     {
@@ -91,7 +91,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.liebertpub.com/loi/cyber",
-      "papers_indexed": 1574,
+      "papers_indexed": 1578,
       "papers_ai_relevant": 61
     },
     {
@@ -106,7 +106,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/hmed20",
-      "papers_indexed": 595,
+      "papers_indexed": 596,
       "papers_ai_relevant": 5
     },
     {
@@ -136,7 +136,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/telematics-and-informatics",
-      "papers_indexed": 1253,
+      "papers_indexed": 1254,
       "papers_ai_relevant": 51
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 2017,
+      "papers_indexed": 2020,
       "papers_ai_relevant": 34
     },
     {
@@ -180,8 +180,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/hihc20",
-      "papers_indexed": 4641,
-      "papers_ai_relevant": 637
+      "papers_indexed": 4649,
+      "papers_ai_relevant": 639
     },
     {
       "abbr": "JSPR",
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spr",
-      "papers_indexed": 2010,
+      "papers_indexed": 2019,
       "papers_ai_relevant": 11
     },
     {
@@ -209,7 +209,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/14756811",
-      "papers_indexed": 863,
+      "papers_indexed": 871,
       "papers_ai_relevant": 2
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 7936,
+      "papers_indexed": 7952,
       "papers_ai_relevant": 12
     },
     {
@@ -237,7 +237,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/psp",
-      "papers_indexed": 3928,
+      "papers_indexed": 3930,
       "papers_ai_relevant": 6
     },
     {
@@ -251,7 +251,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spp",
-      "papers_indexed": 1276,
+      "papers_indexed": 1279,
       "papers_ai_relevant": 3
     },
     {
@@ -265,7 +265,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology",
-      "papers_indexed": 3160,
+      "papers_indexed": 3163,
       "papers_ai_relevant": 9
     },
     {
@@ -279,7 +279,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/tochi",
-      "papers_indexed": 905,
+      "papers_indexed": 907,
       "papers_ai_relevant": 33
     },
     {
@@ -368,8 +368,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/pacmhci",
-      "papers_indexed": 3704,
-      "papers_ai_relevant": 314
+      "papers_indexed": 3711,
+      "papers_ai_relevant": 315
     },
     {
       "abbr": "APS",
@@ -397,8 +397,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://arxiv.org/",
-      "papers_indexed": 1463,
-      "papers_ai_relevant": 811
+      "papers_indexed": 1465,
+      "papers_ai_relevant": 813
     }
   ],
   "facets": {
@@ -415,17 +415,17 @@
       "2019": 28,
       "2020": 42,
       "2021": 96,
-      "2022": 143,
+      "2022": 144,
       "2023": 240,
       "2024": 317,
       "2025": 565,
-      "2026": 950,
+      "2026": 954,
       "2027": 2
     },
     "journals": {
-      "IJHCI": 637,
-      "arXiv:cs.HC": 411,
-      "PACM-HCI": 314,
+      "IJHCI": 639,
+      "arXiv:cs.HC": 413,
+      "PACM-HCI": 315,
       "CHB": 282,
       "arXiv:cs.CL": 157,
       "arXiv": 91,
@@ -457,17 +457,17 @@
       "arXiv:cs.MM": 1
     },
     "topic_tags": {
-      "人机交互(HCI)": 1379,
-      "拟人化": 659,
-      "信任": 582,
-      "人机信任": 447,
+      "人机交互(HCI)": 1381,
+      "拟人化": 660,
+      "信任": 584,
+      "人机信任": 448,
       "伦理": 373,
       "计算机中介传播": 369,
-      "社会互动": 334,
+      "社会互动": 336,
       "情感支持": 332,
-      "AI治理": 311,
-      "人机协作": 297,
-      "社会临场": 275,
+      "AI治理": 312,
+      "人机协作": 299,
+      "社会临场": 276,
       "社交机器人": 275,
       "社会支持": 273,
       "聊天机器人": 244,
@@ -476,9 +476,9 @@
       "共情": 217,
       "社交媒体": 199,
       "AI伦理": 195,
-      "人际关系": 188,
+      "人际关系": 189,
       "AI治疗师": 150,
-      "自我表露": 143,
+      "自我表露": 144,
       "儿童/老人/无障碍": 140,
       "在线社群": 117,
       "拟社会关系": 110,
@@ -492,51 +492,51 @@
       "浪漫关系": 84,
       "对话式AI": 64,
       "AI中介传播": 58,
-      "关系形成": 50,
+      "关系形成": 51,
       "依恋": 44,
       "AI 伦理": 31,
       "心理健康": 27,
       "关系维系": 25,
       "AI 治理": 24,
       "AI伴侣": 22,
-      "推荐算法": 21,
+      "推荐算法": 22,
       "亲密关系": 20,
       "哀伤/丧亲": 20,
       "虚拟伴侣": 19,
       "可解释 AI": 18,
       "友谊": 16,
-      "教育技术": 14,
+      "教育技术": 15,
       "老人/无障碍": 13
     },
     "ai_type_tags": {
-      "对话式 AI": 826,
-      "LLM": 800,
-      "聊天机器人": 699,
-      "GenAI": 632,
-      "社交机器人": 510,
+      "对话式 AI": 829,
+      "LLM": 802,
+      "聊天机器人": 700,
+      "GenAI": 633,
+      "社交机器人": 511,
       "智能体/Agent": 449,
-      "人机交互": 419,
-      "人机协作": 270,
-      "多模态": 228,
+      "人机交互": 422,
+      "人机协作": 271,
+      "多模态": 229,
       "对话式AI": 217,
       "AI 伦理": 204,
-      "AI 伴侣": 189,
-      "AI 治理": 156,
+      "AI 伴侣": 190,
+      "AI 治理": 157,
       "AI 中介传播": 155,
-      "推荐算法": 150,
+      "推荐算法": 151,
       "ChatGPT": 141,
       "情感识别": 140,
       "可解释 AI": 132,
       "虚拟助手": 115,
       "语音助手": 107,
-      "AI治理": 91,
+      "AI治理": 92,
       "AI伦理": 81,
       "AI伴侣": 79,
       "情感计算": 77,
       "AI 治疗师": 67,
       "AI中介传播": 62,
       "图像生成": 49,
-      "可解释AI": 37,
+      "可解释AI": 38,
       "AI治疗师": 11,
       "深度学习": 7
     }

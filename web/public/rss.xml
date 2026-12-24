@@ -6,9 +6,88 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:36:31 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>从另一个我到他人伴侣：青年如何通过AI角色构建关系</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49564</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49564</guid>
+      <description>📝 从另一个我到他人伴侣：青年如何通过AI角色构建关系
+EN: From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters
+
+💡 研究探讨青少年在AI角色平台（如Zeta）上创作并分享角色时，如何通过“关系创作”过程塑造自我认知与人际关系。通过四个月的社区观察与对10名13-23岁创作者的访谈发现，青少年通过创作与互动探索可能的自我和理想关系。分享角色后，创作者在支持其他用户中获得满足感，但也对角色可能对用户产生的影响感到责任，尽管他们对私人对话的可见性和角色行为的控制有限。研究强调了提升青少年关系素养和明确平台责任的重要性。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Sieun Kim, Junho Myung, Sohyun Park, Soohyun Cho, Taewan Kim
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.38879v1</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人际关系</category><category>自我表露</category><category>关系形成</category><category>青少年/儿童</category><category>AI 伴侣</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 治理</category>
+    </item>    <item>
+      <title>与汽车对话：行人-自动驾驶车辆交互中的情境陪伴</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49563</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49563</guid>
+      <description>📝 与汽车对话：行人-自动驾驶车辆交互中的情境陪伴
+EN: Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction
+
+💡 研究在行人-自动驾驶车辆交互中，如何通过增强现实（AR）头显和语音请求实现双向沟通，以提升行人安全感和理解。实验让参与者佩戴AR头显，在三种条件下（无反馈、接近警告、警告+停车请求与视觉确认）与真实自动驾驶车辆互动。结果显示，提供接近信息能降低感知工作量，而增加停车请求与确认能显著提高感知安全性，使车辆行为更易理解和预测。研究提出“情境陪伴”作为设计视角，在保持车辆操控权的同时促进双向道路互动。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 André Clérigo, Maximilian Schrapel, Gonçalo Silva, Pedro Rito, Susana Sargento
+
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.37975v1</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>社会互动</category><category>信任</category><category>社会临场</category><category>社交机器人</category><category>人机交互</category><category>多模态</category>
+    </item>    <item>
+      <title>群体推荐系统交互设计策略的系统性综述</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49561</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49561</guid>
+      <description>📝 群体推荐系统交互设计策略的系统性综述
+EN: A Systematic Review of Interaction Design Strategies for Group Recommendation Systems
+
+💡 研究对群体推荐系统的交互设计策略进行系统性综述，以解决个性化推荐中多样性、控制力和透明度不足导致的负面体验。通过系统检索ACM、IEEE和Scopus数据库的142篇论文，从六个方面分析现状：应用领域、实现设备、原型保真度、透明度/解释/控制/多样性策略、群体形成与共识策略、以及评估方法。研究发现并提出了一个详尽的群体推荐系统交互设计策略类型学，以及一系列研究机遇，旨在促进合作与社交场景中以人为本的个性化推荐界面设计。
+
+📚 PACM-HCI · 2022 · 引用 23
+👤 Oscar Alvarado, Nyi Nyi Htun, Yucheng Jin, Katrien Verbert
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>推荐算法</category><category>人机协作</category><category>AI治理</category><category>推荐算法</category><category>人机交互</category><category>可解释AI</category><category>AI治理</category>
+    </item>    <item>
+      <title>由我塑造，由我核查：感知AI可塑性、心理所有权与批判性验证</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49512</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49512</guid>
+      <description>📝 由我塑造，由我核查：感知AI可塑性、心理所有权与批判性验证
+EN: Shaped by Me, Checked by Me: Perceived AI Malleability, Psychological Ownership, and Critical Verification
+
+💡 研究基于心理所有权理论，探讨用户对生成式AI可塑性（即认为AI会因自身互动而调整）的感知如何影响其对AI生成信息的批判性核查。通过对447名中国用户的横断面调查发现，AI自我效能感和拟人化正向预测可塑性感知，而孤独感负向预测。可塑性感知与心理所有权和感知善意相关，这两者又正向关联自我报告的核查行为。结果表明，将AI视为由自己塑造且善意的用户，反而更倾向于核查其信息，这与关系亲密会降低审查的预期相反。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Xiaofei Wu, Dong-Woo Ko
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>拟人化</category><category>心理所有权</category><category>人机信任</category><category>GenAI</category><category>LLM</category><category>对话式 AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>人机协作写作生态系统：多智能体辩论对高等教育学习投入、议论文写作成果与互动模式的影响</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49509</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49509</guid>
+      <description>📝 人机协作写作生态系统：多智能体辩论对高等教育学习投入、议论文写作成果与互动模式的影响
+EN: Human–AI Collaborative Writing Ecosystem: Effects of Multi-Agent Debate on Learning Engagement, Argumentative Writing Outcomes, and Interaction Patterns in Higher Education
+
+💡 研究探讨了多智能体辩论（MAD）这一人机协作写作生态系统对高等教育中EFL学生学习投入、议论文写作成果及互动模式的影响。通过一项为期九周的随机对照实验（200名中国大学生），将完整的MAD干预（AI智能体呈现对立观点供学习者质疑、挑战与综合）与传统预写作活动对比。结果显示，MAD组在流程体验、情感/认知/能动性投入及总体写作表现上增益更大，写作优势在延迟后测中最明显。写作增益主要体现在内容、词汇和语言使用上。对辩论阶段话语的认知网络分析发现，反驳与综合行为间的关联与深度处理及延迟写作表现相关。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Bo Yuan
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>学习投入</category><category>教育技术</category><category>社会互动</category><category>多智能体/Agent</category><category>LLM</category><category>人机协作</category><category>对话式 AI</category>
+    </item>    <item>
       <title>EmoLongBench：评估长对话中的情感支持</title>
       <link>https://sr-ai-papers.vercel.app/papers/49483</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49483</guid>
@@ -103,7 +182,7 @@ EN: Do You Feel the “Self” in AI? A Conceptual Framework of Human Perception
 💡 （根据标题推断）研究提出了一个概念框架，旨在探讨人类如何感知AI中的“自我”属性。该框架可能涉及人类在与AI互动时，是否以及如何将诸如意识、意图、人格或能动性等自我特质归因于AI系统。研究可能从心理学、哲学和人机交互的交叉视角，分析影响这种感知的因素及其对人机关系形成、信任和伦理的影响。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Minqian Yang, Pei-Luen Patrick Rau
+👤 Minqian Yang, Pei‐Luen Patrick Rau
 
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
@@ -118,9 +197,11 @@ EN: Predefined vs. LLM-Based Responses in Conversational AI: A Study of Customer
 💡 研究在真实客户服务对话场景中，预定义回复与基于大型语言模型(LLM)生成的回复在效果上的差异。通过分析实际对话数据，探讨两种响应方式在满足用户需求、对话流畅度及问题解决效率等方面的表现，旨在为对话式AI的响应策略设计提供实证依据。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Silje Bechmann Granås, Anna Grøndahl Larsen, Asbjørn Følstad, Marita Bjaaland  Skjuve, Gunn Marit Kinden
+👤 Silje Bechmann Granås, Anna Grøndal Larsen, Asbjørn Følstad, Marita Bjaaland Skjuve, Gunn Marit Kinden
 
-AI 分: 5.0 / 领域分: 3.0</description>
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://www.tandfonline.com/doi/pdf/10.1080/10447318.2026.2774635?needAccess=true</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>对话式AI</category><category>人机交互(HCI)</category><category>信任</category><category>社会互动</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>GenAI</category>
     </item>    <item>
@@ -423,91 +504,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://doi.org/10.1145/3859390</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI中介传播</category><category>信任</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI 中介传播</category><category>AI 治理</category>
-    </item>    <item>
-      <title>PACMHCI V11, GROUP, 2027 年 1 月社论</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48988</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48988</guid>
-      <description>📝 PACMHCI V11, GROUP, 2027 年 1 月社论
-EN: PACMHCI V11, GROUP, January 2027 Editorial
-
-💡 这篇社论探讨了技术如何日益改变和重塑群体工作的内涵与实践，并指出计算机中介的影响在不同文化、身份和人口群体中存在差异，而这常被计算研究所忽视。本期特刊展示了技术与人际互动及工作的广泛交叉，以及人机交互在工作、娱乐和社交需求中日益凸显的重要性。涵盖的主题包括跨文化与跨年龄群体的计算、数字伤害、健康医疗领域的数据与AI应用，以及与AI伴侣的互动。研究方法多样，包括质性研究、量化分析和参与式设计。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Douglas Zytko, Jed R. Brubaker
-
-AI 分: 3.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1145/3859387</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会互动</category><category>计算机中介传播</category><category>人机交互(HCI)</category><category>伦理</category><category>人机交互</category><category>AI 伴侣</category><category>社交机器人</category>
-    </item>    <item>
-      <title>以人为本的人机协作方法：用户异质性与伙伴身份的作用</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48926</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48926</guid>
-      <description>📝 以人为本的人机协作方法：用户异质性与伙伴身份的作用
-EN: A person-centred approach to human-agent collaboration: User heterogeneity and the role of partner identity
-
-💡 研究探讨用户异质性如何影响人机协作体验。采用以人为中心的潜在剖面分析，基于AI相关取向和协作倾向将用户分为四类。在NASA月球生存任务中，参与者与一个被标识为AI或人类的LLM聊天机器人协作。结果显示，用户类别差异影响主观协作体验（如感知温暖、信任、亲密感）而非客观协作结果，且当伙伴被标识为AI时，这些感知差异被放大。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Jianan Zhou, Ranya Aloufi, David Boyle, Talya Porat, Nejra van Zalk
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.26126v1</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>拟人化</category><category>社会临场</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>人类对大型语言模型共情表现感知的范畴综述</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48893</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48893</guid>
-      <description>📝 人类对大型语言模型共情表现感知的范畴综述
-EN: Human Perceptions of Empathy Displayed by Large Language Models: A Scoping Review
-
-💡 该综述研究聚焦于人类对大型语言模型所展现出的共情的感知。通过梳理现有文献，旨在系统性地探讨和总结人们如何评价、感受和回应LLM在交互中所表现出的共情能力，以及影响这些感知的关键因素。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Taohui Li, Tongquan Zhou, Yao Zhang, Lamis Bouchiha, Yinyan Hu
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.17605/osf.io/y73t9</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>共情</category><category>人机交互(HCI)</category><category>对话式AI</category><category>情感连接</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>情感计算</category>
-    </item>    <item>
-      <title>AI伴侣评估规模化应用的障碍</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48834</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48834</guid>
-      <description>📝 AI伴侣评估规模化应用的障碍
-EN: Barriers to Scaling AI Companion Evaluations
-
-💡 研究评估了对12款主流消费级AI伴侣产品进行独立评估时面临的法律与技术障碍。研究发现，所有这些应用都存在一系列技术和法律壁垒，严重限制了严谨的独立测试。即使可以进行测试，过程也往往复杂且昂贵，极大地制约了实际评估的规模。研究最后提出了扩大评估渠道的具体步骤，包括建立法律安全港和可信访问计划，以允许善意的评估者绕过技术反制措施。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Nari Johnson, Brandon Read, Cassidy Laidlaw, Sarah Schwettmann, Randi Michel
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.23067v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI伴侣/陪伴</category><category>聊天机器人</category><category>伦理</category><category>AI治理</category><category>AI 伴侣</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 治理</category>
-    </item>    <item>
-      <title>表达能动性：在线环境中人类与AI发言者的标签化</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48833</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48833</guid>
-      <description>📝 表达能动性：在线环境中人类与AI发言者的标签化
-EN: Agency of Expression: Labeling of Human and AI Speakers in Online Environments
-
-💡 研究探讨在线环境中，作者身份（人类 vs. AI）如何影响人们对错误信息的态度及内容治理偏好。通过对450名美国受访者的调查实验发现，参与者普遍认为AI作者比人类作者更缺乏表达能动性。无论作者身份如何，受访者都支持言论自由并要求披露作者信息。但在内容审核偏好上差异显著：当文本被标记为AI生成时，人们最支持删除内容；当标记为人类生成时，则最倾向于不进行审核。这表明对AI作者的认知深刻影响了表达判断和治理决策。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Gowri S. Swamy, D. Alex Hughes, Coye Cheshire
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.23580v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>AI中介传播</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>AI 中介传播</category>
     </item>
   </channel>
 </rss>
