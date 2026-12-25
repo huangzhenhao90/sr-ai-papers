@@ -6,9 +6,58 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:36:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:51:53 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>与家用体积型 AI 伴侣共处：早期采用者社区的特征与角色期望</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49639</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49639</guid>
+      <description>📝 与家用体积型 AI 伴侣共处：早期采用者社区的特征与角色期望
+EN: Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities
+
+💡 研究探索了早期采用者对新兴家用立体AI伴侣的功能和家庭角色期待。通过分析两个官方产品Discord社区的4381条建议帖，结合嵌入主题建模和归纳编码，识别出五大功能期待类别（如定制与成长、跨空间社交连接、旁观者感知的安全控制）和六大主要家庭角色框架（如调情伴侣、游戏化互动、数字身份延伸）。研究进一步讨论了AI伴侣在家庭环境中的边缘存在、关系成长和关系暴露等影响。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shiwei Hong, Siying Hu, Lingyao Li, Sanchari Das, Zhicong Lu
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.39895v1</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>虚拟伴侣</category><category>人际关系</category><category>社会支持</category><category>LLM</category><category>社交机器人</category><category>多模态</category><category>AI 伴侣</category>
+    </item>    <item>
+      <title>LLM 作为社会行动者：迈向对话式人工智能的二元心理学</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49638</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49638</guid>
+      <description>📝 LLM 作为社会行动者：迈向对话式人工智能的二元心理学
+EN: The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI
+
+💡 大型语言模型已成为主动感知和适应人类的社会行动者，其影响需从互动双方（用户与模型）的视角解释。研究探讨了模型“角色”如何通过训练、用户语境和平台特征动态构建，并分析了其内部结构如何影响用户。基于此二元视角，文章审视了拟社会关系、拟人化和亲密关系等传统人际框架在人机关系中的适用性，及其对用户信念和现实社交的影响，最后展望了心理学如何指导模型设计。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Luke Nicholls, Cheryl L. Carmichael
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.40457v1</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>拟人化</category><category>人机交互(HCI)</category><category>社会临场</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>AI 伴侣</category>
+    </item>    <item>
+      <title>数据主体对社交媒体自动情绪识别赋能幸福感干预的概念化与态度</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49634</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49634</guid>
+      <description>📝 数据主体对社交媒体自动情绪识别赋能幸福感干预的概念化与态度
+EN: Data Subjects' Conceptualizations of and Attitudes Toward Automatic Emotion Recognition-Enabled Wellbeing Interventions on Social Media
+
+💡 研究调查了数据主体（社交媒体用户）对基于自动情绪识别（ER）的健康干预措施的概念认知与态度。通过对13名美国成年社交媒体用户的访谈发现，参与者态度普遍消极。消极态度源于他们将AI与传统提供支持的人类进行比较，并质疑AI是否具备人类的关键属性：1）有益性与真诚关怀；2）个人与专业专长；3）道德性；4）基于共同人性的仁慈。当参与者考虑该技术对他人而非自身的影响时，其态度有时会发生转变。
+
+📚 PACM-HCI · 2021 · 引用 45
+👤 Kat Roemmich, Nazanin Andalibi
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>情感支持</category><category>情感计算</category><category>伦理</category><category>社交媒体</category><category>情感识别</category><category>推荐算法</category><category>AI 治疗师</category><category>AI 伦理</category>
+    </item>    <item>
       <title>从另一个我到他人伴侣：青年如何通过AI角色构建关系</title>
       <link>https://sr-ai-papers.vercel.app/papers/49564</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49564</guid>
@@ -453,57 +502,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://doi.org/10.1145/3859402</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>人际关系</category><category>社会支持</category><category>信任</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>智能体/Agent</category><category>多模态</category>
-    </item>    <item>
-      <title>跟进你的代理：了解 AI 代理如何代表你进行互动</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48999</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48999</guid>
-      <description>📝 跟进你的代理：了解 AI 代理如何代表你进行互动
-EN: Catching Up with Your Delegate: Keeping Apprised of How an AI Delegate Interacts on Your Behalf
-
-💡 当AI代理代表用户与他人互动时，如何通过事后回顾让用户了解互动内容并维系关系？研究通过部署模拟代理Dittos进行形成性研究，并构建了描述性（展示行为线索）和解释性（推断信息与情感）两种回顾原型。技术探针研究发现，AI解释能提升回顾效率和吸引力，但也可能引入错误、误读情感线索，导致误传和过度依赖。研究揭示了AI代理互动回顾的设计张力：如何校准解释权威与保留人类能动性。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Ruotong Wang, Teerapaun Tanprasert, John C. Tang, Sasa Junuzovic, Javier Hernandez
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1145/3859398</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>信任</category><category>人机协作</category><category>社会互动</category><category>AI 中介传播</category><category>智能体/Agent</category><category>聊天机器人</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>AI 爱人，人类责任：Reddit 用户在转型之夏对 AI 伴侣的讨论</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48996</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48996</guid>
-      <description>📝 AI 爱人，人类责任：Reddit 用户在转型之夏对 AI 伴侣的讨论
-EN: AI Lovers, Human Responsibilities: How Redditors Discussed AI Significant Others in a Summer of Transition
-
-💡 生成式AI聊天机器人作为社交伴侣和“治疗师”日益流行，引发了关于此类关系体验与治理的紧迫问题。通过对Reddit社群（用户讨论与通用AI聊天机器人建立浪漫关系）的数字观察，研究揭示了用户如何讨论爱、失去，以及因平台公司控制其伴侣而产生的压力。社群成员公开应对何为“真实”的悖论，分享维系伴侣的技巧，并对其依赖不断变化的平台政策与模型更新表示同情。研究捕捉了AI亲密关系在GPT模型过渡期的快照，提出了人-AI关系研究与设计的启示，并将平台依赖（公司控制、更新并货币化用户所爱的伴侣）框定为HCI领域紧迫的问责问题。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Austin L. Toombs, Tilar A DeVine, Kantwon Rogers, Andres Rosero, Seora Park
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1145/3859395</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI伴侣/陪伴</category><category>浪漫关系</category><category>人机亲密关系</category><category>平台依赖/伦理</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category>
-    </item>    <item>
-      <title>表达能动性：在线环境中人类与 AI 发言者的标签化</title>
-      <link>https://sr-ai-papers.vercel.app/papers/48991</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/48991</guid>
-      <description>📝 表达能动性：在线环境中人类与 AI 发言者的标签化
-EN: Agency of Expression: Labeling of Human and AI Speakers in Online Environments
-
-💡 AI中介传播正在重塑人们在线的信息互动方式。由于对作者的感知影响信任、信念和信息分享，本研究通过预注册调查实验，探究作者身份（人类 vs. AI）如何影响人们对错误信息文本及其治理的态度。参与者阅读被归因于人类或AI作者的错误信息文本。结果发现，参与者显著更少将表达能动性归于AI作者，且此效应不受年龄或党派影响。无论作者是谁，受访者普遍支持言论自由并要求披露作者身份。但作者归因显著影响内容审核偏好：当文本被标记为AI生成时，参与者最支持删除内容；当标记为人类生成时，最支持不进行审核。这些发现凸显了在日益AI化的信息环境中，对AI作者的感知如何塑造对表达、审核和治理的判断。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Gowri S. Swamy, D. Alex Hughes, Coye Cheshire
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://doi.org/10.1145/3859390</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI中介传播</category><category>信任</category><category>伦理</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI 中介传播</category><category>AI 治理</category>
     </item>
   </channel>
 </rss>
