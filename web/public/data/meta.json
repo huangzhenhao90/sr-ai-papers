@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T08:51:53.376865Z",
+  "generated_at": "2026-12-26T08:27:15.774755Z",
   "totals": {
-    "papers_indexed": 49639,
-    "papers_scored": 33448,
-    "papers_ai_relevant": 2429
+    "papers_indexed": 49660,
+    "papers_scored": 33469,
+    "papers_ai_relevant": 2430
   },
   "journals": [
     {
@@ -18,7 +18,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcmc",
-      "papers_indexed": 799,
+      "papers_indexed": 800,
       "papers_ai_relevant": 25
     },
     {
@@ -33,7 +33,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/nms",
-      "papers_indexed": 2747,
+      "papers_indexed": 2749,
       "papers_ai_relevant": 71
     },
     {
@@ -48,7 +48,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6974,
+      "papers_indexed": 6975,
       "papers_ai_relevant": 282
     },
     {
@@ -62,7 +62,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/crx",
-      "papers_indexed": 1138,
+      "papers_indexed": 1139,
       "papers_ai_relevant": 11
     },
     {
@@ -91,8 +91,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.liebertpub.com/loi/cyber",
-      "papers_indexed": 1583,
-      "papers_ai_relevant": 61
+      "papers_indexed": 1586,
+      "papers_ai_relevant": 62
     },
     {
       "abbr": "MediaPsych",
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 2022,
+      "papers_indexed": 2024,
       "papers_ai_relevant": 34
     },
     {
@@ -180,7 +180,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/hihc20",
-      "papers_indexed": 4652,
+      "papers_indexed": 4654,
       "papers_ai_relevant": 639
     },
     {
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spr",
-      "papers_indexed": 2024,
+      "papers_indexed": 2026,
       "papers_ai_relevant": 11
     },
     {
@@ -209,7 +209,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/14756811",
-      "papers_indexed": 879,
+      "papers_indexed": 881,
       "papers_ai_relevant": 2
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 7958,
+      "papers_indexed": 7961,
       "papers_ai_relevant": 12
     },
     {
@@ -237,7 +237,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/psp",
-      "papers_indexed": 3932,
+      "papers_indexed": 3933,
       "papers_ai_relevant": 6
     },
     {
@@ -265,7 +265,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology",
-      "papers_indexed": 3165,
+      "papers_indexed": 3166,
       "papers_ai_relevant": 9
     },
     {
@@ -419,7 +419,7 @@
       "2023": 240,
       "2024": 317,
       "2025": 565,
-      "2026": 956,
+      "2026": 957,
       "2027": 2
     },
     "journals": {
@@ -430,7 +430,7 @@
       "arXiv:cs.CL": 157,
       "arXiv": 91,
       "NMS": 71,
-      "CBSN": 61,
+      "CBSN": 62,
       "arXiv:cs.RO": 55,
       "TI": 51,
       "arXiv:cs.AI": 43,
@@ -458,8 +458,8 @@
     },
     "topic_tags": {
       "人机交互(HCI)": 1382,
-      "拟人化": 661,
-      "信任": 584,
+      "拟人化": 662,
+      "信任": 585,
       "人机信任": 448,
       "伦理": 374,
       "计算机中介传播": 369,
@@ -512,7 +512,7 @@
       "对话式 AI": 830,
       "LLM": 804,
       "聊天机器人": 701,
-      "GenAI": 633,
+      "GenAI": 634,
       "社交机器人": 512,
       "智能体/Agent": 449,
       "人机交互": 422,
@@ -535,7 +535,7 @@
       "情感计算": 77,
       "AI 治疗师": 68,
       "AI中介传播": 62,
-      "图像生成": 49,
+      "图像生成": 50,
       "可解释AI": 38,
       "AI治疗师": 11,
       "深度学习": 7

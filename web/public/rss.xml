@@ -6,9 +6,24 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:51:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:27:15 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>健康传播中的Deepfake定制：视觉自我呈现、叙事视角与AI素养</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49647</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49647</guid>
+      <description>📝 健康传播中的Deepfake定制：视觉自我呈现、叙事视角与AI素养
+EN: Deepfake Tailoring in Health Communication: Visual Self-Representation, Narrative Perspective, and AI Literacy
+
+💡 研究探讨在健康传播中使用Deepfake技术进行信息定制时，视觉自我呈现（自我vs.他人）与叙事视角（第一人称vs.第三人称）如何影响感知信息有效性，以及受众的AI素养如何调节这些影响。实验发现，自我呈现和第一人称叙事均能提升感知有效性，但其组合效应因AI素养而异：低AI素养者在自我呈现条件下对第一人称叙事更敏感，而高AI素养者则不受叙事视角影响。这表明AI素养调节了人们对视听定制线索的反应。
+
+📚 CBSN · 2026 · 引用 0
+👤 Jiyoung Lee, Christopher M. Dobmeier, Minji Heo, Simon Sungil Woo
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>健康传播</category><category>拟人化</category><category>信任</category><category>AI素养</category><category>GenAI</category><category>Deepfake</category><category>图像生成</category>
+    </item>    <item>
       <title>与家用体积型 AI 伴侣共处：早期采用者社区的特征与角色期望</title>
       <link>https://sr-ai-papers.vercel.app/papers/49639</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49639</guid>
@@ -485,23 +500,6 @@ AI 分: 4.0 / 领域分: 4.0
 📄 PDF: https://doi.org/10.1145/3859418</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>社交机器人</category><category>伦理</category><category>社会互动</category><category>人机交互(HCI)</category><category>多模态</category><category>情感识别</category><category>社交机器人</category><category>AI 治理</category>
-    </item>    <item>
-      <title>工作中的模仿者：拟态智能体的指导与社会性支架作用</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49003</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49003</guid>
-      <description>📝 工作中的模仿者：拟态智能体的指导与社会性支架作用
-EN: Dittos at Work: Mentoring and Social Scaffolding with Mimetic Agents
-
-💡 研究探索在实习生导师制背景下，模拟导师声音、外貌、个性和知识的“Ditto”智能体如何影响真实社交关系。通过一项为期4周、涉及14名实习生和2名非主管导师的实地研究，发现实习生可无限制访问其导师的Ditto。结果表明，Ditto降低了发起对话和分享信息的门槛，为更多人与人之间的互动提供了基础，从而促进了熟悉感和舒适度。这类智能体能够为职场社交关系提供支持性框架，揭示了增强人类连接的新机会。
-
-📚 PACM-HCI · 2026 · 引用 0
-👤 Teerapaun Tanprasert, John C. Tang, Sasa Junuzovic, Edward B. Cutrell, Ruotong Wang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1145/3859402</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人际关系</category><category>社会支持</category><category>信任</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>智能体/Agent</category><category>多模态</category>
     </item>
   </channel>
 </rss>
