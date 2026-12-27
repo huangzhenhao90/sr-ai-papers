@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T08:27:15.774755Z",
+  "generated_at": "2026-12-27T08:30:54.193914Z",
   "totals": {
-    "papers_indexed": 49660,
-    "papers_scored": 33469,
+    "papers_indexed": 49698,
+    "papers_scored": 33507,
     "papers_ai_relevant": 2430
   },
   "journals": [
@@ -18,7 +18,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcmc",
-      "papers_indexed": 800,
+      "papers_indexed": 801,
       "papers_ai_relevant": 25
     },
     {
@@ -33,7 +33,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/nms",
-      "papers_indexed": 2749,
+      "papers_indexed": 2753,
       "papers_ai_relevant": 71
     },
     {
@@ -48,7 +48,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6975,
+      "papers_indexed": 6982,
       "papers_ai_relevant": 282
     },
     {
@@ -62,7 +62,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/crx",
-      "papers_indexed": 1139,
+      "papers_indexed": 1140,
       "papers_ai_relevant": 11
     },
     {
@@ -76,7 +76,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/hcr",
-      "papers_indexed": 808,
+      "papers_indexed": 811,
       "papers_ai_relevant": 6
     },
     {
@@ -91,7 +91,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.liebertpub.com/loi/cyber",
-      "papers_indexed": 1586,
+      "papers_indexed": 1587,
       "papers_ai_relevant": 62
     },
     {
@@ -106,7 +106,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/hmed20",
-      "papers_indexed": 596,
+      "papers_indexed": 597,
       "papers_ai_relevant": 5
     },
     {
@@ -136,7 +136,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/telematics-and-informatics",
-      "papers_indexed": 1257,
+      "papers_indexed": 1258,
       "papers_ai_relevant": 51
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 2024,
+      "papers_indexed": 2025,
       "papers_ai_relevant": 34
     },
     {
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spr",
-      "papers_indexed": 2026,
+      "papers_indexed": 2027,
       "papers_ai_relevant": 11
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 7961,
+      "papers_indexed": 7968,
       "papers_ai_relevant": 12
     },
     {
@@ -237,7 +237,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/psp",
-      "papers_indexed": 3933,
+      "papers_indexed": 3936,
       "papers_ai_relevant": 6
     },
     {
@@ -251,7 +251,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spp",
-      "papers_indexed": 1283,
+      "papers_indexed": 1284,
       "papers_ai_relevant": 3
     },
     {
@@ -265,7 +265,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology",
-      "papers_indexed": 3166,
+      "papers_indexed": 3171,
       "papers_ai_relevant": 9
     },
     {
@@ -368,7 +368,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/pacmhci",
-      "papers_indexed": 3717,
+      "papers_indexed": 3718,
       "papers_ai_relevant": 316
     },
     {

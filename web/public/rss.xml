@@ -6,7 +6,7 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:27:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:30:54 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
       <title>健康传播中的Deepfake定制：视觉自我呈现、叙事视角与AI素养</title>
