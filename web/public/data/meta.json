@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T08:30:54.193914Z",
+  "generated_at": "2026-12-28T09:37:32.793092Z",
   "totals": {
-    "papers_indexed": 49698,
-    "papers_scored": 33507,
+    "papers_indexed": 49713,
+    "papers_scored": 33522,
     "papers_ai_relevant": 2430
   },
   "journals": [
@@ -18,7 +18,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcmc",
-      "papers_indexed": 801,
+      "papers_indexed": 802,
       "papers_ai_relevant": 25
     },
     {
@@ -48,7 +48,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6982,
+      "papers_indexed": 6987,
       "papers_ai_relevant": 282
     },
     {
@@ -62,7 +62,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/crx",
-      "papers_indexed": 1140,
+      "papers_indexed": 1143,
       "papers_ai_relevant": 11
     },
     {
@@ -76,7 +76,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/hcr",
-      "papers_indexed": 811,
+      "papers_indexed": 812,
       "papers_ai_relevant": 6
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 2025,
+      "papers_indexed": 2026,
       "papers_ai_relevant": 34
     },
     {
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/spr",
-      "papers_indexed": 2027,
+      "papers_indexed": 2028,
       "papers_ai_relevant": 11
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 7968,
+      "papers_indexed": 7970,
       "papers_ai_relevant": 12
     },
     {
@@ -368,7 +368,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/pacmhci",
-      "papers_indexed": 3718,
+      "papers_indexed": 3719,
       "papers_ai_relevant": 316
     },
     {
