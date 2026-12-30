@@ -6,9 +6,73 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:23:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:12:27 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>从其自身批判中学习：多轮对话中的动态丰富反馈对齐</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49865</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49865</guid>
+      <description>📝 从其自身批判中学习：多轮对话中的动态丰富反馈对齐
+EN: Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog
+
+💡 研究探讨在模拟的多轮情感支持对话中，AI能否从其自身的文本批评中学习以实现动态对齐。通过使用基于人设的用户模拟器，比较了基于标量奖励的学习与基于失败路由的自我蒸馏方法在不同规模模型上的效果。核心发现是，批评反馈的益处取决于学习者的能力：它损害了8B模型的表现，但帮助了32B模型并加速了学习，表明仅靠更丰富的反馈不足以实现动态对齐。
+
+📚 arXiv:cs.LG · 2026 · 引用 0
+👤 Siddharth Sabata, Sanjana Ravi, Bogdan Salyp, Callum Ward, Miguel Neves Fonseca
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.45732v1</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>情感支持</category><category>对话式AI</category><category>AI治理</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>智能体/Agent</category>
+    </item>    <item>
+      <title>默认对齐，按需分歧：人类与LLM对具身AI社交触碰的判断</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49864</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49864</guid>
+      <description>📝 默认对齐，按需分歧：人类与LLM对具身AI社交触碰的判断
+EN: Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+
+💡 研究比较了人类与LLM对具身AI社交触摸行为的判断。在40个涉及不同人际关系、情感状态和互动场景的情境中，评估了8种候选行为（包括无接触回应）在有/无明确触摸请求下的适当性。无请求时，LLM评分与人类高度相关；但当存在请求时，所有LLM都比人类更倾向于提高触摸行为的适当性评分，尤其在表达情感、支持和静态触摸上差异最大。这表明与人类判断的高相关性并不能保证对明确偏好做出类人反应。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Hiroki Ishizuka, Chiaki Ishiguro
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.46877v1</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交机器人</category><category>伦理</category><category>人机交互(HCI)</category><category>信任</category><category>LLM</category><category>社交机器人</category><category>具身AI/Embodied AI</category><category>AI伦理</category>
+    </item>    <item>
+      <title>教育领域信息检索的对话式智能体</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49862</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49862</guid>
+      <description>📝 教育领域信息检索的对话式智能体
+EN: Conversational Agents for Information Retrieval in the Education Domain
+
+💡 在教育领域的信息检索任务中，默认设计的对话式代理（CA）常因忽视用户需求而导致使用率低和体验不佳。研究通过文献综述和13次用户访谈提炼设计需求，构建并测试了一款用于教育信息检索的文本问答CA。对41名学生的实验表明，采用以用户为中心的设计能显著提升用户对CA的喜爱度和信任感；反之，CA并不比传统问答系统更有优势。研究为CA的有效设计提供了实践指导，并指出了部署社交线索时面临的关键挑战与研究潜力。
+
+📚 PACM-HCI · 2022 · 引用 19
+👤 Anuschka Schmitt, Thiemo Wambsganss, Jan Marco Leimeister
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>对话式AI</category><category>信任</category><category>人机交互(HCI)</category><category>教育</category><category>聊天机器人</category><category>对话式 AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>基于大语言模型对话中多特征镜像策略对感知相似性与用户评价的影响</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49815</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49815</guid>
+      <description>📝 基于大语言模型对话中多特征镜像策略对感知相似性与用户评价的影响
+EN: The Effects of Multi-Feature Mirroring Strategies in Large Language Model–Based Conversations on Perceived Similarity and User Evaluations
+
+💡 （基于标题推断）研究探讨了在基于大语言模型的对话中，采用多种特征的镜像策略（如模仿用户的语言风格、观点或行为）对用户感知相似性和对AI评价的影响。方法可能涉及实验，让用户与采用不同镜像策略的LLM对话，并测量其感知相似性及对对话体验、AI能力等的评价。核心发现可能揭示特定镜像策略如何有效提升相似性感知和用户积极评价。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Sejin Baek, Taehyun Ha
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>对话式AI</category><category>拟人化</category><category>社会临场</category><category>人际关系</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>人机交互</category>
+    </item>    <item>
       <title>IncluESD：迈向包容性情感支持对话系统</title>
       <link>https://sr-ai-papers.vercel.app/papers/49763</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49763</guid>
@@ -50,9 +114,11 @@ EN: The Dynamic Patterns of Student–AI Interaction in Academic Writing
 💡 研究探索学生在学术写作过程中与AI工具（如写作助手）互动的动态模式。通过日志分析、访谈或观察等方法，识别学生在构思、起草、修改等不同写作阶段与AI互动的频率、类型和演变规律，揭示AI如何融入并影响学生的写作流程与认知过程。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Sonsoles López‐Pernas, Kamila Misiejuk, Eduardo Oliveira, Mohammed Saqr
+👤 Sonsoles López‐Pernas, Kamila Misiejuk, Eduardo Araújo de Oliveira, Mohammed Saqr
 
-AI 分: 5.0 / 领域分: 4.0</description>
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://www.tandfonline.com/doi/pdf/10.1080/10447318.2026.2778308?needAccess=true</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>人机协作</category><category>计算机中介传播</category><category>教育技术</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>人机协作</category>
     </item>    <item>
@@ -65,7 +131,7 @@ EN: A Multi-Layered Understanding of Moral Risk Awareness and Acceptance of AI i
 💡 研究探讨越南Z世代在高等教育背景下对AI的道德风险认知与接受度。通过贝叶斯分析方法，揭示了影响该群体对AI技术态度与接纳意愿的多层次因素，包括对潜在道德风险的意识程度。核心发现可能涉及风险感知如何塑造特定文化及代际群体对新兴技术的信任与采纳决策。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Manh-Tung Ho, Hong-Kong T. Nguyen, Thi-Tuyet Tran, Thu-Hang T. Phan, Hiep-Hung Pham
+👤 Tung Manh Ho, Hong‐Kong T. Nguyen, Tuan-Khoa Tran, Thu-Hang T. Phan, Hiep‐Hung Pham
 
 AI 分: 5.0 / 领域分: 3.0</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
@@ -80,7 +146,7 @@ EN: Can Human Involvement Improve AI Leadership? Behavioral and fNIRS Evidence f
 💡 研究探索在AI驱动的解雇决策中，人类介入是否能提升AI的领导力表现。结合行为实验与功能性近红外光谱脑成像技术，从决策过程与神经活动层面提供证据。核心发现可能揭示人类监督或协作如何影响AI决策的公平性、可接受性及执行效果，为人机协作领导模式提供实证依据。
 
 📚 IJHCI · 2026 · 引用 0
-👤 Xiaojun Lai, Pei-Luen Patrick Rau
+👤 Xiaojun Lai, Pei‐Luen Patrick Rau
 
 AI 分: 5.0 / 领域分: 3.0</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
@@ -428,70 +494,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.31028v1</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>计算机中介传播</category><category>信任</category><category>拟人化</category><category>社会临场</category><category>聊天机器人</category><category>对话式 AI</category><category>社交机器人</category><category>AI 中介传播</category>
-    </item>    <item>
-      <title>过于人性化反不适？人工情感共情中的心智恐怖谷效应</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49173</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49173</guid>
-      <description>📝 过于人性化反不适？人工情感共情中的心智恐怖谷效应
-EN: Too Human to Comfort? The Uncanny Valley of Mind in Artificial Emotional Empathy
-
-💡 探讨AI在模拟情感共情时引发的心理不适感。当AI表现出过于拟人化的情感理解能力时，可能因其非人的本质而触发用户的‘恐怖谷’效应，导致信任下降与社交排斥，而非增强连接。这挑战了AI作为情感支持工具的设计前提。
-
-📚 MediaPsych · 2026 · 引用 0
-👤 Tsai-Wei Ling, Taenyun Kim, Wei Peng
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1080/15213269.2026.2780249</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟人化</category><category>共情</category><category>情感支持</category><category>人机信任</category><category>情感识别</category><category>社交机器人</category><category>对话式AI</category><category>AI伦理</category>
-    </item>    <item>
-      <title>MuMMER：机器人技术如何重塑商场社交互动与顾客参与</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49172</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49172</guid>
-      <description>📝 MuMMER：机器人技术如何重塑商场社交互动与顾客参与
-EN: MuMMER: How Robotics Can Reboot Social Interaction and Customer Engagement in Shops and Malls
-
-💡 研究社交机器人MuMMER在商业零售环境（如商店、商场）中的应用。通过部署具备社交互动能力的机器人，旨在重新激活顾客的社会互动与参与度，提升服务体验与商业效益，探索机器人作为中介重塑线下社交场景的潜力。
-
-📚 CBSN · 2021 · 引用 9
-👤 Giuseppe Riva, Maurizio Mauri
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社交机器人</category><category>社会互动</category><category>人机交互(HCI)</category><category>商业应用</category><category>社交机器人</category><category>人机交互</category><category>多模态</category><category>人机协作</category>
-    </item>    <item>
-      <title>机器人还是伙伴？数字游戏中 AI 伙伴的社会临场感与玩家体验</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49088</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49088</guid>
-      <description>📝 机器人还是伙伴？数字游戏中 AI 伙伴的社会临场感与玩家体验
-EN: Bots or Buddies? Social Presence and Player Experiences with AI Partners in Digital Games
-
-💡 研究探讨在数字游戏中，玩家与AI伙伴互动时的社会临场感与游戏体验。通过比较AI伙伴与人类伙伴，分析AI作为社交实体如何影响玩家的沉浸感、情感连接和游戏满意度。核心发现可能涉及AI伙伴在提供陪伴和协作时，其拟人化程度和社会临场感设计对玩家体验的关键作用。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Yue Meng-Lewis, Donna Lee Wong, Yiran Su, Bingjie Wang
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟社会关系</category><category>社会临场</category><category>人机交互(HCI)</category><category>社交机器人</category><category>社交机器人</category><category>对话式 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>面对身份：基于面部人工智能技术的身份形成与展演</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49053</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49053</guid>
-      <description>📝 面对身份：基于面部人工智能技术的身份形成与展演
-EN: Facing Identity: The formation and performance of identity via Face-based Artificial Intelligence technologies
-
-💡 研究探讨基于面部的人工智能技术（如面部识别、图像生成、深度伪造）如何中介和重塑身份的形成与表演。提出了“数字面部性文化”和“后面部性”概念，分析技术如何沿种族、性别等轴线塑造面部的意义，并可能通过VTubing等技术改变身份与面部的固有联系，但也可能复制面相学逻辑。
-
-📚 NMS · 2026 · 引用 4
-👤 Wells Lucas Santo, Matthew Bui, Sarita Schoenebeck
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2410.12148</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>身份认同</category><category>拟人化</category><category>社交媒体</category><category>伦理</category><category>图像生成</category><category>多模态</category><category>AI 中介传播</category><category>AI 伦理</category>
     </item>
   </channel>
 </rss>
