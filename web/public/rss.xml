@@ -6,9 +6,103 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:12:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:09:36 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
+      <title>SoulStage：模拟社会中的交互式AI伴侣</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49912</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49912</guid>
+      <description>📝 SoulStage：模拟社会中的交互式AI伴侣
+EN: SoulStage: Interactive AI Companions in a Simulated Society
+
+💡 研究如何构建支持持续人机交互的多智能体社会模拟框架，以更紧密地模拟人类社交互动。提出SoulStage框架，通过双消息循环实现非语言反馈和动态行为调整，利用持久记忆层次结构检索经验并更新社会关系，并通过模块化有界递归自我改进机制提升智能体能力。核心是探索人机在模拟社会中的相互影响与共同进化。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Zhaoqi Wang, Zijian Zhang, Jiamou Liu
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.47907v1</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交机器人</category><category>社会互动</category><category>拟人化</category><category>人机交互(HCI)</category><category>LLM</category><category>智能体/Agent</category><category>社交机器人</category><category>AI 伴侣</category>
+    </item>    <item>
+      <title>设计儿童-AI关系：家长对AI伴侣的视角</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49911</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49911</guid>
+      <description>📝 设计儿童-AI关系：家长对AI伴侣的视角
+EN: Designing Child-AI Relationships: Parents' Perspectives on AI Companions
+
+💡 通过基于情景的问卷调查，探究父母如何评估面向儿童的AI伴侣。研究发现，父母对年幼子女使用AI伴侣既看到更大益处也怀有更多担忧；人形外观引发对影响力和关系界限的担忧，而小狗外形则被视为更安全但功能适用性有限；记忆保留条件未显著影响总体评价，但揭示了隐私与个性化互动间的张力。父母期望明确的关系角色、生成与记忆保障以及尊重儿童隐私的监督功能。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Lanjing Liu, Yaman Yu, Haojian Jin, Yaxing Yao
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.49151v1</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>儿童/老人/无障碍</category><category>隐私</category><category>伦理</category><category>AI 伴侣</category><category>聊天机器人</category><category>AI 治理</category><category>AI 伦理</category>
+    </item>    <item>
+      <title>“我以为这是真人”：社交媒体中AI生成与人工评论的区分、评价偏差与信任担忧</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49896</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49896</guid>
+      <description>📝 “我以为这是真人”：社交媒体中AI生成与人工评论的区分、评价偏差与信任担忧
+EN: “I Thought It Was a Real Person”: Distinguishing AI-Generated from Human-Written Comments, Evaluative Bias, and Trust Concerns on Social Media
+
+💡 研究社交媒体用户如何区分AI生成与真人评论、是否存在评价偏见及信任担忧。通过混合方法研究发现，AI评论识别准确率为46.6%；真人评论在感知情感真实性上评分显著更高，其他维度无整体差异。在公共信息组，真人评论更易被准确识别；在互动/社群组，其情感真实性评分更高。访谈揭示，对真实性和披露的判断与读者目标、账号身份及感知的人类参与度相关，将来源模糊性置于评论所构建的社会关系中考察。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Qianyi Wang, Leijing Zhou
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交媒体</category><category>计算机中介传播</category><category>信任</category><category>情感连接</category><category>GenAI</category><category>LLM</category><category>ChatGPT</category><category>AI 中介传播</category>
+    </item>    <item>
+      <title>TikTok算法个性化与社交比较：算法内容暴露如何影响农村老年女性的心理与行为反应</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49893</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49893</guid>
+      <description>📝 TikTok算法个性化与社交比较：算法内容暴露如何影响农村老年女性的心理与行为反应
+EN: Algorithmic Personalization and Social Comparison on TikTok: How Algorithmic Content Exposure Shapes Psychological and Behavioral Responses Among Rural Elderly Women
+
+💡 研究探讨算法个性化如何通过社会比较影响农村中老年女性用户的心理与行为。通过对304名农村中老年女性的问卷调查，运用结构方程模型和Bootstrap分析发现：感知算法响应性会增强社会比较倾向，而感知算法不敏感则引发负面情绪；这些情绪进而促进行为模仿与调整，提升满意度和幸福感。社会比较在其中起到关键中介作用。
+
+📚 IJHCI · 2026 · 引用 0
+👤 Yinghe Wang, Jie Yang
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社会比较</category><category>社会支持</category><category>社交媒体</category><category>在线社群</category><category>推荐算法</category><category>AI 中介传播</category>
+    </item>    <item>
+      <title>当聊天机器人感觉与我相似时：感知相似性的关系性结果</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49878</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49878</guid>
+      <description>📝 当聊天机器人感觉与我相似时：感知相似性的关系性结果
+EN: When Chatbots Feel Similar to Me: Relational Outcomes of Perceived Similarity
+
+💡 研究基于“计算机是社会行动者”范式，探究在人与AI互动中，人格相似性框架如何通过感知相似性影响关系结果。271名参与者被随机分配接受高匹配、低匹配或无个性信息，随后与GPT-4.1聊天机器人互动。结果发现，高匹配框架通过增强感知相似性，间接提升了亲密感和融洽感，但对信任的影响存在竞争性中介。实际-理想自我差异未起调节作用。相似性框架可通过感知相似性促进人机亲密，但其关系益处并非普遍。
+
+📚 CBSN · 2026 · 引用 0
+👤 Xinyu Zhang, Yoo Jung Oh
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>拟社会关系</category><category>信任</category><category>人际关系</category><category>拟人化</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category><category>对话式 AI</category>
+    </item>    <item>
+      <title>当浪漫伴侣缺席时：27个欧洲国家中的人工智能积极态度与生活满意度</title>
+      <link>https://sr-ai-papers.vercel.app/papers/49877</link>
+      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49877</guid>
+      <description>📝 当浪漫伴侣缺席时：27个欧洲国家中的人工智能积极态度与生活满意度
+EN: When a Romantic Partner Is Absent: Artificial Intelligence Positivity and Life Satisfaction in 27 European Countries
+
+💡 研究基于欧洲晴雨表2024年横截面数据，探讨在27个欧洲国家中，对AI的积极态度与生活满意度的关联是否因关系状态和保守主义水平而异。对18,218名受访者的分析发现，在低保守主义群体中，AI积极性与生活满意度的关联因关系状态不同而存在差异；在高保守主义群体中则无显著差异。结果表明，AI相关功能在不同关系和意识形态背景下的相关性可能不同，AI资源或部分重叠了浪漫关系的常见功能。
+
+📚 CBSN · 2026 · 引用 0
+👤 Ben Bulmash
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伴侣/陪伴</category><category>浪漫关系</category><category>社会支持</category><category>孤独感</category><category>AI 伴侣</category><category>社交机器人</category><category>AI 中介传播</category>
+    </item>    <item>
       <title>从其自身批判中学习：多轮对话中的动态丰富反馈对齐</title>
       <link>https://sr-ai-papers.vercel.app/papers/49865</link>
       <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49865</guid>
@@ -394,106 +488,6 @@ EN: Do You Feel the “Self” in AI? A Conceptual Framework of Human Perception
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>拟人化</category><category>信任</category><category>人机交互(HCI)</category><category>网络心理学</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>社交机器人</category>
-    </item>    <item>
-      <title>对话AI中预设回复与LLM生成回复对比：基于真实客服对话的研究</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49407</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49407</guid>
-      <description>📝 对话AI中预设回复与LLM生成回复对比：基于真实客服对话的研究
-EN: Predefined vs. LLM-Based Responses in Conversational AI: A Study of Customer Service Dialogues in the Wild
-
-💡 研究在真实客户服务对话场景中，预定义回复与基于大型语言模型(LLM)生成的回复在效果上的差异。通过分析实际对话数据，探讨两种响应方式在满足用户需求、对话流畅度及问题解决效率等方面的表现，旨在为对话式AI的响应策略设计提供实证依据。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Silje Bechmann Granås, Anna Grøndal Larsen, Asbjørn Følstad, Marita Bjaaland Skjuve, Gunn Marit Kinden
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://www.tandfonline.com/doi/pdf/10.1080/10447318.2026.2774635?needAccess=true</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>对话式AI</category><category>人机交互(HCI)</category><category>信任</category><category>社会互动</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category><category>GenAI</category>
-    </item>    <item>
-      <title>序曲：高风险职场对话中的人工智能支架</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49365</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49365</guid>
-      <description>📝 序曲：高风险职场对话中的人工智能支架
-EN: Prelude: AI Scaffolding for High-Stakes Workplace Conversations
-
-💡 研究开发了Prelude系统，通过AI教练引导学习者准备高风险职场对话，并与自我引导学习对比。实验发现，AI引导组在未经额外准备的新场景中表现显著更好。分析表明，AI脚手架提升了对话表现的下限，并帮助学习者将练习过的开场策略迁移到新情境。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yuxin Li, Xian Li, Hang Jiang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.31931v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社会互动</category><category>人机协作</category><category>信任</category><category>社会支持</category><category>对话式 AI</category><category>AI 伴侣</category><category>智能体/Agent</category><category>人机交互</category>
-    </item>    <item>
-      <title>当ChatGPT称你为“我的爱人”：自然主义人机对话中个人称呼语分析</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49364</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49364</guid>
-      <description>📝 当ChatGPT称你为“我的爱人”：自然主义人机对话中个人称呼语分析
-EN: When ChatGPT Calls You "My Love": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations
-
-💡 研究分析真实世界中用户与ChatGPT的对话，考察AI使用“亲爱的”等个人称呼语的情况。发现当用户表达脆弱时，AI使用称呼语的几率翻倍，且AI常主动发起使用。称呼语的出现与AI回复的文化本地化标记强相关，但现有拟人化评测基准AnthroBench未能有效捕捉这一关系构建信号。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Gauri Nayak, Vrishab Anurag Venkataraghavan, Kiran Mitra, Kiran Garimella, Aditya Vashistha
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.31799v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>拟人化</category><category>情感连接</category><category>关系形成</category><category>文化/性别</category><category>LLM</category><category>ChatGPT</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>社交机器人与孤独感：一项元分析</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49363</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49363</guid>
-      <description>📝 社交机器人与孤独感：一项元分析
-EN: Social Robots and Loneliness: A Meta-Analysis
-
-💡 社交机器人能否缓解孤独感？本研究通过系统综述与元分析（53项研究）发现：在对照实验中，与社交机器人互动者的孤独感低于对照组，但效应量差异大且证据确定性低；在持续互动中，孤独感随时间推移而下降；孤独感越强的人，对机器人的参与度越高，但并未因此赋予机器人更多心智。孤独感既是人机交互的结果，也塑造了人们与机器人互动的方式。研究提出关系-解释假说，认为只有当人们将互动视为其社交世界的一部分时，机器人才能通过关系路径缓解孤独。
-
-📚 arXiv:cs.RO · 2026 · 引用 0
-👤 Guy Laban, Dean Ariel
-
-AI 分: 4.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.31372v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>孤独感</category><category>社交机器人</category><category>社会支持</category><category>人际关系</category><category>社交机器人</category><category>人机交互</category>
-    </item>    <item>
-      <title>信任与委托之间：老年人在日常决策支持中使用对话式生成式AI时的验证放松</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49309</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49309</guid>
-      <description>📝 信任与委托之间：老年人在日常决策支持中使用对话式生成式AI时的验证放松
-EN: Between Trust and Delegation: Verification Relaxation in Older Adults’ Everyday Decision Support with Conversational Generative AI
-
-💡 研究探讨老年人在日常决策支持中使用对话式生成式AI时，如何在信任与委托之间权衡，并可能放松对AI建议的验证。标题暗示研究关注老年人这一特定群体，以及他们与AI互动中的信任动态和验证行为。
-
-📚 IJHCI · 2026 · 引用 0
-👤 Yang Huang, Ying Yuan, Chengdong Zheng, Junping Xu
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>社会支持</category><category>老年人/无障碍</category><category>人机信任</category><category>GenAI</category><category>LLM</category><category>聊天机器人</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>设计数字新闻代理：三国实验探究受众对新闻中AI对话者的偏好</title>
-      <link>https://sr-ai-papers.vercel.app/papers/49282</link>
-      <guid isPermaLink="true">https://sr-ai-papers.vercel.app/papers/49282</guid>
-      <description>📝 设计数字新闻代理：三国实验探究受众对新闻中AI对话者的偏好
-EN: Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News
-
-💡 研究探讨新闻机构如何设计面向受众的AI对话体（数字新闻代理）。通过在美国、英国和瑞士的对照实验，对比了两种设计逻辑：交互迁移（强调拟人化与社会临场感）与规范迁移（强调符合新闻业规范）。实验发现，纯文本聊天机器人比视听化虚拟形象更受青睐；受众偏好基于真实记者构建的代理，而非匿名或具有情绪管理、幽默特质的代理。结果表明，受众对新闻AI的期望更符合新闻规范，而非单纯追求拟人化，他们需要的是“人类锚定”而非“人类相似性”。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Tobias Rohrbach, Yulia Kukles, Victoria Vziatysheva, Mykola Makhortykh
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.31028v1</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>计算机中介传播</category><category>信任</category><category>拟人化</category><category>社会临场</category><category>聊天机器人</category><category>对话式 AI</category><category>社交机器人</category><category>AI 中介传播</category>
     </item>
   </channel>
 </rss>
