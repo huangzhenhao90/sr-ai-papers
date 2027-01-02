@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T09:30:41.081214Z",
+  "generated_at": "2027-01-02T08:57:24.052124Z",
   "totals": {
-    "papers_indexed": 49963,
+    "papers_indexed": 49976,
     "papers_scored": 33721,
     "papers_ai_relevant": 2445
   },
@@ -48,7 +48,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 7014,
+      "papers_indexed": 7017,
       "papers_ai_relevant": 282
     },
     {
@@ -62,7 +62,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/crx",
-      "papers_indexed": 1150,
+      "papers_indexed": 1152,
       "papers_ai_relevant": 11
     },
     {
@@ -76,7 +76,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/hcr",
-      "papers_indexed": 818,
+      "papers_indexed": 819,
       "papers_ai_relevant": 6
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/rics20",
-      "papers_indexed": 2038,
+      "papers_indexed": 2040,
       "papers_ai_relevant": 34
     },
     {
@@ -223,7 +223,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.apa.org/pubs/journals/psp",
-      "papers_indexed": 8001,
+      "papers_indexed": 8003,
       "papers_ai_relevant": 12
     },
     {
@@ -237,7 +237,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/home/psp",
-      "papers_indexed": 3956,
+      "papers_indexed": 3957,
       "papers_ai_relevant": 6
     },
     {
@@ -265,7 +265,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology",
-      "papers_indexed": 3184,
+      "papers_indexed": 3185,
       "papers_ai_relevant": 9
     },
     {
@@ -368,7 +368,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/pacmhci",
-      "papers_indexed": 3728,
+      "papers_indexed": 3729,
       "papers_ai_relevant": 317
     },
     {

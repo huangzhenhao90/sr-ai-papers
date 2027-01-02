@@ -6,7 +6,7 @@
     <atom:link href="https://sr-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI 社交关系 / 人机关系领域论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:30:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:57:24 +0000</lastBuildDate>
     <generator>sr-ai-papers export pipeline</generator>
     <item>
       <title>SoulStage：模拟社会中的交互式AI伴侣</title>
